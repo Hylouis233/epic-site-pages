@@ -3,2239 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "id": "evt_ff4f2a5b5b71c668ce5a",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          105.0,
-          35.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_ff4f2a5b5b71c668ce5a",
-        "published_at": "2026-10-12",
-        "disease_id": "unclassified-c523729d",
-        "disease_name_zh": "不明原因肺炎",
-        "location": "俄罗斯",
-        "continent": "亚洲",
-        "source_org": "澎湃新闻",
-        "source_type": "other_open_source",
-        "source": "https://www.thepaper.cn/newsDetail_forward_34224984",
-        "description_cn": "俄罗斯鼠疫研究所28岁研究员死于不明原因肺炎,WHO称信息不足无法全面评估。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_cab6db4b139986906f16",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.0,
-          54.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_cab6db4b139986906f16",
-        "published_at": "2026-10-12",
-        "disease_id": "salmonellosis",
-        "disease_name_zh": "沙门氏菌病",
-        "location": "英国",
-        "continent": "欧洲",
-        "source_org": "Thesun",
-        "source_type": "other_open_source",
-        "source": "https://www.thesun.co.uk/news/40647328/urgent-warning-eggs-ukraine-salmonella-outbreak",
-        "description_cn": "英国食品标准局警告消费者不要食用从乌克兰进口的受沙门氏菌污染的鸡蛋,已确认至少36例感染病例。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_07f7d3bda4fda1c05ae0",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.5,
-          42.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_07f7d3bda4fda1c05ae0",
-        "published_at": "2026-10-11",
-        "disease_id": "influenza",
-        "disease_name_zh": "流行性感冒",
-        "location": "保加利亚",
-        "continent": "欧洲",
-        "source_org": "fakti.bg",
-        "source_type": "other_open_source",
-        "source": "https://fakti.bg/en/amp/zdrave/1088583-prof-iva-hristova-flu-is-already-circulating-in-bulgaria",
-        "description_cn": "保加利亚已确诊2例流感病例,呼吸道疾病水平缓慢上升但仍较低,流感疫苗预计11月中旬到达。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_e4939d9b53fb5f2b2a89",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          90.4,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_e4939d9b53fb5f2b2a89",
-        "published_at": "2026-10-11",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "孟加拉国",
-        "continent": "亚洲",
-        "source_org": "阿纳多卢通讯社",
-        "source_type": "news_media",
-        "source": "https://ua.news/cn/health/u-bangladesh-kilkist-smertei-vid-denge-zrosla-do-303-anadolu-agency",
-        "description_cn": "孟加拉国2026年登革热疫情持续,死亡303例,累计病例近10万例。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_efbbc04b6f6b45fb529e",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.5,
-          27.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_efbbc04b6f6b45fb529e",
-        "published_at": "2026-10-11",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "美国佛罗里达州帕斯科县",
-        "continent": "北美洲",
-        "source_org": "茉莉花",
-        "source_type": "other_open_source",
-        "source": "https://molihua.org/zonghe-572",
-        "description_cn": "佛罗里达州坦帕地区暴发登革热疫情,截至10月3日报告296例本地感染病例,主要集中在希尔斯伯勒县,已有1人死亡,三个县宣",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_2f02949df787d0381d50",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.5,
-          27.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_2f02949df787d0381d50",
-        "published_at": "2026-10-11",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "美国佛罗里达州希尔斯伯勒县",
-        "continent": "北美洲",
-        "source_org": "茉莉花",
-        "source_type": "other_open_source",
-        "source": "https://molihua.org/zonghe-572",
-        "description_cn": "佛罗里达州坦帕地区暴发登革热疫情,截至10月3日报告296例本地感染病例,主要集中在希尔斯伯勒县,已有1人死亡,三个县宣",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_a00bd51fcd8005bd0e8c",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.5,
-          27.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_a00bd51fcd8005bd0e8c",
-        "published_at": "2026-10-11",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "美国佛罗里达州皮内拉斯县",
-        "continent": "北美洲",
-        "source_org": "茉莉花",
-        "source_type": "other_open_source",
-        "source": "https://molihua.org/zonghe-572",
-        "description_cn": "佛罗里达州坦帕地区暴发登革热疫情,截至10月3日报告296例本地感染病例,主要集中在希尔斯伯勒县,已有1人死亡,三个县宣",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_b82892bf909cedb78b8a",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_b82892bf909cedb78b8a",
-        "published_at": "2026-10-10",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "中国台湾",
-        "continent": "亚洲",
-        "source_org": "自由时报健康网",
-        "source_type": "other_open_source",
-        "source": "https://health.ltn.com.tw/article/breakingnews/5601687",
-        "description_cn": "台南新增2例登革热境外移入病例,感染地为越南和马来西亚。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_4902bd13d95807896078",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.0,
-          40.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_4902bd13d95807896078",
-        "published_at": "2026-10-10",
-        "disease_id": "mpox",
-        "disease_name_zh": "猴痘",
-        "location": "西班牙",
-        "continent": "欧洲",
-        "source_org": "ProMED",
-        "source_type": "promed",
-        "source": "https://www.promedmail.org/?alert_id=8735646",
-        "description_cn": "西班牙一名住院男子感染猴痘后死亡,疑在医院内被同病房患者传染。",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_d9c496e7ff516425cc47",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          104.3,
-          52.3
-        ]
-      },
-      "properties": {
-        "event_id": "evt_d9c496e7ff516425cc47",
-        "published_at": "2026-10-10",
-        "disease_id": "unclassified-c523729d",
-        "disease_name_zh": "不明原因肺炎",
-        "location": "俄罗斯伊尔库茨克州",
-        "continent": "亚洲",
-        "source_org": "SINA",
-        "source_type": "news_media",
-        "source": "https://news.sina.com.cn/2026-10-10/doc-iniutcvm2188014.shtml",
-        "description_cn": "俄罗斯伊尔库茨克防鼠疫研究所一女性工作人员因不明原因肺炎于10月2日死亡,当地已采取防疫措施,接触者未发现异常。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_fa19f04064e7177e61ee",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          29.9,
-          1.9
-        ]
-      },
-      "properties": {
-        "event_id": "evt_fa19f04064e7177e61ee",
-        "published_at": "2026-10-09",
-        "disease_id": "ebola-virus-disease",
-        "disease_name_zh": "埃博拉",
-        "location": "刚果民主共和国伊图里省",
-        "continent": "非洲",
-        "source_org": "UNICEF",
-        "source_type": "other_open_source",
-        "source": "https://beninwebtv.bj/en/drc-ebola-has-left-more-than-1900-children-orphaned-or-separated-from-their-families",
-        "description_cn": "刚果民主共和国东部埃博拉疫情持续,已致8224人感染、3982人死亡,1900余名儿童失亲或失散。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_81ad357e236ce7d4a0f3",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -102.0,
-          23.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_81ad357e236ce7d4a0f3",
-        "published_at": "2026-10-09",
-        "disease_id": "measles",
-        "disease_name_zh": "麻疹",
-        "location": "墨西哥",
-        "continent": "北美洲",
-        "source_org": "泛美卫生组织",
-        "source_type": "other_open_source",
-        "source": "https://www.paho.org/en/news/9-10-2026-paho-assesses-risk-measles-spread-very-high-ahead-religious-mass-gatherings-americas",
-        "description_cn": "泛美卫生组织警告美洲麻疹传播风险极高,17国累计报告55,792例确诊和77例死亡。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_81cbe0b8314fb9532f6d",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.0,
-          38.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_81cbe0b8314fb9532f6d",
-        "published_at": "2026-10-09",
-        "disease_id": "measles",
-        "disease_name_zh": "麻疹",
-        "location": "美国",
-        "continent": "北美洲",
-        "source_org": "泛美卫生组织",
-        "source_type": "other_open_source",
-        "source": "https://www.paho.org/en/news/9-10-2026-paho-assesses-risk-measles-spread-very-high-ahead-religious-mass-gatherings-americas",
-        "description_cn": "泛美卫生组织警告美洲麻疹传播风险极高,17国累计报告55,792例确诊和77例死亡。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_930a7ba915663b8ec9f9",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -55.0,
-          -10.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_930a7ba915663b8ec9f9",
-        "published_at": "2026-10-09",
-        "disease_id": "measles",
-        "disease_name_zh": "麻疹",
-        "location": "危地马拉",
-        "continent": "南美洲",
-        "source_org": "泛美卫生组织",
-        "source_type": "other_open_source",
-        "source": "https://www.paho.org/en/news/9-10-2026-paho-assesses-risk-measles-spread-very-high-ahead-religious-mass-gatherings-americas",
-        "description_cn": "泛美卫生组织警告美洲麻疹传播风险极高,17国累计报告55,792例确诊和77例死亡。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_361cc46be56b72468207",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -55.0,
-          -10.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_361cc46be56b72468207",
-        "published_at": "2026-10-09",
-        "disease_id": "measles",
-        "disease_name_zh": "麻疹",
-        "location": "秘鲁",
-        "continent": "南美洲",
-        "source_org": "泛美卫生组织",
-        "source_type": "other_open_source",
-        "source": "https://www.paho.org/en/news/9-10-2026-paho-assesses-risk-measles-spread-very-high-ahead-religious-mass-gatherings-americas",
-        "description_cn": "泛美卫生组织警告美洲麻疹传播风险极高,17国累计报告55,792例确诊和77例死亡。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_e07e1a7beda07bd24153",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -155.6,
-          19.9
-        ]
-      },
-      "properties": {
-        "event_id": "evt_e07e1a7beda07bd24153",
-        "published_at": "2026-10-09",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "美国夏威夷州欧胡岛",
-        "continent": "北美洲",
-        "source_org": "美国夏威夷州卫生部",
-        "source_type": "official_health_authority",
-        "source": "https://governor.hawaii.gov/newsroom/news-release-doh-reports-another-travel-related-dengue-virus-case-2",
-        "description_cn": "夏威夷卫生部报告欧胡岛新增1例旅行相关登革热病例,2026年累计8例。",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_441e60e4f40cf4e7b44a",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.0,
-          38.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_441e60e4f40cf4e7b44a",
-        "published_at": "2026-10-09",
-        "disease_id": "unclassified-0e99bdca",
-        "disease_name_zh": "疑似肺鼠疫",
-        "location": "俄罗斯伊尔库茨克",
-        "continent": "北美洲",
-        "source_org": "美联社",
-        "source_type": "news_media",
-        "source": "https://apnews.com/article/russia-plague-irkutsk-who-pneumonia-defe48862d80e6d4724be52215fb1c42",
-        "description_cn": "俄罗斯伊尔库茨克反鼠疫研究所一名28岁女工疑似感染肺鼠疫死亡,俄方称未检出危险病原体。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_f4775d5a530ef5768ac5",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_f4775d5a530ef5768ac5",
-        "published_at": "2026-10-09",
-        "disease_id": "unclassified-82d1c8a7",
-        "disease_name_zh": "伤寒",
-        "location": "中国台湾",
-        "continent": "亚洲",
-        "source_org": "健康医疗网",
-        "source_type": "other_open_source",
-        "source": "https://life.tw/article/%E5%9C%8B%E5%85%A7%E4%BB%8A%E5%B9%B4%E9%A6%96%E4%BE%8B%E6%9C%AC%E5%9C%9F%E5%82%B7%E5%AF%92-30%E5%A4%9A%E6%AD%B2%E5%A5%B34%E5%BA%A6%E5%B0%B1%E9%86%AB%E6%89%8D%E7%A2%BA%E8%A8%BA-%E6%84%9F%E6%9F%93%E4%BE%86%E6%BA%90%E5%BE%85%E6%9F%A5-3174584",
-        "description_cn": "台湾今年首例本土伤寒,中部30多岁女性确诊住院,有生食海鲜史。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_e2baf24cede0de140561",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -53.1,
-          3.9
-        ]
-      },
-      "properties": {
-        "event_id": "evt_e2baf24cede0de140561",
-        "published_at": "2026-10-09",
-        "disease_id": "malaria",
-        "disease_name_zh": "疟疾",
-        "location": "法属圭亚那",
-        "continent": "南美洲",
-        "source_org": "法国公共卫生局圭亚那分部",
-        "source_type": "other_open_source",
-        "source": "https://www.santepubliquefrance.fr/index.php/regions-et-territoires/guyane/bulletin-regional/surveillance-sanitaire-en-guyane-bulletin-du-9-octobre-2026",
-        "description_cn": "法属圭亚那疟疾疫情稳定,近两周新增3例,年初至今累计157例,病例集中于金矿区。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_4be856039816740fc4bc",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -53.1,
-          3.9
-        ]
-      },
-      "properties": {
-        "event_id": "evt_4be856039816740fc4bc",
-        "published_at": "2026-10-09",
-        "disease_id": "malaria",
-        "disease_name_zh": "疟疾",
-        "location": "法属圭亚那",
-        "continent": "南美洲",
-        "source_org": "法国公共卫生局法属圭亚那地区办公室",
-        "source_type": "other_open_source",
-        "source": "https://www.santepubliquefrance.fr/regions-et-territoires/guyane/bulletin-regional/surveillance-sanitaire-en-guyane-bulletin-du-9-octobre-2026",
-        "description_cn": "法属圭亚那发布健康监测公报:近两周疟疾病例稳定低位,共报告3例间日疟,年累计157例,主要发生在与苏里南交界的淘金地带。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_d490104b8219fde0dbaf",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.5,
-          -21.1
-        ]
-      },
-      "properties": {
-        "event_id": "evt_d490104b8219fde0dbaf",
-        "published_at": "2026-10-09",
-        "disease_id": "mpox",
-        "disease_name_zh": "猴痘",
-        "location": "法属留尼汪",
-        "continent": "非洲",
-        "source_org": "法国公共卫生局留尼汪地区分部",
-        "source_type": "other_open_source",
-        "source": "https://www.santepubliquefrance.fr/regions-et-territoires/ocean-indien/bulletin-regional/surveillance-sanitaire-a-la-reunion-bulletin-du-9-octobre-2026",
-        "description_cn": "留尼汪2026年10月疫情公报:流感流行持续且医院压力大,肠胃炎疫情进行中,猴痘累计29例。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_65009d0fb5f018305a6f",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_65009d0fb5f018305a6f",
-        "published_at": "2026-10-09",
-        "disease_id": "influenza",
-        "disease_name_zh": "流行性感冒",
-        "location": "中国台湾",
-        "continent": "亚洲",
-        "source_org": "中央社",
-        "source_type": "other_open_source",
-        "source": "https://www.cna.com.tw/news/ahel/202610090157.aspx",
-        "description_cn": "台湾上周新增219例流感重症及44例死亡,双创新高,呼吁慢性病患者接种疫苗。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_e498e122abbc701b2778",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          107.8,
-          16.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_e498e122abbc701b2778",
-        "published_at": "2026-10-09",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "俄罗斯莫斯科州",
-        "continent": "亚洲",
-        "source_org": "ProMED",
-        "source_type": "promed",
-        "source": "https://www.promedmail.org/?alert_id=8735624",
-        "description_cn": "俄罗斯游客在越南旅游期间感染登革热,回国后在莫斯科州住院治疗。",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_75cad9371ff45b482953",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          107.8,
-          16.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_75cad9371ff45b482953",
-        "published_at": "2026-10-09",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "越南",
-        "continent": "亚洲",
-        "source_org": "ProMED",
-        "source_type": "promed",
-        "source": "https://www.promedmail.org/?alert_id=8735624",
-        "description_cn": "俄罗斯游客在越南旅游期间感染登革热,回国后在莫斯科州住院治疗。",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_69c1b2acb362b3919cdf",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.5,
-          22.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_69c1b2acb362b3919cdf",
-        "published_at": "2026-10-09",
-        "disease_id": "covid-19",
-        "disease_name_zh": "新型冠状病毒感染",
-        "location": "米尼奥街联国学校",
-        "continent": "亚洲",
-        "source_org": "澳门卫生局",
-        "source_type": "other_open_source",
-        "source": "https://www.gov.mo/zh-hant/news/1272805",
-        "description_cn": "澳门一学校班级3人出现上呼吸道症状,2人新冠抗原检测阳性,初步判断为群集性感染,患者情况稳定。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_8ddfd4bd0302bfe4b7f2",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.5,
-          22.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_8ddfd4bd0302bfe4b7f2",
-        "published_at": "2026-10-09",
-        "disease_id": "covid-19",
-        "disease_name_zh": "新型冠状病毒感染",
-        "location": "中国澳门",
-        "continent": "亚洲",
-        "source_org": "澳门卫生局",
-        "source_type": "other_open_source",
-        "source": "https://www.gov.mo/zh-hant/news/1272805",
-        "description_cn": "澳门一学校班级3人出现上呼吸道症状,2人新冠抗原检测阳性,初步判断为群集性感染,患者情况稳定。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_cfa97a97e596a47bf09c",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.0,
-          38.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_cfa97a97e596a47bf09c",
-        "published_at": "2026-10-09",
-        "disease_id": "measles",
-        "disease_name_zh": "麻疹",
-        "location": "美国俄亥俄州芬德利",
-        "continent": "北美洲",
-        "source_org": "Medical Daily",
-        "source_type": "other_open_source",
-        "source": "https://www.medicaldaily.com/findlay-ohio-measles-exposure-urgent-care-blanchard-valley-er-479709",
-        "description_cn": "美国俄亥俄州芬德利出现1例麻疹病例,紧急护理中心和医院急诊科接触者被要求症状监测。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_00796a11bd70042863d1",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_00796a11bd70042863d1",
-        "published_at": "2026-10-09",
-        "disease_id": "covid-19",
-        "disease_name_zh": "新型冠状病毒感染",
-        "location": "中国台湾",
-        "continent": "亚洲",
-        "source_org": "LINE",
-        "source_type": "news_media",
-        "source": "https://today.line.me/tw/v3/article/5yvJG9K",
-        "description_cn": "台湾流感与新冠疫情仍处流行期,第39周类流感就诊近14万人次,上周新增流感重症219例、死亡44例,卫生局呼吁高风险族群",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_2d16091f1788e65520e7",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -53.1,
-          3.9
-        ]
-      },
-      "properties": {
-        "event_id": "evt_2d16091f1788e65520e7",
-        "published_at": "2026-10-09",
-        "disease_id": "unclassified-2b4038da",
-        "disease_name_zh": "基孔肯雅热",
-        "location": "法属圭亚那",
-        "continent": "南美洲",
-        "source_org": "Santepubliquefrance",
-        "source_type": "other_open_source",
-        "source": "https://www.santepubliquefrance.fr/regions-et-territoires/guyane/bulletin-regional/chikungunya-et-dengue-en-guyane-bulletin-du-8-octobre-2026",
-        "description_cn": "法属圭亚那自2026年1月底以来累计确诊2065例基孔肯雅热病例,疫情仍在萨瓦讷和卡宴岛等地持续。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_222a60af7bf34354f2ee",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          71.7,
-          22.4
-        ]
-      },
-      "properties": {
-        "event_id": "evt_222a60af7bf34354f2ee",
-        "published_at": "2026-10-09",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "印度古吉拉特邦",
-        "continent": "亚洲",
-        "source_org": "NDTV",
-        "source_type": "other_open_source",
-        "source": "https://www.ndtv.com/health/gujarat-87-admitted-in-10-days-amid-dengue-cases-among-ekta-diwas-parade-contingent-12160030",
-        "description_cn": "印度古吉拉特邦参加团结日游行的安保人员中暴发登革热,10天内87人住院。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_427222ec3bb7f1fd9653",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -95.0,
-          60.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_427222ec3bb7f1fd9653",
-        "published_at": "2026-10-09",
-        "disease_id": "covid-19",
-        "disease_name_zh": "新型冠状病毒感染",
-        "location": "加拿大",
-        "continent": "北美洲",
-        "source_org": "Canada",
-        "source_type": "other_open_source",
-        "source": "https://health-infobase.canada.ca/respiratory-virus-surveillance",
-        "description_cn": "加拿大第39周流感及新冠活动上升,流感阳性率4.7%,新冠4.1%,周暴发57起。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_dab04d7c30861ce69e4c",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.0,
-          40.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_dab04d7c30861ce69e4c",
-        "published_at": "2026-10-09",
-        "disease_id": "mpox",
-        "disease_name_zh": "猴痘",
-        "location": "吉普斯夸省",
-        "continent": "欧洲",
-        "source_org": "Promedmail",
-        "source_type": "promed",
-        "source": "https://www.promedmail.org/?alert_id=8735616",
-        "description_cn": "2026年10月09日 西班牙发生猴痘(MPOX)相关疫情,1例死亡",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_fb45dec5414cc1431ece",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.0,
-          40.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_fb45dec5414cc1431ece",
-        "published_at": "2026-10-09",
-        "disease_id": "mpox",
-        "disease_name_zh": "猴痘",
-        "location": "西班牙",
-        "continent": "欧洲",
-        "source_org": "Promedmail",
-        "source_type": "promed",
-        "source": "https://www.promedmail.org/?alert_id=8735616",
-        "description_cn": "2026年10月09日 西班牙发生猴痘(MPOX)相关疫情,1例死亡",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_fbc031a2cef28a0ba692",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.6,
-          43.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_fbc031a2cef28a0ba692",
-        "published_at": "2026-10-09",
-        "disease_id": "mpox",
-        "disease_name_zh": "猴痘",
-        "location": "巴斯克自治区",
-        "continent": "欧洲",
-        "source_org": "Promedmail",
-        "source_type": "promed",
-        "source": "https://www.promedmail.org/?alert_id=8735616",
-        "description_cn": "2026年10月09日 西班牙发生猴痘(MPOX)相关疫情,1例死亡",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_87b48b54513233c8f4fc",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.5,
-          22.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_87b48b54513233c8f4fc",
-        "published_at": "2026-10-09",
-        "disease_id": "influenza",
-        "disease_name_zh": "流行性感冒",
-        "location": "中国澳门",
-        "continent": "亚洲",
-        "source_org": "GOV",
-        "source_type": "other_open_source",
-        "source": "https://www.gov.mo/zh-hant/news/1272817",
-        "description_cn": "澳门5所学校暴发流感样疾病群集性感染,33名学生发病,18人确诊甲流。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_18eac0806199cc9f7aa2",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.0,
-          54.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_18eac0806199cc9f7aa2",
-        "published_at": "2026-10-08",
-        "disease_id": "covid-19",
-        "disease_name_zh": "新型冠状病毒感染",
-        "location": "英国",
-        "continent": "欧洲",
-        "source_org": "英国卫生安全局(UKHSA)",
-        "source_type": "other_open_source",
-        "source": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
-        "description_cn": "英国2026年第40周冬季呼吸道病毒监测周报:流感与新冠活动上升,诺如和轮状病毒在预期范围内。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_04a761b79f23a5e10c1a",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -119.4,
-          36.8
-        ]
-      },
-      "properties": {
-        "event_id": "evt_04a761b79f23a5e10c1a",
-        "published_at": "2026-10-08",
-        "disease_id": "measles",
-        "disease_name_zh": "麻疹",
-        "location": "美国加利福尼亚州圣路易斯奥比斯波县",
-        "continent": "北美洲",
-        "source_org": "圣路易斯奥比斯波县公共卫生局",
-        "source_type": "official_health_authority",
-        "source": "https://www.slocounty.ca.gov/departments/slo-health/public-health/department-news/slo-county-public-health-confirms-first-measles-case-of-2026",
-        "description_cn": "加州圣路易斯奥比斯波县确认2026年首例麻疹,患者居家康复,卫生部门正追踪接触者。",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_1a1381ff68dd20307780",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          105.0,
-          60.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_1a1381ff68dd20307780",
-        "published_at": "2026-10-08",
-        "disease_id": "unclassified-0dd845c6",
-        "disease_name_zh": "肺鼠疫",
-        "location": "西伯利亚",
-        "continent": "亚洲",
-        "source_org": "美联社",
-        "source_type": "news_media",
-        "source": "https://apnews.com/article/russia-plague-trump-who-irkutsk-5aa82b8bc3d8300c551cd0e1bf91e32c",
-        "description_cn": "俄罗斯西伯利亚一鼠疫实验室研究员疑似因意外暴露感染肺鼠疫死亡,约200名接触者已被隔离观察。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_0ffd9554d9b48d495cd6",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          105.0,
-          35.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_0ffd9554d9b48d495cd6",
-        "published_at": "2026-10-08",
-        "disease_id": "unclassified-0dd845c6",
-        "disease_name_zh": "肺鼠疫",
-        "location": "俄罗斯",
-        "continent": "亚洲",
-        "source_org": "美联社",
-        "source_type": "news_media",
-        "source": "https://apnews.com/article/russia-plague-trump-who-irkutsk-5aa82b8bc3d8300c551cd0e1bf91e32c",
-        "description_cn": "俄罗斯西伯利亚一鼠疫实验室研究员疑似因意外暴露感染肺鼠疫死亡,约200名接触者已被隔离观察。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_11c43e6f2baf0c5fa810",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          105.0,
-          35.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_11c43e6f2baf0c5fa810",
-        "published_at": "2026-10-08",
-        "disease_id": "unclassified-0dd845c6",
-        "disease_name_zh": "肺鼠疫",
-        "location": "伊尔库茨克",
-        "continent": "亚洲",
-        "source_org": "美联社",
-        "source_type": "news_media",
-        "source": "https://apnews.com/article/russia-plague-trump-who-irkutsk-5aa82b8bc3d8300c551cd0e1bf91e32c",
-        "description_cn": "俄罗斯西伯利亚一鼠疫实验室研究员疑似因意外暴露感染肺鼠疫死亡,约200名接触者已被隔离观察。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_51eacf6f9ba4e655d5b2",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.0,
-          46.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_51eacf6f9ba4e655d5b2",
-        "published_at": "2026-10-08",
-        "disease_id": "unclassified-2b4038da",
-        "disease_name_zh": "基孔肯雅热",
-        "location": "法国法兰西岛大区马恩河谷省诺让-苏尔-马尔讷",
-        "continent": "欧洲",
-        "source_org": "法国公共卫生局法兰西岛大区分局",
-        "source_type": "other_open_source",
-        "source": "https://www.santepubliquefrance.fr/regions-et-territoires/ile-de-france/bulletin-regional/surveillance-sanitaire-en-ile-de-france-bulletin-du-8-octobre-2026",
-        "description_cn": "法国法兰西岛诺让-苏尔-马尔讷发生基孔肯雅热本土聚集疫情,确诊6例,为该地区首次。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_51c29141c0a3a385e44d",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.2,
-          22.3
-        ]
-      },
-      "properties": {
-        "event_id": "evt_51c29141c0a3a385e44d",
-        "published_at": "2026-10-08",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "中国香港",
-        "continent": "亚洲",
-        "source_org": "香港卫生署卫生防护中心",
-        "source_type": "other_open_source",
-        "source": "https://www.chp.gov.hk/files/pdf/df_imported_cases_and_overseas_figures_chi.pdf",
-        "description_cn": "截至2026年10月8日,香港录得2例本地及31例境外输入登革热个案。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_e19a54912729adc79f1a",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.8,
-          45.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_e19a54912729adc79f1a",
-        "published_at": "2026-10-08",
-        "disease_id": "unclassified-63fe91f7",
-        "disease_name_zh": "西尼罗病毒",
-        "location": "法国奥弗涅-罗讷-阿尔卑斯大区",
-        "continent": "欧洲",
-        "source_org": "法国公共卫生局",
-        "source_type": "other_open_source",
-        "source": "https://www.santepubliquefrance.fr/index.php/regions-et-territoires/auvergne-rhone-alpes/bulletin-regional/surveillance-sanitaire-en-auvergne-rhone-alpes-bulletin-du-8-octobre-2026",
-        "description_cn": "法国奥弗涅-罗讷-阿尔卑斯大区通报6例本地感染西尼罗病毒病例。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_c571359b92cb46ba5023",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          104.3,
-          52.3
-        ]
-      },
-      "properties": {
-        "event_id": "evt_c571359b92cb46ba5023",
-        "published_at": "2026-10-08",
-        "disease_id": "unclassified-34114b01",
-        "disease_name_zh": "鼠疫(疑似)",
-        "location": "俄罗斯伊尔库次克州",
-        "continent": "亚洲",
-        "source_org": "台湾疾病管制署（转述WHO及俄罗斯当局资讯）",
-        "source_type": "news_media",
-        "source": "https://today.line.me/tw/v3/article/0MWY13P",
-        "description_cn": "俄罗斯伊尔库次克州鼠疫研究所一名员工疑似因肺鼠疫死亡,并传出第二例疑似病例,俄罗斯当局否认,WHO正持续查证。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_211f54f9c418b67bf2a6",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          104.3,
-          52.3
-        ]
-      },
-      "properties": {
-        "event_id": "evt_211f54f9c418b67bf2a6",
-        "published_at": "2026-10-08",
-        "disease_id": "unclassified-14ad767a",
-        "disease_name_zh": "不明原因肺炎(疑似鼠疫,未确诊)",
-        "location": "俄罗斯伊尔库茨克州",
-        "continent": "亚洲",
-        "source_org": "台湾卫生福利部疾病管制署",
-        "source_type": "news_media",
-        "source": "https://today.line.me/tw/v3/article/JPyvj8P",
-        "description_cn": "俄伊尔库茨克州鼠疫研究所1名员工患严重肺炎,2例疑似鼠疫死亡未获官方证实,WHO正调查。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_83058387af90b7d3996e",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_83058387af90b7d3996e",
-        "published_at": "2026-10-08",
-        "disease_id": "unclassified-bd2aa534",
-        "disease_name_zh": "鼠疫疑似/不明原因肺炎",
-        "location": "中国台湾",
-        "continent": "亚洲",
-        "source_org": "台湾卫生福利部疾病管制署",
-        "source_type": "official_health_authority",
-        "source": "https://www.cdc.gov.tw/Bulletin/Detail/ZSgA4XCBC3WbeC0Wb8Em-g?typeId=9",
-        "description_cn": "俄罗斯伊尔库茨克州鼠疫研究所员工疑似不明原因肺炎2例死亡,WHO称当地未确认鼠疫。",
-        "data_quality_score": 88
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_6dbaecd9037276086c7e",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_6dbaecd9037276086c7e",
-        "published_at": "2026-10-08",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "中国台湾",
-        "continent": "亚洲",
-        "source_org": "台湾卫生福利部疾病管制署",
-        "source_type": "official_health_authority",
-        "source": "https://www.cdc.gov.tw/Bulletin/Detail/JvaaM_Xplh7dCJenqv0xiw?typeId=9",
-        "description_cn": "台湾屏东县新增1例本土登革热第四型病例,患者住院治疗中,卫生单位已开展化学防治及孳生源清除。",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_396a4e30606f6011143c",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          104.3,
-          52.3
-        ]
-      },
-      "properties": {
-        "event_id": "evt_396a4e30606f6011143c",
-        "published_at": "2026-10-08",
-        "disease_id": "unclassified-8fe954f5",
-        "disease_name_zh": "不明原因肺炎(疑似鼠疫)",
-        "location": "俄罗斯西伯利亚伊尔库茨克州",
-        "continent": "亚洲",
-        "source_org": "自由时报",
-        "source_type": "news_media",
-        "source": "https://today.line.me/tw/v3/article/oqp8qQq",
-        "description_cn": "俄罗斯伊尔库茨克州鼠疫防治研究所发生不明原因肺炎,已致1死1疑死。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_cccd57507d234a21933f",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.5,
-          22.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_cccd57507d234a21933f",
-        "published_at": "2026-10-08",
-        "disease_id": "influenza",
-        "disease_name_zh": "流行性感冒",
-        "location": "中国澳门",
-        "continent": "亚洲",
-        "source_org": "澳门卫生局",
-        "source_type": "other_open_source",
-        "source": "https://www.gov.mo/zh-hant/news/1272444",
-        "description_cn": "澳门两所学校发生流感群集性感染,共14名学生患病,部分检测甲流阳性。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_e8a11b56da9ea788f66a",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.0,
-          46.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_e8a11b56da9ea788f66a",
-        "published_at": "2026-10-08",
-        "disease_id": "unclassified-2b4038da",
-        "disease_name_zh": "基孔肯雅热",
-        "location": "法国法兰西岛大区马恩河谷省Nogent-sur-Marne",
-        "continent": "欧洲",
-        "source_org": "Santepubliquefrance",
-        "source_type": "other_open_source",
-        "source": "https://www.santepubliquefrance.fr/index.php/regions-et-territoires/ile-de-france/bulletin-regional/surveillance-sanitaire-en-ile-de-france-bulletin-du-8-octobre-2026",
-        "description_cn": "法国法兰西岛Nogent-sur-Marne出现首例基孔肯雅热本土传播聚集疫情,已确认6例。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_d526acd6754363de0aff",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          105.0,
-          35.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_d526acd6754363de0aff",
-        "published_at": "2026-10-08",
-        "disease_id": "unclassified-0c12aca6",
-        "disease_name_zh": "鼠疫(疑似肺鼠疫)",
-        "location": "伊尔库茨克",
-        "continent": "亚洲",
-        "source_org": "NOWNEWS今日新闻",
-        "source_type": "news_media",
-        "source": "https://today.line.me/tw/v3/article/Nv53eKG",
-        "description_cn": "俄罗斯一研究所女技术员离奇死亡,WHO确认当地无鼠疫病例报告,台湾疾管署加强边境检疫。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_4669419401d0c977e62b",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.0,
-          38.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_4669419401d0c977e62b",
-        "published_at": "2026-10-08",
-        "disease_id": "unclassified-0dd845c6",
-        "disease_name_zh": "肺鼠疫",
-        "location": "俄罗斯伊尔库茨克",
-        "continent": "北美洲",
-        "source_org": "BBC",
-        "source_type": "other_open_source",
-        "source": "https://www.bbc.com/zhongwen/articles/ckwyq35pnxjno/trad",
-        "description_cn": "俄罗斯西伯利亚一名28岁女实验室技术员疑似感染肺鼠疫死亡,约200名接触者被隔离。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_a0f56e30969d528c7192",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          107.6,
-          51.8
-        ]
-      },
-      "properties": {
-        "event_id": "evt_a0f56e30969d528c7192",
-        "published_at": "2026-10-08",
-        "disease_id": "unclassified-0dd845c6",
-        "disease_name_zh": "肺鼠疫",
-        "location": "俄罗斯布里亚特",
-        "continent": "亚洲",
-        "source_org": "BBC",
-        "source_type": "other_open_source",
-        "source": "https://www.bbc.com/zhongwen/articles/ckwyq35pnxjno/trad",
-        "description_cn": "俄罗斯西伯利亚一名28岁女实验室技术员疑似感染肺鼠疫死亡,约200名接触者被隔离。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_6ccca4bd3648d4701835",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          107.8,
-          16.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_6ccca4bd3648d4701835",
-        "published_at": "2026-10-08",
-        "disease_id": "mpox",
-        "disease_name_zh": "猴痘",
-        "location": "俄罗斯莫斯科州",
-        "continent": "亚洲",
-        "source_org": "Promedmail",
-        "source_type": "promed",
-        "source": "https://www.promedmail.org/?alert_id=8735605",
-        "description_cn": "2026年10月08日 俄罗斯莫斯科州发生猴痘相关疫情,1例确诊",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_284b49768a9631175eb1",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          23.7,
-          -2.9
-        ]
-      },
-      "properties": {
-        "event_id": "evt_284b49768a9631175eb1",
-        "published_at": "2026-10-07",
-        "disease_id": "ebola-virus-disease",
-        "disease_name_zh": "埃博拉",
-        "location": "刚果民主共和国",
-        "continent": "非洲",
-        "source_org": "Mid-Day（第三方供稿）",
-        "source_type": "other_open_source",
-        "source": "https://www.arch-web.com.tw/%E7%94%9F%E6%B4%BB%E6%96%B9%E5%BC%8F/%E9%9A%8F%E7%9D%80%E7%96%AB%E6%83%85%E8%94%93%E5%BB%B6%EF%BC%8C%E8%82%AF%E5%B0%BC%E4%BA%9A%E7%A1%AE%E8%AE%A4%E9%A6%96%E4%BE%8B%E5%9F%83%E5%8D%9A%E6%8B%89%E6%AD%BB%E4%BA%A1%E7%97%85%E4%BE%8B/706791",
-        "description_cn": "肯尼亚确诊首例从刚果输入的埃博拉病例,患者在内罗毕医院死亡,追踪多名接触者并隔离21天。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_cda70ff89d5d543c0031",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_cda70ff89d5d543c0031",
-        "published_at": "2026-10-07",
-        "disease_id": "influenza",
-        "disease_name_zh": "流行性感冒",
-        "location": "中国台湾",
-        "continent": "亚洲",
-        "source_org": "早安健康",
-        "source_type": "other_open_source",
-        "source": "https://edh.tw/articles/SV6v7MS",
-        "description_cn": "台湾流感重症及死亡创5年新高,同时出现今年首例本土伤寒确诊病例。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_b4be85e974f1f41637c6",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.5,
-          48.8
-        ]
-      },
-      "properties": {
-        "event_id": "evt_b4be85e974f1f41637c6",
-        "published_at": "2026-10-07",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "法国",
-        "continent": "欧洲",
-        "source_org": "法国公共卫生局",
-        "source_type": "other_open_source",
-        "source": "https://www.santepubliquefrance.fr/maladies-a-transmission-vectorielle/chikungunya/bulletin-national/chikungunya-dengue-zika-et-west-nile-en-france-hexagonale-bulletin-de-la-surveillance-renforcee-du-7",
-        "description_cn": "2026年10月法国发布监测公报,报告本土基孔肯雅热146例、登革热6例、西尼罗病毒感染161例。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_9bcd657c158d364edace",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.2,
-          44.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_9bcd657c158d364edace",
-        "published_at": "2026-10-07",
-        "disease_id": "unclassified-63fe91f7",
-        "disease_name_zh": "西尼罗病毒",
-        "location": "沃克吕兹省",
-        "continent": "欧洲",
-        "source_org": "法国公共卫生局",
-        "source_type": "other_open_source",
-        "source": "https://www.santepubliquefrance.fr/regions-et-territoires/provence-alpes-cote-dazur-et-corse/bulletin-regional/surveillance-sanitaire-en-paca-bulletin-du-7-octobre-2026",
-        "description_cn": "法国Paca大区西尼罗病毒活跃传播,累计66例感染,近半住院。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_5e3806bce83900c003ab",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.0,
-          46.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_5e3806bce83900c003ab",
-        "published_at": "2026-10-07",
-        "disease_id": "unclassified-63fe91f7",
-        "disease_name_zh": "西尼罗病毒",
-        "location": "瓦尔省",
-        "continent": "欧洲",
-        "source_org": "法国公共卫生局",
-        "source_type": "other_open_source",
-        "source": "https://www.santepubliquefrance.fr/regions-et-territoires/provence-alpes-cote-dazur-et-corse/bulletin-regional/surveillance-sanitaire-en-paca-bulletin-du-7-octobre-2026",
-        "description_cn": "法国Paca大区西尼罗病毒活跃传播,累计66例感染,近半住院。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_44f052d655820cd818c2",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.0,
-          46.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_44f052d655820cd818c2",
-        "published_at": "2026-10-07",
-        "disease_id": "unclassified-63fe91f7",
-        "disease_name_zh": "西尼罗病毒",
-        "location": "法国普罗旺斯-阿尔卑斯-蓝色海岸大区",
-        "continent": "欧洲",
-        "source_org": "法国公共卫生局",
-        "source_type": "other_open_source",
-        "source": "https://www.santepubliquefrance.fr/regions-et-territoires/provence-alpes-cote-dazur-et-corse/bulletin-regional/surveillance-sanitaire-en-paca-bulletin-du-7-octobre-2026",
-        "description_cn": "法国Paca大区西尼罗病毒活跃传播,累计66例感染,近半住院。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_1851dace5e3ea8344323",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.4,
-          43.3
-        ]
-      },
-      "properties": {
-        "event_id": "evt_1851dace5e3ea8344323",
-        "published_at": "2026-10-07",
-        "disease_id": "unclassified-63fe91f7",
-        "disease_name_zh": "西尼罗病毒",
-        "location": "罗讷河口省",
-        "continent": "欧洲",
-        "source_org": "法国公共卫生局",
-        "source_type": "other_open_source",
-        "source": "https://www.santepubliquefrance.fr/regions-et-territoires/provence-alpes-cote-dazur-et-corse/bulletin-regional/surveillance-sanitaire-en-paca-bulletin-du-7-octobre-2026",
-        "description_cn": "法国Paca大区西尼罗病毒活跃传播,累计66例感染,近半住院。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_eca2bbfb76b474117eb9",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.1,
-          42.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_eca2bbfb76b474117eb9",
-        "published_at": "2026-10-07",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "法国科西嘉",
-        "continent": "欧洲",
-        "source_org": "法国公共卫生局",
-        "source_type": "other_open_source",
-        "source": "https://www.santepubliquefrance.fr/index.php/regions-et-territoires/provence-alpes-cote-dazur-et-corse/bulletin-regional/surveillance-sanitaire-en-corse-bulletin-du-7-octobre-2026",
-        "description_cn": "法国科西嘉2026年5月以来累计报告2例输入性登革热病例,流感及新冠活动仍维持基线水平。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_33544669df95900fa239",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          104.3,
-          52.3
-        ]
-      },
-      "properties": {
-        "event_id": "evt_33544669df95900fa239",
-        "published_at": "2026-10-07",
-        "disease_id": "unclassified-c523729d",
-        "disease_name_zh": "不明原因肺炎",
-        "location": "俄罗斯伊尔库茨克州",
-        "continent": "亚洲",
-        "source_org": "华视新闻",
-        "source_type": "news_media",
-        "source": "https://today.line.me/tw/v3/article/oqp0QV6",
-        "description_cn": "俄罗斯伊尔库茨克州防疫研究所一名28岁女技术员出现严重肺炎于10月2日死亡,初疑肺鼠疫但官方排除病原体泄漏。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_133c53dc07c739d7a70f",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.8,
-          40.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_133c53dc07c739d7a70f",
-        "published_at": "2026-10-07",
-        "disease_id": "unclassified-1cdde71e",
-        "disease_name_zh": "退伍军人症",
-        "location": "美国纽约皇后区",
-        "continent": "北美洲",
-        "source_org": "世界日报",
-        "source_type": "academic",
-        "source": "https://www.worldjournal.com/wj/story/121390/9799584",
-        "description_cn": "纽约市皇后区北岸大厦2名居民确诊退伍军人症,史泰登岛一公寓供水系统检出退伍军人菌,卫生局已介入调查。",
-        "data_quality_score": 88
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_9f38a60a88a4cd045142",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.1,
-          40.6
-        ]
-      },
-      "properties": {
-        "event_id": "evt_9f38a60a88a4cd045142",
-        "published_at": "2026-10-07",
-        "disease_id": "unclassified-1cdde71e",
-        "disease_name_zh": "退伍军人症",
-        "location": "美国纽约史泰登岛",
-        "continent": "北美洲",
-        "source_org": "世界日报",
-        "source_type": "academic",
-        "source": "https://www.worldjournal.com/wj/story/121390/9799584",
-        "description_cn": "纽约市皇后区北岸大厦2名居民确诊退伍军人症,史泰登岛一公寓供水系统检出退伍军人菌,卫生局已介入调查。",
-        "data_quality_score": 88
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_a26479af3495871b01df",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_a26479af3495871b01df",
-        "published_at": "2026-10-07",
-        "disease_id": "influenza",
-        "disease_name_zh": "流行性感冒",
-        "location": "中国台湾",
-        "continent": "亚洲",
-        "source_org": "优活健康网",
-        "source_type": "other_open_source",
-        "source": "https://www.uho.com.tw/article-70455.html",
-        "description_cn": "台湾流感疫情处流行期,单周新增219例重症及44例死亡,A型流感为主,社区传播风险高。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_a23cd6b94ab75def9c86",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_a23cd6b94ab75def9c86",
-        "published_at": "2026-10-07",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "中国台湾",
-        "continent": "亚洲",
-        "source_org": "Mid-Day",
-        "source_type": "other_open_source",
-        "source": "https://www.arch-web.com.tw/%E7%94%9F%E6%B4%BB%E6%96%B9%E5%BC%8F/10-%E6%9C%88%E7%AC%AC%E4%B8%80%E5%91%A8%EF%BC%8C%E5%BE%B7%E9%87%8C%E6%8A%A5%E5%91%8A%E4%BA%86-98-%E4%BE%8B%E7%99%BB%E9%9D%A9%E7%83%AD%E7%97%85%E4%BE%8B%EF%BC%8C%E6%80%BB%E6%95%B0%E8%BE%BE%E5%88%B0-695/706809",
-        "description_cn": "德里10月第一周新增98例登革热病例,年内累计695例,无死亡报告。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_5aa6dcff2109870f2fdb",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.0,
-          46.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_5aa6dcff2109870f2fdb",
-        "published_at": "2026-10-07",
-        "disease_id": "salmonellosis",
-        "disease_name_zh": "沙门氏菌病",
-        "location": "法国",
-        "continent": "欧洲",
-        "source_org": "法国公共卫生局",
-        "source_type": "other_open_source",
-        "source": "https://www.santepubliquefrance.fr/salmonellose/article/nationwide-outbreak-salmonella-enteritidis-linked-consumption-pumpkin-seeds-france-2026",
-        "description_cn": "2026年法国暴发肠炎沙门氏菌疫情,源头为本土南瓜籽,81人感染,已启动召回。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_cecc12c5f98988f3f412",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.5,
-          22.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_cecc12c5f98988f3f412",
-        "published_at": "2026-10-07",
-        "disease_id": "influenza",
-        "disease_name_zh": "流行性感冒",
-        "location": "中国澳门",
-        "continent": "亚洲",
-        "source_org": "澳门卫生局",
-        "source_type": "other_open_source",
-        "source": "https://www.gov.mo/zh-hant/news/1272076",
-        "description_cn": "澳门一所女子中学发生流感样疾病群集,7名学生发病,其中4人甲流感病毒阳性。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_7f605c402153bf11dad7",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.5,
-          27.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_7f605c402153bf11dad7",
-        "published_at": "2026-10-07",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "美国佛罗里达州布劳沃德县",
-        "continent": "北美洲",
-        "source_org": "CBS新闻迈阿密",
-        "source_type": "news_media",
-        "source": "https://www.cbsnews.com/miami/video/health-officials-confirm-first-human-case-of-dengue-fever-in-broward-county",
-        "description_cn": "美国佛罗里达州布劳沃德县确认首例本地感染登革热病例,卫生部门正加强监测与防控。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_f87f7d5e5145df75a22a",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.0,
-          46.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_f87f7d5e5145df75a22a",
-        "published_at": "2026-10-07",
-        "disease_id": "unclassified-ff8bd351",
-        "disease_name_zh": "基孔肯雅热、西尼罗病毒",
-        "location": "法国普罗旺斯-阿尔卑斯-蓝色海岸大区",
-        "continent": "欧洲",
-        "source_org": "Santepubliquefrance",
-        "source_type": "other_open_source",
-        "source": "https://www.santepubliquefrance.fr/index.php/regions-et-territoires/provence-alpes-cote-dazur-et-corse/bulletin-regional/surveillance-sanitaire-en-paca-bulletin-du-7-octobre-2026",
-        "description_cn": "法国Paca大区基孔肯雅热本土传播及西尼罗病毒感染持续流行。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_a2e9796d24c4b5fb20a5",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.4,
-          43.3
-        ]
-      },
-      "properties": {
-        "event_id": "evt_a2e9796d24c4b5fb20a5",
-        "published_at": "2026-10-07",
-        "disease_id": "unclassified-ff8bd351",
-        "disease_name_zh": "基孔肯雅热、西尼罗病毒",
-        "location": "罗讷河口省",
-        "continent": "欧洲",
-        "source_org": "Santepubliquefrance",
-        "source_type": "other_open_source",
-        "source": "https://www.santepubliquefrance.fr/index.php/regions-et-territoires/provence-alpes-cote-dazur-et-corse/bulletin-regional/surveillance-sanitaire-en-paca-bulletin-du-7-octobre-2026",
-        "description_cn": "法国Paca大区基孔肯雅热本土传播及西尼罗病毒感染持续流行。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_7a29106f3bfec5ad46ec",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.2,
-          44.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_7a29106f3bfec5ad46ec",
-        "published_at": "2026-10-07",
-        "disease_id": "unclassified-ff8bd351",
-        "disease_name_zh": "基孔肯雅热、西尼罗病毒",
-        "location": "沃克吕兹省",
-        "continent": "欧洲",
-        "source_org": "Santepubliquefrance",
-        "source_type": "other_open_source",
-        "source": "https://www.santepubliquefrance.fr/index.php/regions-et-territoires/provence-alpes-cote-dazur-et-corse/bulletin-regional/surveillance-sanitaire-en-paca-bulletin-du-7-octobre-2026",
-        "description_cn": "法国Paca大区基孔肯雅热本土传播及西尼罗病毒感染持续流行。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_3120aabb85b435a37df0",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.0,
-          46.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_3120aabb85b435a37df0",
-        "published_at": "2026-10-07",
-        "disease_id": "unclassified-ff8bd351",
-        "disease_name_zh": "基孔肯雅热、西尼罗病毒",
-        "location": "瓦尔省",
-        "continent": "欧洲",
-        "source_org": "Santepubliquefrance",
-        "source_type": "other_open_source",
-        "source": "https://www.santepubliquefrance.fr/index.php/regions-et-territoires/provence-alpes-cote-dazur-et-corse/bulletin-regional/surveillance-sanitaire-en-paca-bulletin-du-7-octobre-2026",
-        "description_cn": "法国Paca大区基孔肯雅热本土传播及西尼罗病毒感染持续流行。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_8d5cddc60a336780ba0c",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_8d5cddc60a336780ba0c",
-        "published_at": "2026-10-07",
-        "disease_id": "unclassified-82d1c8a7",
-        "disease_name_zh": "伤寒",
-        "location": "中国台湾",
-        "continent": "亚洲",
-        "source_org": "Yahoo",
-        "source_type": "news_media",
-        "source": "https://tw.news.yahoo.com/%E4%BB%8A%E5%B9%B4%E9%A6%96%E4%BE%8B%E6%9C%AC%E5%9C%9F%E5%82%B7%E5%AF%92-%E6%9B%BE%E5%90%83%E7%94%9F%E9%AD%9A%E7%89%87-4%E5%BA%A6%E5%B0%B1%E9%86%AB%E6%89%8D%E7%A2%BA%E8%A8%BA-%E7%96%BE%E7%AE%A1%E7%BD%B2%E6%8F%AD%E9%A0%90%E9%98%B2%E9%97%9C%E9%8D%B5-084043598.html",
-        "description_cn": "台湾疾管署公布今年首例本土伤寒病例,中部30多岁女性生食海鲜后感染,住院一周康复出院。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_eeae3b1baaba2458d2fe",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.0,
-          38.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_eeae3b1baaba2458d2fe",
-        "published_at": "2026-10-07",
-        "disease_id": "unclassified-e2429767",
-        "disease_name_zh": "肺鼠疫(疑似,实际确诊为肺炎)",
-        "location": "俄罗斯伊尔库茨克",
-        "continent": "北美洲",
-        "source_org": "France24",
-        "source_type": "other_open_source",
-        "source": "https://www.france24.com/en/europe/20261006-trump-says-he-will-speak-to-putin-over-reported-plague-death-in-russia",
-        "description_cn": "俄罗斯伊尔库茨克一所抗鼠疫研究所一名28岁女员工疑似因实验室事故感染肺鼠疫死亡,病因未确认。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_b1a538c12109fc0ee020",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_b1a538c12109fc0ee020",
-        "published_at": "2026-10-07",
-        "disease_id": "influenza",
-        "disease_name_zh": "流行性感冒",
-        "location": "中国台湾",
-        "continent": "亚洲",
-        "source_org": "Ettoday",
-        "source_type": "news_media",
-        "source": "https://health.ettoday.net/news/3249958",
-        "description_cn": "台湾流感处流行高峰,上周新增219例重症、44例死亡,创5年新高;新冠疫情下降但仍处流行期。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_575778b99919a0771e14",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          23.7,
-          -2.9
-        ]
-      },
-      "properties": {
-        "event_id": "evt_575778b99919a0771e14",
-        "published_at": "2026-10-06",
-        "disease_id": "ebola-virus-disease",
-        "disease_name_zh": "埃博拉",
-        "location": "刚果民主共和国",
-        "continent": "非洲",
-        "source_org": "路透社",
-        "source_type": "other_open_source",
-        "source": "https://www.reuters.com/business/healthcare-pharmaceuticals/kenya-confirms-first-ebola-case-imported-congo-patient-has-died-2026-10-06",
-        "description_cn": "肯尼亚确诊首例埃博拉病例,从刚果(金)返回的肯尼亚公民在内罗毕死亡,追踪28名接触者。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_303bff485fcb7829f94e",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_303bff485fcb7829f94e",
-        "published_at": "2026-10-06",
-        "disease_id": "unclassified-c523729d",
-        "disease_name_zh": "不明原因肺炎",
-        "location": "中国台湾",
-        "continent": "亚洲",
-        "source_org": "台湾疾病管制署",
-        "source_type": "official_health_authority",
-        "source": "https://www.cdc.gov.tw/Bulletin/Detail/tfHqeDmxP80662NPXLwWYA?typeId=9",
-        "description_cn": "俄罗斯伊尔库茨克州1名实验室技术人员死于不明原因肺炎,俄方排除鼠疫及病原体外泄。",
-        "data_quality_score": 88
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_2ab0780ee0204cf5b3f1",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          104.3,
-          52.3
-        ]
-      },
-      "properties": {
-        "event_id": "evt_2ab0780ee0204cf5b3f1",
-        "published_at": "2026-10-06",
-        "disease_id": "unclassified-da547124",
-        "disease_name_zh": "未明确(严重肺炎,病原体待查)",
-        "location": "俄罗斯伊尔库茨克州",
-        "continent": "亚洲",
-        "source_org": "台湾卫生福利部疾病管制署",
-        "source_type": "news_media",
-        "source": "https://health.ettoday.net/news/3250111",
-        "description_cn": "俄罗斯伊尔库茨克州一名28岁女实验室技术员因严重肺炎死亡,病原体未确定。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_62b4fa63bc4a5498e024",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_62b4fa63bc4a5498e024",
-        "published_at": "2026-10-06",
-        "disease_id": "covid-19",
-        "disease_name_zh": "新型冠状病毒感染",
-        "location": "中国台湾",
-        "continent": "亚洲",
-        "source_org": "台湾卫生福利部疾病管制署",
-        "source_type": "official_health_authority",
-        "source": "https://www.cdc.gov.tw/Bulletin/Detail/tC7VIc05_kkg8wOlIPpQIw?typeId=9",
-        "description_cn": "台湾流感及新冠疫情处于流行期,第39周流感新增219例重症44例死亡,新冠新增37例重症16例死亡。",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_e856b90444546d0fc57e",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_e856b90444546d0fc57e",
-        "published_at": "2026-10-06",
-        "disease_id": "influenza",
-        "disease_name_zh": "流行性感冒",
-        "location": "中国台湾",
-        "continent": "亚洲",
-        "source_org": "台湾疾病管制署",
-        "source_type": "other_open_source",
-        "source": "https://n.yam.com/Article/20261007550242",
-        "description_cn": "台湾流感处流行期,单周新增219例重症及44例死亡,病毒以A型为主,双十连假人潮聚集增加感染风险。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_d3bf4f79c00381b79187",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_d3bf4f79c00381b79187",
-        "published_at": "2026-10-06",
-        "disease_id": "influenza",
-        "disease_name_zh": "流行性感冒",
-        "location": "中国台湾",
-        "continent": "亚洲",
-        "source_org": "台湾卫生福利部疾病管制署",
-        "source_type": "news_media",
-        "source": "https://more-news.tw/736288",
-        "description_cn": "台湾流感疫情处高峰,单周新增219例重症、44例死亡,以A型H1N1为主;新冠疫情下降但仍流行,新增37例本土重症、16",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_e317896a9ab52cb046d3",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -77.7,
-          41.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_e317896a9ab52cb046d3",
-        "published_at": "2026-10-06",
-        "disease_id": "measles",
-        "disease_name_zh": "麻疹",
-        "location": "美国宾夕法尼亚州",
-        "continent": "北美洲",
-        "source_org": "世界日报",
-        "source_type": "academic",
-        "source": "https://www.worldjournal.com/wj/story/124996/9792089",
-        "description_cn": "美国宾州2026年麻疹疫情持续扩散,累计确诊943例,39个郡出现病例,176人住院,5人死亡。",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_3ee27607898fe9a03c12",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_3ee27607898fe9a03c12",
-        "published_at": "2026-10-06",
-        "disease_id": "unclassified-82d1c8a7",
-        "disease_name_zh": "伤寒",
-        "location": "中国台湾",
-        "continent": "亚洲",
-        "source_org": "ETtoday健康云",
-        "source_type": "news_media",
-        "source": "https://health.ettoday.net/news/3249964",
-        "description_cn": "台湾公布今年首例本土伤寒,中部30多岁女性因生食确诊,已住院康复。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_4d13012b2dbef6aa7900",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          29.9,
-          1.9
-        ]
-      },
-      "properties": {
-        "event_id": "evt_4d13012b2dbef6aa7900",
-        "published_at": "2026-10-06",
-        "disease_id": "ebola-virus-disease",
-        "disease_name_zh": "埃博拉",
-        "location": "刚果民主共和国伊图里省",
-        "continent": "非洲",
-        "source_org": "Medicalxpress",
-        "source_type": "other_open_source",
-        "source": "https://medicalxpress.com/news/2026-10-kenya-ebola-death.html",
-        "description_cn": "肯尼亚报告首例埃博拉死亡病例,一名在刚果(金)生活的肯尼亚男子经乌干达飞往内罗毕后确诊并去世。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_035e132239be6512799e",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_035e132239be6512799e",
-        "published_at": "2026-10-06",
-        "disease_id": "unclassified-82d1c8a7",
-        "disease_name_zh": "伤寒",
-        "location": "中国台湾",
-        "continent": "亚洲",
-        "source_org": "CDC",
-        "source_type": "official_health_authority",
-        "source": "https://www.cdc.gov.tw/Bulletin/Detail/VkWKnzSuPKHiKFvrJ-xo0A?typeId=9",
-        "description_cn": "台湾公布今年首例本土伤寒病例,中部女性生食海鲜后发病住院,已康复出院,累计接触者5人。",
-        "data_quality_score": 88
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_d7547bbdee83c4a1c85d",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_d7547bbdee83c4a1c85d",
-        "published_at": "2026-10-06",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "中国台湾",
-        "continent": "亚洲",
-        "source_org": "Substack",
-        "source_type": "news_media",
-        "source": "https://outbreaknewstoday.substack.com/p/taiwan-reports-12th-locally-transmitted",
-        "description_cn": "台湾彰化县新增1例本土登革热病例,疑为社区聚集事件,全台累计178例确诊。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_51c249fa7143976a07c5",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.5,
-          27.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_51c249fa7143976a07c5",
-        "published_at": "2026-10-06",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "美国佛罗里达州",
-        "continent": "北美洲",
-        "source_org": "Usatoday",
-        "source_type": "news_media",
-        "source": "https://www.usatoday.com/story/news/state/florida/2026/10/05/florida-dengue-fever-cases-tampa-hillsborough/92100649007",
-        "description_cn": "2026年佛罗里达州报告252例本地感染登革热,主要集中在希尔斯伯勒县。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_c8c01559a321edc22d2b",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.5,
-          27.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_c8c01559a321edc22d2b",
-        "published_at": "2026-10-06",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "美国佛罗里达州布劳沃德县",
-        "continent": "北美洲",
-        "source_org": "Cbsnews",
-        "source_type": "news_media",
-        "source": "https://www.cbsnews.com/miami/news/broward-county-locally-acquired-dengue-case-mosquito-advisory-october-2026",
-        "description_cn": "美国佛罗里达州布劳沃德县确诊1例本地感染登革热病例,当局发布蚊虫防控提示。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_aaabea23b19d482f8710",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -77.7,
-          41.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_aaabea23b19d482f8710",
-        "published_at": "2026-10-06",
-        "disease_id": "measles",
-        "disease_name_zh": "麻疹",
-        "location": "宾夕法尼亚州",
-        "continent": "北美洲",
-        "source_org": "PA",
-        "source_type": "official_health_authority",
-        "source": "https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out8",
-        "description_cn": "宾州爆发麻疹疫情,累计确诊1,004例,波及39个县,198人住院,5人死亡,已大规模开展MMR疫苗接种。",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_788ad4724845f0b8c070",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -75.8,
-          43.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_788ad4724845f0b8c070",
-        "published_at": "2026-10-06",
-        "disease_id": "measles",
-        "disease_name_zh": "麻疹",
-        "location": "美国纽约州",
-        "continent": "北美洲",
-        "source_org": "France24",
-        "source_type": "other_open_source",
-        "source": "https://www.france24.com/en/americas/20261005-new-york-declares-statewide-disaster-emergency-as-measles-cases-rise",
-        "description_cn": "纽约州因麻疹疫情宣布灾难紧急状态,今年已报告108例。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_1c9f9093680ed43e0fe6",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -77.7,
-          41.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_1c9f9093680ed43e0fe6",
-        "published_at": "2026-10-06",
-        "disease_id": "measles",
-        "disease_name_zh": "麻疹",
-        "location": "美国宾夕法尼亚州",
-        "continent": "北美洲",
-        "source_org": "France24",
-        "source_type": "other_open_source",
-        "source": "https://www.france24.com/en/americas/20261005-new-york-declares-statewide-disaster-emergency-as-measles-cases-rise",
-        "description_cn": "纽约州因麻疹疫情宣布灾难紧急状态,今年已报告108例。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_c1e483297e7bfa4cb667",
+      "id": "evt_3372047e22be61ce28a9",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -2244,209 +12,1169 @@
         ]
       },
       "properties": {
-        "event_id": "evt_c1e483297e7bfa4cb667",
-        "published_at": "2026-10-05",
-        "disease_id": "unclassified-2b4038da",
-        "disease_name_zh": "基孔肯雅热",
-        "location": "印度",
+        "event_id": "evt_3372047e22be61ce28a9",
+        "published_at": "2026-12-11",
+        "disease_id": "nipah-virus-infection",
+        "disease_name_zh": "尼帕病毒感染",
+        "location": "印度 / 泰伦加纳邦",
         "continent": "亚洲",
-        "source_org": "欧洲疾病预防控制中心",
-        "source_type": "official_health_authority",
-        "source": "https://www.ecdc.europa.eu/en/chikungunya-monthly",
-        "description_cn": "2026年多国持续暴发基孔肯雅热疫情,美洲近20万例死亡87例,亚洲非洲也大量报告。",
-        "data_quality_score": 88
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_05f496f862ffb6b8b60a",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -55.0,
-          -10.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_05f496f862ffb6b8b60a",
-        "published_at": "2026-10-05",
-        "disease_id": "unclassified-2b4038da",
-        "disease_name_zh": "基孔肯雅热",
-        "location": "巴西",
-        "continent": "南美洲",
-        "source_org": "欧洲疾病预防控制中心",
-        "source_type": "official_health_authority",
-        "source": "https://www.ecdc.europa.eu/en/chikungunya-monthly",
-        "description_cn": "2026年多国持续暴发基孔肯雅热疫情,美洲近20万例死亡87例,亚洲非洲也大量报告。",
-        "data_quality_score": 88
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_67e7ae08bd00ad1f7f99",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -64.0,
-          -34.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_67e7ae08bd00ad1f7f99",
-        "published_at": "2026-10-05",
-        "disease_id": "unclassified-2b4038da",
-        "disease_name_zh": "基孔肯雅热",
-        "location": "阿根廷",
-        "continent": "南美洲",
-        "source_org": "欧洲疾病预防控制中心",
-        "source_type": "official_health_authority",
-        "source": "https://www.ecdc.europa.eu/en/chikungunya-monthly",
-        "description_cn": "2026年多国持续暴发基孔肯雅热疫情,美洲近20万例死亡87例,亚洲非洲也大量报告。",
-        "data_quality_score": 88
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_0bdd60500830bf07309e",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          57.5,
-          -20.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_0bdd60500830bf07309e",
-        "published_at": "2026-10-05",
-        "disease_id": "unclassified-2b4038da",
-        "disease_name_zh": "基孔肯雅热",
-        "location": "毛里求斯",
-        "continent": "非洲",
-        "source_org": "欧洲疾病预防控制中心",
-        "source_type": "official_health_authority",
-        "source": "https://www.ecdc.europa.eu/en/chikungunya-monthly",
-        "description_cn": "2026年多国持续暴发基孔肯雅热疫情,美洲近20万例死亡87例,亚洲非洲也大量报告。",
-        "data_quality_score": 88
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_0e2c36e3552ca0f5873f",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -75.8,
-          43.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_0e2c36e3552ca0f5873f",
-        "published_at": "2026-10-05",
-        "disease_id": "measles",
-        "disease_name_zh": "麻疹",
-        "location": "美国纽约州",
-        "continent": "北美洲",
-        "source_org": "Spectrum Noticias",
-        "source_type": "other_open_source",
-        "source": "https://spectrumnoticias.com/ny/nyc/mornings-on-1/2026/10/05/hochul-declares-state-disaster-emergency-over-growing-measles-cases",
-        "description_cn": "美国纽约州麻疹病例激增,州长宣布灾难紧急状态以加强疫苗接种。",
+        "source_org": "台湾疾病管制署 / NOWNEWS今日新闻 / 中央社",
+        "source_type": "news_aggregator",
+        "source": "https://today.line.me/tw/v3/article/yzOqkkB",
+        "description_cn": "印度泰伦加纳州立百病毒疫情持续,累计6例确诊5例死亡,疑与受污染棕榈酒有关。",
         "data_quality_score": 92
       }
     },
     {
       "type": "Feature",
-      "id": "evt_f438a1462328a51b76f8",
+      "id": "evt_d1d2ee0039908a6e2cc2",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          138.0,
-          36.0
+          127.5,
+          37.0
         ]
       },
       "properties": {
-        "event_id": "evt_f438a1462328a51b76f8",
-        "published_at": "2026-10-03",
+        "event_id": "evt_d1d2ee0039908a6e2cc2",
+        "published_at": "2026-12-11",
         "disease_id": "influenza",
         "disease_name_zh": "流行性感冒",
-        "location": "日本",
+        "location": "韩国",
         "continent": "亚洲",
-        "source_org": "镜报（转述台湾疾管署疫情警讯）",
-        "source_type": "news_media",
-        "source": "https://tw.news.yahoo.com/%E6%97%A5%E6%9C%AC%E6%B5%81%E6%84%9F%E7%96%AB%E6%83%85%E9%80%A39%E9%80%B1%E4%B8%8A%E5%8D%87-%E7%97%85%E4%BE%8B%E7%82%BA%E5%8E%BB%E5%B9%B410%E5%80%8D-%E7%96%BE%E7%AE%A1%E7%BD%B2%E7%B1%B2-%E5%B7%A6%E6%B5%81%E5%8F%B3%E6%96%B0-%E5%86%8D%E5%87%BA%E5%9C%8B-074400309.html",
-        "description_cn": "日本流感疫情连续9周上升,第38周定点监测病例较前一周增53%,为去年同期10倍,主要流行株H1N1。",
+        "source_org": "韩国每日经济",
+        "source_type": "other_open_source",
+        "source": "https://www.mk.co.kr/en/society/12231851",
+        "description_cn": "韩国流感流行:第49周(11月29日至12月5日),全国223家医院级哨点机构记录流感住院患者1738例,创2020年1月第2周以来新高;流感阳性者报告死亡86例(包含死亡前30日内确诊流感但流感并非直接死因者),住院患者中65岁及以上占68.4%。",
         "data_quality_score": 92
       }
     },
     {
       "type": "Feature",
-      "id": "evt_801c45dcd2251b18db8a",
+      "id": "evt_d0b97e9a94de92f74c38",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          104.3,
-          52.3
+          121.0,
+          23.7
         ]
       },
       "properties": {
-        "event_id": "evt_801c45dcd2251b18db8a",
-        "published_at": "2026-10-02",
-        "disease_id": "unclassified-8713decc",
-        "disease_name_zh": "不明原因肺炎(疑似肺鼠疫,未确认)",
-        "location": "俄罗斯伊尔库茨克州",
+        "event_id": "evt_d0b97e9a94de92f74c38",
+        "published_at": "2026-12-11",
+        "disease_id": "measles",
+        "disease_name_zh": "麻疹",
+        "location": "中国 / 台湾",
         "continent": "亚洲",
-        "source_org": "NOWNEWS今日新闻",
-        "source_type": "news_media",
-        "source": "https://today.line.me/tw/v3/article/PGzgQl5",
-        "description_cn": "俄罗斯西伯利亚伊尔库茨克州一名28岁女性实验室技术人员疑感染肺鼠疫死亡,扩大检验未发现特殊病原体。",
-        "data_quality_score": 80
+        "source_org": "台湾疾病管制署",
+        "source_type": "official_health_authority",
+        "source": "https://www.cdc.gov.tw/Bulletin/Detail/vNeFJtEDxISUrJQdVB528g?typeId=48",
+        "description_cn": "台湾2026年累计报告9例境外移入麻疹,感染地涉及越南等8国。",
+        "data_quality_score": 100
       }
     },
     {
       "type": "Feature",
-      "id": "evt_21d53e44925ac0e56601",
+      "id": "evt_2a649bb26233e665ab4c",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          104.3,
-          52.3
+          121.774,
+          12.8797
         ]
       },
       "properties": {
-        "event_id": "evt_21d53e44925ac0e56601",
-        "published_at": "2026-10-02",
-        "disease_id": "unclassified-f8235f9b",
-        "disease_name_zh": "不明原因肺炎(疑涉鼠疫,后未确认)",
-        "location": "俄罗斯伊尔库茨克州",
+        "event_id": "evt_2a649bb26233e665ab4c",
+        "published_at": "2026-12-10",
+        "disease_id": "dengue",
+        "disease_name_zh": "登革热",
+        "location": "菲律宾 / 碧瑶市",
         "continent": "亚洲",
-        "source_org": "台湾卫生福利部疾病管制署",
+        "source_org": "菲律宾每日问询者报",
         "source_type": "news_media",
-        "source": "https://today.line.me/tw/v3/article/DRjE9ZX",
-        "description_cn": "俄罗斯伊尔库茨克州28岁女实验室人员疑因不明原因肺炎死亡,接触者仅见普通呼吸道病毒。",
-        "data_quality_score": 80
+        "source": "https://newsinfo.inquirer.net/2355312/baguios-denguerra-tapping-data-communities-in-fight-vs-dengue",
+        "description_cn": "菲律宾碧瑶市登革热病例数下降,社区持续开展灭蚊防控行动",
+        "data_quality_score": 92
       }
     },
     {
       "type": "Feature",
-      "id": "evt_5529a641f4e57e1f8555",
+      "id": "evt_322a34a0e2b56460e00a",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          104.3,
-          52.3
+          29.9,
+          1.9
         ]
       },
       "properties": {
-        "event_id": "evt_5529a641f4e57e1f8555",
-        "published_at": "2026-10-02",
-        "disease_id": "unclassified-8fe954f5",
-        "disease_name_zh": "不明原因肺炎(疑似鼠疫)",
-        "location": "俄罗斯伊尔库茨克州",
+        "event_id": "evt_322a34a0e2b56460e00a",
+        "published_at": "2026-12-10",
+        "disease_id": "ebola-virus-disease",
+        "disease_name_zh": "埃博拉",
+        "location": "刚果民主共和国 / 伊图里省；刚果民主共和国 / 北基伍省 / 贝尼；刚果民主共和国 / 伊图里省 / 布尼亚",
+        "continent": "非洲",
+        "source_org": "新华社/中国日报",
+        "source_type": "other_open_source",
+        "source": "https://www.chinadailyasia.com/article/644037",
+        "description_cn": "刚果(金)东部埃博拉疫情持续,累计12888例、死亡6416例,暴力冲突阻碍防控。",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_4a1ea4557f35b4b581d8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.0,
+          35.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_4a1ea4557f35b4b581d8",
+        "published_at": "2026-12-10",
+        "disease_id": "influenza",
+        "disease_name_zh": "流行性感冒",
+        "location": "中国 / 内蒙古自治区 / 兴安盟",
         "continent": "亚洲",
-        "source_org": "华视新闻",
+        "source_org": "兴安盟疾病预防控制中心",
+        "source_type": "other_open_source",
+        "source": "https://feng.ifeng.com/c/8yiYX2pt8T7",
+        "description_cn": "兴安盟监测显示流感中流行,近一周检出甲流H1N1等18例,预计12月末达高峰。",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_1a163a5b123ac0aee81d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.0,
+          38.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_1a163a5b123ac0aee81d",
+        "published_at": "2026-12-10",
+        "disease_id": "measles",
+        "disease_name_zh": "麻疹",
+        "location": "美国 / 维吉尼亚州",
+        "continent": "北美洲",
+        "source_org": "精准医疗网",
+        "source_type": "other_open_source",
+        "source": "https://life.tw/article/%E7%BE%8E%E5%9C%8B%E7%B6%AD%E5%90%89%E5%B0%BC%E4%BA%9E%E5%B7%9E%E7%88%86%E7%99%BC%E9%BA%BB%E7%96%B9%E7%96%AB%E6%83%85-%E7%B4%AF%E8%A8%8858%E4%BE%8B%E7%95%B6%E5%B1%80%E6%80%A5%E7%B1%B2%E6%89%93%E7%96%AB%E8%8B%97-3257232",
+        "description_cn": "维吉尼亚州爆发麻疹疫情,累计58例,当局急呼接种疫苗防扩散。",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_f491684c6556c7e27398",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0,
+          23.7
+        ]
+      },
+      "properties": {
+        "event_id": "evt_f491684c6556c7e27398",
+        "published_at": "2026-12-10",
+        "disease_id": "multiple-respiratory-pathogens",
+        "disease_name_zh": "多种呼吸道病原体",
+        "location": "中国 / 台湾",
+        "continent": "亚洲",
+        "source_org": "台湾疾病管制署",
+        "source_type": "official_health_authority",
+        "source": "https://www.cdc.gov.tw/Bulletin/Detail/BQQpLHWTQB_13rCLMndqIw?typeId=9",
+        "description_cn": "台湾疾管署澄清未侦测到新病毒,为多种呼吸道病原体同时流行,吁勿恐慌。",
+        "data_quality_score": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_ac08855a088493f705ab",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0,
+          23.7
+        ]
+      },
+      "properties": {
+        "event_id": "evt_ac08855a088493f705ab",
+        "published_at": "2026-12-10",
+        "disease_id": "multiple-respiratory-pathogens",
+        "disease_name_zh": "多种呼吸道病原体",
+        "location": "中国 / 台湾",
+        "continent": "亚洲",
+        "source_org": "台湾疾病管制署",
+        "source_type": "news_aggregator",
+        "source": "https://today.line.me/tw/v3/article/2DJp7MB",
+        "description_cn": "台湾疾管署澄清未发现新病毒,实为多种呼吸道病原体同时流行。",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_801dfdaf91752b10bbaa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.6,
+          19.9
+        ]
+      },
+      "properties": {
+        "event_id": "evt_801dfdaf91752b10bbaa",
+        "published_at": "2026-12-10",
+        "disease_id": "dengue",
+        "disease_name_zh": "登革热",
+        "location": "美国 / 夏威夷州 / 檀香山 / 夏威夷大学马诺阿分校",
+        "continent": "北美洲",
+        "source_org": "夏威夷大学系统新闻 / Hawaii News Now",
         "source_type": "news_media",
-        "source": "https://today.line.me/tw/v3/article/kEpWmGk",
-        "description_cn": "俄罗斯伊尔库茨克州鼠疫研究所一名员工患重症肺炎死亡,疑似第二例死亡,病因尚未确认。",
-        "data_quality_score": 80
+        "source": "https://www.hawaiinewsnow.com/video/2026/12/10/travel-related-dengue-case-reported-uh-manoa-kapahulu-kaimuki-areas",
+        "description_cn": "夏威夷檀香山报告1例输入性登革热病例,评估本地传播风险中等。",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_8458ec7f0c1b644772b5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.0,
+          38.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_8458ec7f0c1b644772b5",
+        "published_at": "2026-12-10",
+        "disease_id": "influenza",
+        "disease_name_zh": "流行性感冒",
+        "location": "美国 / 犹他州 / 盐湖县",
+        "continent": "北美洲",
+        "source_org": "KUTV",
+        "source_type": "other_open_source",
+        "source": "https://kutv.com/news/local/6-year-old-salt-lake-county-child-dies-from-influenza",
+        "description_cn": "盐湖县一名6岁儿童死于流感,为本季首例未成年死亡,全县269人住院。",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_6035f6649e32d723ddc9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.0,
+          60.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_6035f6649e32d723ddc9",
+        "published_at": "2026-12-09",
+        "disease_id": "mpox",
+        "disease_name_zh": "猴痘",
+        "location": "加拿大 / 安大略省 / 多伦多市",
+        "continent": "北美洲",
+        "source_org": "精准医疗网",
+        "source_type": "other_open_source",
+        "source": "https://life.tw/article/%E5%A4%9A%E5%80%AB%E5%A4%9A%E7%88%86%E7%99%BCm%E7%97%98%E7%96%AB%E6%83%85%E7%B4%AF%E8%A8%88113%E4%BE%8B-%E5%AE%98%E6%96%B9%E6%80%A5%E8%A8%AD%E5%BF%AB%E9%96%83%E8%A8%BA%E6%89%80%E5%82%AC%E6%89%93%E7%96%AB%E8%8B%97-3255285",
+        "description_cn": "多伦多宣布M痘疫情爆发,累计113例确诊6人住院,设快闪接种站。",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_bac411d95fa6706c4196",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.5,
+          22.2
+        ]
+      },
+      "properties": {
+        "event_id": "evt_bac411d95fa6706c4196",
+        "published_at": "2026-12-09",
+        "disease_id": "mpox",
+        "disease_name_zh": "猴痘",
+        "location": "中国 / 澳门 / 仁伯爵综合医院",
+        "continent": "亚洲",
+        "source_org": "澳门特别行政区政府卫生局",
+        "source_type": "official_government_site",
+        "source": "https://www.gov.mo/zh-hant/news/1288179",
+        "description_cn": "澳门通报1例本地猴痘病例,外地雇员因高风险性行为感染,已住院治疗。",
+        "data_quality_score": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_e879488c0f83b717211f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.8,
+          16.2
+        ]
+      },
+      "properties": {
+        "event_id": "evt_e879488c0f83b717211f",
+        "published_at": "2026-12-09",
+        "disease_id": "dengue",
+        "disease_name_zh": "登革热",
+        "location": "越南 / 多乐省",
+        "continent": "亚洲",
+        "source_org": "越南政府门户网站",
+        "source_type": "other_open_source",
+        "source": "https://www.vietnam.vn/zh-cn/sot-xuat-huyet-dien-bien-phuc-tap-dak-lak-yeu-cau-cac-xa-phuong-vao-cuoc-quyet-liet",
+        "description_cn": "越南多乐省登革热疫情严重,累计14853例4死",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_5d6fc07139b780ca96e4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.4,
+          23.7
+        ]
+      },
+      "properties": {
+        "event_id": "evt_5d6fc07139b780ca96e4",
+        "published_at": "2026-12-09",
+        "disease_id": "mpox",
+        "disease_name_zh": "猴痘",
+        "location": "孟加拉国 / 达卡",
+        "continent": "亚洲",
+        "source_org": "ProMED",
+        "source_type": "promed",
+        "source": "https://www.promedmail.org/?alert_id=8736482",
+        "description_cn": "一名近期从沙特阿拉伯返回达卡者确诊猴痘,已隔离治疗",
+        "data_quality_score": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_0481116e12ad49c3d977",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.0,
+          38.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_0481116e12ad49c3d977",
+        "published_at": "2026-12-08",
+        "disease_id": "influenza",
+        "disease_name_zh": "流行性感冒",
+        "location": "美国 / 密苏里州 / 杰克逊县；美国 / 堪萨斯州 / 堪萨斯城 / Children’s Mercy；美国 / 密苏里州 / 杰克逊县 / Saint Luke’s",
+        "continent": "北美洲",
+        "source_org": "KCTV5电视台",
+        "source_type": "other_open_source",
+        "source": "https://www.kctv5.com/2026/12/08/flu-cases-rise-across-kansas-city-metro-health-experts-say",
+        "description_cn": "堪萨斯城地区流感病例提前上升,多家医院阳性率及就诊病例增加。",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_f9b66a7563a9994fa9e4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0,
+          23.7
+        ]
+      },
+      "properties": {
+        "event_id": "evt_f9b66a7563a9994fa9e4",
+        "published_at": "2026-12-08",
+        "disease_id": "dengue",
+        "disease_name_zh": "登革热",
+        "location": "中国 / 台湾 / 高雄市 / 鼓山区；中国 / 台湾 / 高雄市 / 小港区；中国 / 台湾 / 高雄市 / 前镇区",
+        "continent": "亚洲",
+        "source_org": "台湾疾病管制署",
+        "source_type": "official_health_authority",
+        "source": "https://www.cdc.gov.tw/Bulletin/Detail/pxN5x4kvgcW4z6_zuYQA3g?typeId=9",
+        "description_cn": "台湾仍有2起本土登革热群聚及1例散发病例处于监测期",
+        "data_quality_score": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_69775ee1195532e4f2e8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0,
+          23.7
+        ]
+      },
+      "properties": {
+        "event_id": "evt_69775ee1195532e4f2e8",
+        "published_at": "2026-12-08",
+        "disease_id": "measles",
+        "disease_name_zh": "麻疹",
+        "location": "中国 / 台湾",
+        "continent": "亚洲",
+        "source_org": "台湾疾病管制署",
+        "source_type": "official_health_authority",
+        "source": "https://www.cdc.gov.tw/Bulletin/Detail/H1wzmulr3Pfo7h1sg3i4bg?typeId=9",
+        "description_cn": "台湾新增1例越南感染麻疹境外移入病例,已确诊并追踪接触者。",
+        "data_quality_score": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_7e82a453bf94cdc6aa69",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.0,
+          -32.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_7e82a453bf94cdc6aa69",
+        "published_at": "2026-12-08",
+        "disease_id": "malaria",
+        "disease_name_zh": "疟疾",
+        "location": "澳大利亚 / 新南威尔士州 / 悉尼 / Westmead Biocontainment Facility",
+        "continent": "大洋洲",
+        "source_org": "新华社",
+        "source_type": "news_media",
+        "source": "https://english.news.cn/20261208/8b25c0f8a0504e828667d8860495932c/c.html",
+        "description_cn": "一名澳大利亚男子从刚果(金)返澳后发病,埃博拉检测阴性、疟疾阳性并接受治疗。",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_7842309a37a0e144eea0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.5,
+          22.2
+        ]
+      },
+      "properties": {
+        "event_id": "evt_7842309a37a0e144eea0",
+        "published_at": "2026-12-08",
+        "disease_id": "influenza",
+        "disease_name_zh": "流行性感冒",
+        "location": "中国 / 澳门 / 仁伯爵综合医院；中国 / 澳门 / 氹仔 / 澳门大学附属应用学校",
+        "continent": "亚洲",
+        "source_org": "澳门特别行政区政府卫生局",
+        "source_type": "official_government_site",
+        "source": "https://www.gov.mo/zh-hant/news/1288027",
+        "description_cn": "澳门报告1例甲流死亡病例;一学校另发生5人流感样聚集,2人甲流阳性",
+        "data_quality_score": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_545f3d4995a2c1e6cd8c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.3,
+          23.1
+        ]
+      },
+      "properties": {
+        "event_id": "evt_545f3d4995a2c1e6cd8c",
+        "published_at": "2026-12-08",
+        "disease_id": "avian-influenza",
+        "disease_name_zh": "禽流感",
+        "location": "中国 / 广东省",
+        "continent": "亚洲",
+        "source_org": "ProMED",
+        "source_type": "promed",
+        "source": "https://www.promedmail.org/?alert_id=8736473",
+        "description_cn": "广东报告1例禽类环境暴露后H9N2儿童感染,已康复。",
+        "data_quality_score": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_332d7b7c5433a8be0dab",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.0,
+          60.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_332d7b7c5433a8be0dab",
+        "published_at": "2026-12-08",
+        "disease_id": "mpox",
+        "disease_name_zh": "猴痘",
+        "location": "加拿大 / 安大略省 / 多伦多市",
+        "continent": "北美洲",
+        "source_org": "新华社",
+        "source_type": "other_open_source",
+        "source": "https://www.br-cn.com/static/content/news/gj_news/2026-12-08/1579904482404344744.html",
+        "description_cn": "多伦多猴痘病例增至暴发水平,确诊113例,其中6例住院",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_8783356f6ca36dfecfa5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.0,
+          35.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_8783356f6ca36dfecfa5",
+        "published_at": "2026-12-08",
+        "disease_id": "multiple-notifiable-diseases",
+        "disease_name_zh": "多种法定传染病",
+        "location": "中国 / 宁夏回族自治区",
+        "continent": "亚洲",
+        "source_org": "宁夏回族自治区卫生健康委员会",
+        "source_type": "official_health_authority",
+        "source": "https://wsjkw.nx.gov.cn/xwzx_279/tzgg/202612/t20261208_5429458.html",
+        "description_cn": "宁夏11月报告法定传染病8534例,死亡2例。",
+        "data_quality_score": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_cb0405f1af43f71784dc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.4,
+          23.7
+        ]
+      },
+      "properties": {
+        "event_id": "evt_cb0405f1af43f71784dc",
+        "published_at": "2026-12-07",
+        "disease_id": "dengue",
+        "disease_name_zh": "登革热",
+        "location": "孟加拉国",
+        "continent": "亚洲",
+        "source_org": "The Daily Star",
+        "source_type": "other_open_source",
+        "source": "https://www.thedailystar.net/opinion/views/news/why-bangladesh-losing-the-year-round-fight-against-dengue-4354326",
+        "description_cn": "孟加拉国登革热延续全年流行,年内病例和死亡激增,并出现重症及多器官衰竭。",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_457770e00ea23a9a9f21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.8,
+          7.9
+        ]
+      },
+      "properties": {
+        "event_id": "evt_457770e00ea23a9a9f21",
+        "published_at": "2026-12-07",
+        "disease_id": "dengue",
+        "disease_name_zh": "登革热",
+        "location": "斯里兰卡",
+        "continent": "亚洲",
+        "source_org": "The Morning / News 1st",
+        "source_type": "news_media",
+        "source": "https://www.newsfirst.lk/2026/12/07/special-dengue-control-programs-launched-islandwide-amid-rising-larval-density",
+        "description_cn": "斯里兰卡今年登革热病例超11.6万例,死亡85人,当局启动防控。",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_60c7a1fb957d7e27ced3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.5,
+          22.2
+        ]
+      },
+      "properties": {
+        "event_id": "evt_60c7a1fb957d7e27ced3",
+        "published_at": "2026-12-07",
+        "disease_id": "hand-foot-mouth-disease",
+        "disease_name_zh": "手足口病",
+        "location": "中国 / 澳门 / 黑沙环 / 圣保禄学校",
+        "continent": "亚洲",
+        "source_org": "澳门特别行政区政府卫生局",
+        "source_type": "official_government_site",
+        "source": "https://www.gov.mo/zh-hant/news/1287722",
+        "description_cn": "澳门一学校发生肠病毒聚集性感染,5名学生发病就医,病情较轻。",
+        "data_quality_score": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_585ab93f30d3d8e5bdf2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.5,
+          22.2
+        ]
+      },
+      "properties": {
+        "event_id": "evt_585ab93f30d3d8e5bdf2",
+        "published_at": "2026-12-07",
+        "disease_id": "influenza",
+        "disease_name_zh": "流行性感冒",
+        "location": "中国 / 澳门 / 澳门冼星海大马路教业中学；中国 / 澳门 / 澳门浸信中学",
+        "continent": "亚洲",
+        "source_org": "澳门特别行政区政府卫生局",
+        "source_type": "official_government_site",
+        "source": "https://www.gov.mo/zh-hant/news/1287718",
+        "description_cn": "澳门两所学校报告流感样疾病群集,共30人发病,17人甲流病毒阳性",
+        "data_quality_score": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_d5bf23469b082305bde3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.0,
+          38.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_d5bf23469b082305bde3",
+        "published_at": "2026-12-07",
+        "disease_id": "multiple-diseases",
+        "disease_name_zh": "多病种通报",
+        "location": "美国 / 密歇根州",
+        "continent": "北美洲",
+        "source_org": "Mininggazette",
+        "source_type": "other_open_source",
+        "source": "https://www.mininggazette.com/news/2026/12/michigan-braces-for-worst-case-scenario-amid-rise-in-measles-flu",
+        "description_cn": "美国密歇根州麻疹和流感上升,今年已报告42例",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_2929bcee9e51d5f535f1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.0,
+          -32.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_2929bcee9e51d5f535f1",
+        "published_at": "2026-12-07",
+        "disease_id": "ebola-virus-disease",
+        "disease_name_zh": "埃博拉",
+        "location": "澳大利亚 / 新南威尔士州 / 西米德生物隔离设施",
+        "continent": "大洋洲",
+        "source_org": "Yeeyi / NSW",
+        "source_type": "other_open_source",
+        "source": "https://www.yeeyi.com/news/details/3304472",
+        "description_cn": "刚果返澳旅客疑似埃博拉并隔离检测,尚未确诊;文中境外病例数字与当前事件无关",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_c5c1185fef969f0f3dc6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.3,
+          35.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_c5c1185fef969f0f3dc6",
+        "published_at": "2026-12-07",
+        "disease_id": "dengue",
+        "disease_name_zh": "登革热",
+        "location": "巴基斯坦 / 开伯尔-普什图省",
+        "continent": "亚洲",
+        "source_org": "DAWN",
+        "source_type": "other_open_source",
+        "source": "https://www.dawn.com/news/2049455/dengue-continues-to-infect-people-despite-onset-of-winter",
+        "description_cn": "巴基斯坦开伯尔-普什图省登革热持续流行,累计6974例、1人死亡。",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_2ad2de356c5d40b3d8af",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0,
+          20.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_2ad2de356c5d40b3d8af",
+        "published_at": "2026-12-06",
+        "disease_id": "dengue",
+        "disease_name_zh": "登革热",
+        "location": "印度 / 中央邦 / 博帕尔县 / 博帕尔 / 亚达普拉",
+        "continent": "亚洲",
+        "source_org": "Urban Acres",
+        "source_type": "other_open_source",
+        "source": "https://urbanacres.in/bhopal-steps-up-dengue-check-ua0fbb70bfa604c77a",
+        "description_cn": "博帕尔亚达普拉登革热阳性率上升,卫生部门加强监测",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_777ecba24c01b92d425e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.0,
+          -5.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_777ecba24c01b92d425e",
+        "published_at": "2026-12-06",
+        "disease_id": "dengue",
+        "disease_name_zh": "登革热",
+        "location": "印度尼西亚 / 东加里曼丹省",
+        "continent": "亚洲",
+        "source_org": "印尼商报",
+        "source_type": "other_open_source",
+        "source": "https://www.shangbaoindonesia.com/read/2026/12/06/society-1796565086",
+        "description_cn": "东加里曼丹省累计报告登革热3483例、死亡7例",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_a6e3dc818c3763ae81de",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.4,
+          23.7
+        ]
+      },
+      "properties": {
+        "event_id": "evt_a6e3dc818c3763ae81de",
+        "published_at": "2026-12-06",
+        "disease_id": "mpox",
+        "disease_name_zh": "猴痘",
+        "location": "孟加拉国 / 达卡专区 / 达卡市 / 达卡",
+        "continent": "亚洲",
+        "source_org": "ProMED",
+        "source_type": "promed",
+        "source": "https://www.promedmail.org/?alert_id=8736446",
+        "description_cn": "孟加拉国报告首例疑似猴痘病例,正追踪接触者。",
+        "data_quality_score": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_936c348db1b8a30c65cc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0,
+          20.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_936c348db1b8a30c65cc",
+        "published_at": "2026-12-06",
+        "disease_id": "dengue",
+        "disease_name_zh": "登革热",
+        "location": "印度 / 中央邦 / 博帕尔县 / 博帕尔",
+        "continent": "亚洲",
+        "source_org": "纽约新闻报道网",
+        "source_type": "other_open_source",
+        "source": "https://www.nyoooz.com/bhopal/dengue-count-reaches-232-nearly-twice-last-years-tally-2026-12-06",
+        "description_cn": "博帕尔本年度登革热病例增至232例",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_32966a38c62dd51123fb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.0,
+          15.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_32966a38c62dd51123fb",
+        "published_at": "2026-12-06",
+        "disease_id": "influenza",
+        "disease_name_zh": "流行性感冒",
+        "location": "泰国",
+        "continent": "亚洲",
+        "source_org": "Straitstimes / Vietnam",
+        "source_type": "other_open_source",
+        "source": "https://www.vietnam.vn/en/thai-lan-canh-bao-dich-cum-mua-gia-tang",
+        "description_cn": "泰国2026年流感病例超75万例,报告174人死亡",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_f57eb08c7f1419289967",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.0,
+          38.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_f57eb08c7f1419289967",
+        "published_at": "2026-12-06",
+        "disease_id": "measles",
+        "disease_name_zh": "麻疹",
+        "location": "美国",
+        "continent": "北美洲",
+        "source_org": "Ifeng",
+        "source_type": "news_media",
+        "source": "https://news.ifeng.com/c/8ybtDItlBgx",
+        "description_cn": "美国年内麻疹病例达6943例,775人住院、12人死亡",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_359fcb307f46a96229d7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0,
+          46.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_359fcb307f46a96229d7",
+        "published_at": "2026-12-06",
+        "disease_id": "multiple-diseases",
+        "disease_name_zh": "多病种通报",
+        "location": "法国",
+        "continent": "欧洲",
+        "source_org": "Informat",
+        "source_type": "other_open_source",
+        "source": "https://informat.ro/en/health/who-warns-dengue-chikungunya-and-zika-viruses-are-spreading-151155",
+        "description_cn": "仅为欧洲传播风险警告,未提供当前病例规模",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_c4d79cc8ed5f101af771",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.3,
+          23.1
+        ]
+      },
+      "properties": {
+        "event_id": "evt_c4d79cc8ed5f101af771",
+        "published_at": "2026-12-06",
+        "disease_id": "multiple-diseases",
+        "disease_name_zh": "多病种通报",
+        "location": "中国 / 广东省",
+        "continent": "亚洲",
+        "source_org": "SINA",
+        "source_type": "other_open_source",
+        "source": "https://www.sina.cn/news/article/comos_nkcahsw4915111.html",
+        "description_cn": "2026年12月06日 广东省发生登革热、基孔肯雅热相关疫情,2026年广东报告登革热本地病例15例、基孔肯雅热本地病例",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_b2b0eac1808ae21dc04d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.0,
+          38.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_b2b0eac1808ae21dc04d",
+        "published_at": "2026-12-05",
+        "disease_id": "lyme-disease",
+        "disease_name_zh": "莱姆病",
+        "location": "美国 / 缅因州",
+        "continent": "北美洲",
+        "source_org": "缅因新闻中心",
+        "source_type": "news_media",
+        "source": "https://www.newscentermaine.com/article/news/health/tick-and-lyme/maine-set-new-record-lyme-disease-cases-this-year-cdc-reports-4300/97-ff144687-3b35-40ad-99c0-81524e175030",
+        "description_cn": "美国缅因州今年已报告4377例莱姆病病例,或刷新2025年纪录",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_313f86282d356bc2b8a0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.5,
+          22.2
+        ]
+      },
+      "properties": {
+        "event_id": "evt_313f86282d356bc2b8a0",
+        "published_at": "2026-12-05",
+        "disease_id": "enterovirus-infection",
+        "disease_name_zh": "肠病毒感染",
+        "location": "中国 / 澳门 / 大堂街圣若瑟教区中学第四校",
+        "continent": "亚洲",
+        "source_org": "gov.mo / 澳门特别行政区政府卫生局",
+        "source_type": "official_government_site",
+        "source": "https://www.gov.mo/zh-hans/news/955973",
+        "description_cn": "澳门一中学K3B班报告5人肠病毒群集感染,病情较轻",
+        "data_quality_score": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_d48dca2e0ada6779f01f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.8,
+          16.2
+        ]
+      },
+      "properties": {
+        "event_id": "evt_d48dca2e0ada6779f01f",
+        "published_at": "2026-12-05",
+        "disease_id": "dengue",
+        "disease_name_zh": "登革热",
+        "location": "越南 / 岘港市 / 岘港",
+        "continent": "亚洲",
+        "source_org": "越南网",
+        "source_type": "other_open_source",
+        "source": "https://www.vietnam.vn/zh-cn/phuong-thanh-khe-phat-dong-cao-diem-phong-chong-benh-sot-xuat-huyet",
+        "description_cn": "越南岘港市录得703例登革热病例及32起疫情暴发,当局发动清除蚊虫孳生地活动。",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_6cb4f488792f83f8daf3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0,
+          23.7
+        ]
+      },
+      "properties": {
+        "event_id": "evt_6cb4f488792f83f8daf3",
+        "published_at": "2026-12-05",
+        "disease_id": "mpox",
+        "disease_name_zh": "猴痘",
+        "location": "中国 / 台湾",
+        "continent": "亚洲",
+        "source_org": "Healthnews",
+        "source_type": "news_media",
+        "source": "https://www.healthnews.com.tw/article/70578",
+        "description_cn": "中国台湾今年新增77例M痘病例,Ib型已成主要流行株",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_9c3461b3eb1621cae3ef",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.0,
+          38.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_9c3461b3eb1621cae3ef",
+        "published_at": "2026-12-05",
+        "disease_id": "measles",
+        "disease_name_zh": "麻疹",
+        "location": "美国 / 威斯康星州",
+        "continent": "北美洲",
+        "source_org": "ProMED",
+        "source_type": "promed",
+        "source": "https://www.promedmail.org/?alert_id=8736450",
+        "description_cn": "2026年12月05日 美国威斯康星州发生麻疹相关疫情,1名新生儿死亡;为美国暴发以来首例有报道的麻疹婴儿死亡病例",
+        "data_quality_score": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_6a917603d9956986cdc5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.0,
+          35.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_6a917603d9956986cdc5",
+        "published_at": "2026-12-05",
+        "disease_id": "avian-influenza",
+        "disease_name_zh": "禽流感",
+        "location": "中国 / 浙江省",
+        "continent": "亚洲",
+        "source_org": "ProMED",
+        "source_type": "promed",
+        "source": "https://www.promedmail.org/?alert_id=8736442",
+        "description_cn": "2026年12月05日 中国浙江省发生人感染H9N2禽流感相关疫情,1例儿童病例",
+        "data_quality_score": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_f7a27d8d18437741cab5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.0,
+          -5.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_f7a27d8d18437741cab5",
+        "published_at": "2026-12-04",
+        "disease_id": "dengue",
+        "disease_name_zh": "登革热",
+        "location": "印度尼西亚 / 日惹",
+        "continent": "亚洲",
+        "source_org": "生物通",
+        "source_type": "other_open_source",
+        "source": "https://www.ebiotrade.com/newsf/2026-12/20261204035804809.htm",
+        "description_cn": "印尼日惹全城部署沃尔巴克氏体后,登革热持续下降但仍有本地传播",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_5c7642f550e0cc77a699",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0,
+          23.7
+        ]
+      },
+      "properties": {
+        "event_id": "evt_5c7642f550e0cc77a699",
+        "published_at": "2026-12-04",
+        "disease_id": "covid-19",
+        "disease_name_zh": "新型冠状病毒感染",
+        "location": "中国 / 台湾",
+        "continent": "亚洲",
+        "source_org": "赖传媒、记者爆料网",
+        "source_type": "other_open_source",
+        "source": "https://www.twjinmedia.com/uncategorized/%E7%96%BE%E7%AE%A1%E7%BD%B2%E8%AD%89%E5%AF%A6%E6%96%B0%E5%86%A0pj-2-1%E9%A6%96%E4%BE%8B%EF%BC%81%E5%A2%83%E5%A4%96%E7%A7%BB%E5%85%A5%E8%87%AA%E5%8D%B0%E5%B0%BC%E3%80%80%E5%85%A8%E7%90%8318%E5%9C%8B",
+        "description_cn": "台湾发现首例印尼移入的PJ.2.1变异株感染个案",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_12096f69a36ea43f93ce",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.0,
+          60.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_12096f69a36ea43f93ce",
+        "published_at": "2026-12-04",
+        "disease_id": "multiple-diseases",
+        "disease_name_zh": "多病种通报",
+        "location": "加拿大",
+        "continent": "北美洲",
+        "source_org": "Canada",
+        "source_type": "official_government_site",
+        "source": "https://health-infobase.canada.ca/respiratory-virus-surveillance",
+        "description_cn": "加拿大多种呼吸道病毒活动总体稳定,COVID-19感染水平上升",
+        "data_quality_score": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_492676bf41dc28d31f64",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.5,
+          22.2
+        ]
+      },
+      "properties": {
+        "event_id": "evt_492676bf41dc28d31f64",
+        "published_at": "2026-12-04",
+        "disease_id": "influenza",
+        "disease_name_zh": "流行性感冒",
+        "location": "中国 / 澳门 / 罗理基博士大马路培道中学；中国 / 澳门 / 高楼街海星中学；中国 / 澳门 / 氹仔米尼奥街菩提长者综合服务中心日间护理中心",
+        "continent": "亚洲",
+        "source_org": "gov.mo",
+        "source_type": "official_government_site",
+        "source": "https://www.gov.mo/zh-hant/news/1287263",
+        "description_cn": "澳门报告3宗流感样疾病群集,共15人患病,其中8例甲流阳性及1例危重。",
+        "data_quality_score": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_58d1fb739e9141117dea",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.8,
+          16.2
+        ]
+      },
+      "properties": {
+        "event_id": "evt_58d1fb739e9141117dea",
+        "published_at": "2026-12-04",
+        "disease_id": "malaria",
+        "disease_name_zh": "疟疾",
+        "location": "越南",
+        "continent": "亚洲",
+        "source_org": "ProMED",
+        "source_type": "promed",
+        "source": "https://www.promedmail.org/?alert_id=8736424",
+        "description_cn": "2026年12月04日 越南发生疟疾(恶性疟原虫感染)相关疫情,3人确诊,其中1人发展为重症",
+        "data_quality_score": 100
       }
     }
   ]

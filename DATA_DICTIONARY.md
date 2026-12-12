@@ -35,6 +35,7 @@ The canonical contract is `data/v1/schema.json`. In versioned data, empty or unk
 | `period_type` | string | `cumulative`, `weekly`, `daily`, `event`, or `unspecified` |
 | `description_cn` | string | Short public Chinese summary (max 600 characters) |
 | `source` | URI | Original source URL |
+| `sources` | array | Distinct report links for this event, sorted by publication date. Each entry contains only the URL, organization and date where available. |
 | `source_org` | string | Source organization |
 | `source_type` | string | Coarse source class |
 | `source_tier` | integer | Coarse provenance tier, 1–4 |
@@ -48,3 +49,5 @@ The canonical contract is `data/v1/schema.json`. In versioned data, empty or unk
 | `quality_flags` | array | Machine-readable quality warnings |
 
 Geolocation audit fields may also be present. They describe resolution, confidence, and whether a coordinate is a centroid; consumers should treat them as optional.
+
+The manifest counts unique primary URLs in `source_count` and all event-level report links in `source_link_count`. A link appearing on two events counts once for each event. Multiple links do not establish independent confirmation.

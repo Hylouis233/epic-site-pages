@@ -126,6 +126,34 @@
         "type": "string",
         "format": "uri"
       },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "url",
+            "organization",
+            "date"
+          ],
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "organization": {
+              "type": "string"
+            },
+            "date": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "date"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
       "source_org": {
         "type": "string"
       },

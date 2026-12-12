@@ -22,11 +22,15 @@ EPIC keeps the following concepts separate:
 
 Dates later than the build date plus a one-day tolerance are never used for sorting or `data_as_of`. If semantic context supplies a valid date, the raw future date is retained only as `date_raw` with a `future_original_date` quality flag.
 
+Missing event boundaries remain unknown. A publication date alone cannot establish an event start or end. The daily feed groups signals by observation or revision time. Each entry also gives the source publication date when available.
+
 ## Disease Normalization
 
 Raw disease labels are mapped to a stable `disease_id`, Chinese and English display names, and, where available, a subtype and pathogen. Multi-disease statistical bulletins remain aggregates (`disease_is_aggregate: true`) and are never represented as a single-disease event.
 
 The raw label remains in `disease_raw` for auditability. Alias rules are deterministic and tested.
+
+For reports covering multiple diseases or respiratory pathogens, the original scale description is retained. Single-disease numeric fields are left empty to avoid assigning a component count to an entire bulletin.
 
 ## Event Identity
 
@@ -56,6 +60,12 @@ A candidate ingest is rejected or degraded when any hard gate fails:
 Soft checks report future-date corrections, missing source URLs, invalid coordinates, duplicate signals and unclassified diseases. Records without a valid date are quarantined.
 
 When the ingest is rejected, the build retains the last-known-good snapshot, marks `source_status` as `degraded`, does not update `data_as_of`, and exposes warnings in the manifest.
+
+### Reviewing a large change in record count
+
+Scheduled runs cannot approve a count drop. If this is the only failed check, the builder compares canonical IDs, source links and publication dates across the two upstream collections. The overview must agree on the total and latest date. The candidate must be newer than the retained records and its latest date must fall within the last two calendar days or today in Shanghai.
+
+For an eligible candidate the quality report contains a SHA-256 digest covering the two upstream responses and the previous event IDs and latest date. A maintainer can review the candidate and run the live builder with `--reviewed-count-sha256 <digest>` for that exact change. A mismatch aborts the build. The report records the reviewed count transition. The following refresh uses the standard 50% threshold against the accepted snapshot.
 
 ## Data Quality Score
 

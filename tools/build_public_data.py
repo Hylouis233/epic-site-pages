@@ -106,8 +106,14 @@ SOURCE_ORG_DOMAIN_OVERRIDES = {
 }
 
 DISEASE_RULES = (
+    (("流感嗜血杆菌", "haemophilus influenzae"), "haemophilus-influenzae", "流感嗜血杆菌", "Haemophilus influenzae", None),
+    (("尼帕病毒", "立百病毒", "nipah"), "nipah-virus-infection", "尼帕病毒感染", "Nipah virus infection", None),
+    (("手足口病", "hfmd", "hand foot and mouth"), "hand-foot-mouth-disease", "手足口病", "Hand, foot and mouth disease", None),
+    (("莱姆病", "lyme disease"), "lyme-disease", "莱姆病", "Lyme disease", None),
     (("h5n1",), "avian-influenza", "禽流感", "Avian influenza", "H5N1"),
     (("h7n9",), "avian-influenza", "禽流感", "Avian influenza", "H7N9"),
+    (("h9n2",), "avian-influenza", "禽流感", "Avian influenza", "H9N2"),
+    (("禽流感", "avian influenza"), "avian-influenza", "禽流感", "Avian influenza", None),
     (("h1n1", "甲型h1n1"), "influenza", "流行性感冒", "Influenza", "H1N1"),
     (("h3n2",), "influenza", "流行性感冒", "Influenza", "H3N2"),
     (("covid-19", "covid19", "新冠", "新型冠状病毒"), "covid-19", "新型冠状病毒感染", "COVID-19", None),
@@ -123,7 +129,7 @@ DISEASE_RULES = (
     (("肠病毒d68", "ev-d68"), "enterovirus-d68", "肠病毒 D68 型感染", "Enterovirus D68 infection", "EV-D68"),
     (("肠病毒", "enterovirus"), "enterovirus-infection", "肠病毒感染", "Enterovirus infection", None),
     (("登革", "dengue"), "dengue", "登革热", "Dengue", None),
-    (("疟疾", "malaria"), "malaria", "疟疾", "Malaria", None),
+    (("疟疾", "恶性疟", "malaria"), "malaria", "疟疾", "Malaria", None),
     (("诺如", "norovirus"), "norovirus-infection", "诺如病毒感染", "Norovirus infection", None),
     (("环孢子", "cyclospora"), "cyclosporiasis", "环孢子虫病", "Cyclosporiasis", None),
     (("恙虫", "scrub typhus"), "scrub-typhus", "恙虫病", "Scrub typhus", None),
@@ -131,7 +137,7 @@ DISEASE_RULES = (
     (("链球菌肺炎", "pneumococcal"), "pneumococcal-disease", "肺炎链球菌病", "Pneumococcal disease", None),
     (("腹泻", "diarr"), "acute-diarrheal-disease", "急性腹泻病", "Acute diarrheal disease", None),
     (("急性上呼吸道",), "acute-upper-respiratory-infection", "急性上呼吸道感染", "Acute upper respiratory infection", None),
-    (("流感", "influenza"), "influenza", "流行性感冒", "Influenza", None),
+    (("流感", "流行性感冒", "influenza"), "influenza", "流行性感冒", "Influenza", None),
 )
 
 MULTI_DISEASE_MARKERS = (
@@ -375,9 +381,9 @@ def extract_date_fields(record, build_utc):
             elif name == "published_at":
                 extracted_date = None
 
-    event_start = event_start or start_date or original_date
-    event_end = event_end or event_start
-    published_at = original_date or extracted_date or event_end or event_start
+    # The report date cannot establish either boundary of an outbreak.
+    event_start = event_start or start_date
+    published_at = original_date or extracted_date
     date_sort = published_at or event_end or event_start
     return {
         "date_raw": raw_original,
@@ -591,6 +597,17 @@ def canonicalize_disease(value):
             "disease_raw": raw,
             "disease_is_aggregate": True,
         }
+    if "、" in re.sub(r"[（(][^()（）]*[）)]", "", raw) or "多种呼吸道病原体" in raw:
+        respiratory = "多种呼吸道病原体" in raw
+        return {
+            "disease_id": "multiple-respiratory-pathogens" if respiratory else "multiple-diseases",
+            "disease_name_zh": "多种呼吸道病原体" if respiratory else "多病种通报",
+            "disease_name_en": "Multiple respiratory pathogens" if respiratory else "Multiple diseases",
+            "subtype": None,
+            "pathogen": None,
+            "disease_raw": raw,
+            "disease_is_aggregate": True,
+        }
     if raw in {"乙类传染病", "法定传染病"}:
         return {
             "disease_id": "notifiable-diseases-group",
@@ -692,6 +709,11 @@ def classify_source(source_url, source_org=""):
         domain = urlparse(source_url).netloc.lower()
     except ValueError:
         pass
+    domain = domain.removeprefix("www.")
+    if domain in {"gov.mo", "health-infobase.canada.ca", "health.nsw.gov.au"}:
+        return "official_government_site", 1
+    if domain in {"today.line.me", "news.google.com"}:
+        return "news_aggregator", 3
     joined = f"{domain} {source_org}".lower()
     if "promed" in joined:
         return "promed", 2
@@ -742,6 +764,32 @@ def build_record_id(record):
     return stable_hash("evt", source, disease, location)
 
 
+def public_source_links(record):
+    """Project only safe source fields, never the upstream article or review notes."""
+    links = {}
+    rows = record.get("sources")
+    primary = {
+        "url": get_record_value(record, "source", FIELD_SOURCE),
+        "source_org": get_record_value(record, "source_org", FIELD_SOURCE_ORG),
+        "date": get_record_value(record, "published_at", "original_date", FIELD_ORIGINAL_DATE),
+    }
+    for source in [*(rows if isinstance(rows, list) else []), primary]:
+        if not isinstance(source, dict):
+            continue
+        raw = clean_text(source.get("url"))
+        if not is_public_http_url(raw):
+            continue
+        url = normalize_source_url(raw)
+        if url in links:
+            continue
+        links[url] = {
+            "url": url,
+            "organization": clean_text(get_record_value(source, "organization", "source_org")),
+            "date": format_date(parse_flexible_date(get_record_value(source, "date", "original_date"))) or None,
+        }
+    return sorted(links.values(), key=lambda link: (link["date"] or "9999-12-31", link["url"]))
+
+
 def normalize_record(record, build_utc=None, observed_at="", previous_record=None):
     build_utc = build_utc or current_utc_datetime()
     previous_record = previous_record or {}
@@ -758,10 +806,14 @@ def normalize_record(record, build_utc=None, observed_at="", previous_record=Non
         normalized_source,
         get_record_value(record, "source_org", FIELD_SOURCE_ORG),
     )
-    disease = canonicalize_disease(get_record_value(record, "disease_raw", "disease", FIELD_DISEASE))
+    disease = canonicalize_disease(get_record_value(record, "disease_raw", "disease_original", "disease", FIELD_DISEASE))
+    sources = public_source_links(record)
     date_fields = extract_date_fields(record, build_utc)
     description = trim_public_summary(get_record_value(record, "description_cn", FIELD_DESCRIPTION_CN))
     scale = parse_scale(get_record_value(record, "scale_raw", "scale", FIELD_SCALE), description)
+    if disease["disease_is_aggregate"]:
+        # A number for one component must not become a total for the bulletin.
+        scale.update(cases=None, deaths=None, hospitalizations=None)
     source_type, source_tier = classify_source(normalized_source, source_org)
     event_id, signal_id, cluster_id = derive_record_ids(
         normalized_source,
@@ -785,6 +837,7 @@ def normalize_record(record, build_utc=None, observed_at="", previous_record=Non
         date_fields["published_at"],
         description,
         scale["scale_raw"],
+        json.dumps(sources, ensure_ascii=False, sort_keys=True) if len(sources) > 1 else "",
     )
     previous_revision = int(previous_record.get("revision") or 1)
     changed = bool(previous_content_hash and previous_content_hash != content_hash)
@@ -828,6 +881,7 @@ def normalize_record(record, build_utc=None, observed_at="", previous_record=Non
         "measures": clean_text(get_record_value(record, "measures", FIELD_MEASURES)),
         "transmission": clean_text(get_record_value(record, "transmission", FIELD_TRANSMISSION)),
         "source": normalized_source,
+        "sources": sources,
         "source_org": source_org,
         "source_type": source_type,
         "source_tier": source_tier,
@@ -866,7 +920,7 @@ def normalize_records(records, build_utc=None, observed_at="", previous_records=
         if not isinstance(record, dict):
             continue
         source = clean_text(get_record_value(record, "source", FIELD_SOURCE))
-        disease = canonicalize_disease(get_record_value(record, "disease_raw", "disease", FIELD_DISEASE))
+        disease = canonicalize_disease(get_record_value(record, "disease_raw", "disease_original", "disease", FIELD_DISEASE))
         location = clean_text(get_record_value(record, "location", FIELD_LOCATION))
         event_start = extract_date_fields(record, build_utc)["event_start_date"]
         _, signal_id, _ = derive_record_ids(source, disease["disease_id"], location, event_start)
@@ -956,7 +1010,12 @@ def build_overview_payload(records):
 
 def is_public_http_url(url):
     try:
-        parsed = urlparse(str(url or ""))
+        text = str(url or "")
+        parsed = urlparse(text)
+        if parsed.username is not None or not parsed.hostname or parsed.port == 0:
+            return False
+        if re.search(r"[\x00-\x1f\x7f\\]", text) or re.search(r"\s", parsed.netloc):
+            return False
     except ValueError:
         return False
     return parsed.scheme in {"http", "https"} and bool(parsed.netloc)
@@ -969,6 +1028,21 @@ def event_url(record, public_site_url):
 
 def html_escape(value):
     return html.escape(clean_text(value), quote=True)
+
+
+def source_links_html(record):
+    links = public_source_links(record)
+    if len(links) < 2:
+        return ""
+    items = []
+    for link in links:
+        label = link["organization"] or urlsplit(link["url"]).hostname
+        items.append(
+            f'<li>{html_escape(link["date"] or "—")} · '
+            f'<a class="text-link" href="{html_escape(link["url"])}" target="_blank" '
+            f'rel="noopener noreferrer">{html_escape(label)} ↗</a></li>'
+        )
+    return '<ol class="report-links">' + "".join(items) + "</ol>"
 
 
 def build_english_event_summary(record):
@@ -1078,6 +1152,7 @@ def render_event_page(record, status, public_site_url):
         </article>
         <article class="detail-card">
           <p class="panel-heading__eyebrow">PROVENANCE</p><h2 data-zh="来源与可追溯性">Source &amp; traceability</h2>
+{source_links_html(record)}
           <p data-zh="本页是公开来源信号的结构化摘要，不替代原始公告，也不构成正式公共卫生预警或医疗建议。">This page is a structured summary of a public-source signal. It does not replace the original notice and is not an official public-health alert or medical advice.</p>
           <dl class="detail-provenance">
             <dt>Signal ID</dt><dd>{html_escape(record.get('signal_id'))}</dd>
@@ -1116,7 +1191,7 @@ def build_event_pages(records, status, public_site_url):
         target = EVENTS_DIR / event_id
         target.mkdir(parents=True, exist_ok=True)
         (target / "index.html").write_text(
-            render_event_page(record, status, public_site_url), encoding="utf-8"
+            render_event_page(record, status, public_site_url), encoding="utf-8", newline="\n"
         )
         expected.add(event_id)
     for child in EVENTS_DIR.iterdir():
@@ -1168,8 +1243,8 @@ def build_rss_description(record):
         ("Source organization", record.get("source_org")),
         ("Data quality", f"{record.get('data_quality_score', '—')}/100"),
     ]
-    details = "".join(f"<li><strong>{label}: </strong>{clean_rss_text(value)}</li>" for label, value in fields)
-    return f"<p>{summary}</p><ul>{details}</ul>"
+    details = "".join(f"<li><strong>{label}: </strong>{html_escape(clean_rss_text(value))}</li>" for label, value in fields)
+    return f"<p>{html_escape(summary)}</p><ul>{details}</ul>{source_links_html(record)}"
 
 
 def build_rss_xml(records, build_utc, public_site_url):
@@ -1385,7 +1460,7 @@ def rewrite_rss_site_url(rss_text, public_site_url):
 
 def write_json(path, payload):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
 def read_json(path, expected_type):
@@ -1509,6 +1584,53 @@ def quality_gate_records(records, upstream_count, previous_count):
         "quarantined_record_count": len(quarantined),
         "quarantined": quarantined,
     }
+
+
+def review_count_change(report, raw, table, previous, overview, build_utc, reviewed_digest=""):
+    """A scheduled run can propose a digest, but cannot approve a new baseline."""
+    failures = [row for row in report["checks"] if row["status"] != "pass"]
+    if (report["gate_passed"] or len(failures) != 1 or failures[0]["id"] != "record_count_change"
+            or not raw or len(raw) != len(table) or len(table) != report["accepted_record_count"]
+            or not isinstance(overview, dict) or overview.get("total_records") != len(table)):
+        return False
+    if not all(isinstance(row, dict) and isinstance(row.get("canonical_event_uid"), str)
+               and row["canonical_event_uid"].strip() for row in raw + table):
+        return False
+
+    def identity(row):
+        url = get_record_value(row, "source", FIELD_SOURCE)
+        day = parse_flexible_date(get_record_value(row, "original_date", FIELD_ORIGINAL_DATE))
+        return clean_text(row["canonical_event_uid"]), normalize_source_url(url), day
+
+    identities = {identity(row) for row in raw}
+    if (len({uid for uid, _, _ in identities}) != len(table)
+            or identities != {identity(row) for row in table}
+            or any(not day or not is_public_http_url(url) for _, url, day in identities)):
+        return False
+    latest = max(day for _, _, day in identities)
+    today = build_utc.astimezone(RSS_TIMEZONE).date()
+    previous_day = max((row.get("date_sort") or "" for row in previous), default="")
+    if (latest != parse_flexible_date(overview.get("latest_date"))
+            or not 0 <= (today - latest).days <= 2 or latest.isoformat() <= previous_day):
+        return False
+    # Bind the decision to both sides. Hash the supplied fields, not transient
+    # first_seen_at / updated_at values added by this build.
+    def sort_key(row):
+        return row["canonical_event_uid"]
+
+    content = {"raw": sorted(raw, key=sort_key), "table": sorted(table, key=sort_key),
+               "previous_ids": sorted(row["event_id"] for row in previous),
+               "previous_day": previous_day}
+    digest = hashlib.sha256(json.dumps(content, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+    matched = digest == reviewed_digest
+    report["count_review"] = {"sha256": digest, "previous_count": len(previous),
+                              "candidate_count": len(table), "latest_date": latest.isoformat(), "accepted": matched}
+    if matched:
+        failures[0]["status"] = "reviewed"
+        report["gate_passed"] = True
+    else:
+        print(f"Count change requires review: {len(previous)} -> {len(table)}, latest={latest}, sha256={digest}")
+    return matched
 
 
 def build_status_payload(
@@ -1690,6 +1812,19 @@ def build_schema_payload():
                 "deaths": {"type": ["integer", "null"], "minimum": 0},
                 "hospitalizations": {"type": ["integer", "null"], "minimum": 0},
                 "source": {"type": "string", "format": "uri"},
+                "sources": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "required": ["url", "organization", "date"],
+                        "properties": {
+                            "url": {"type": "string", "format": "uri"},
+                            "organization": {"type": "string"},
+                            "date": {"type": ["string", "null"], "format": "date"},
+                        },
+                        "additionalProperties": False,
+                    },
+                },
                 "source_org": {"type": "string"},
                 "source_type": {"type": "string"},
                 "description_cn": {"type": "string", "maxLength": MAX_PUBLIC_SUMMARY_LENGTH},
@@ -1733,7 +1868,7 @@ def build_versioned_data(records, status, quality_report):
     write_json(V1_DATA_DIR / "records.json", contract_records)
     (V1_DATA_DIR / "events.ndjson").write_text(
         "".join(json.dumps(record, ensure_ascii=False) + "\n" for record in contract_records),
-        encoding="utf-8",
+        encoding="utf-8", newline="\n",
     )
     write_csv(V1_DATA_DIR / "events.csv", contract_records)
     write_json(V1_DATA_DIR / "events.geojson", build_geojson(contract_records))
@@ -1773,6 +1908,7 @@ def build_versioned_data(records, status, quality_report):
         "event_count": len({record.get("event_id") for record in records}),
         "signal_count": len({record.get("signal_id") for record in records}),
         "source_count": len({record.get("source") for record in records if record.get("source")}),
+        "source_link_count": sum(len(public_source_links(record)) for record in records),
         "disease_count": len({record.get("disease_id") for record in records if record.get("disease_id")}),
         "continent_count": len({record.get("continent") for record in records if record.get("continent")}),
         "formats": {
@@ -1853,13 +1989,20 @@ def complete_overview_payload(payload, records, warnings):
     return {**fallback, **payload}
 
 
-def update_index_timestamp(generated_at):
+def update_index_timestamp(generated_at, archive_date):
     if not INDEX_PATH.exists():
         return
     text = INDEX_PATH.read_text(encoding="utf-8")
-    updated = re.sub(r'("generatedAt":\s*")[^"]*(")', rf"\g<1>{generated_at}\2", text, count=1)
+    updated = re.sub(r'("?generatedAt"?\s*:\s*")[^"]*(")', rf"\g<1>{generated_at}\2", text, count=1)
+    # Records and their freshness manifest must be fetched from the same build.
+    version = re.sub(r"\D", "", generated_at)
+    updated = re.sub(
+        r'((?:staticDataUrl|staticManifestUrl|staticEpietlUrl)"?\s*:\s*"[^"?]+)(?:\?[^"]*)?"',
+        lambda match: f'{match[1]}?v={version}"', updated,
+    )
+    updated = re.sub(r'href="\./BACKUP/\d{4}-\d{2}-\d{2}\.md"', f'href="./BACKUP/{archive_date}.md"', updated)
     if updated != text:
-        INDEX_PATH.write_text(updated, encoding="utf-8")
+        INDEX_PATH.write_text(updated, encoding="utf-8", newline="\n")
 
 
 def resolve_bootstrap_last_success(previous_meta):
@@ -1921,7 +2064,7 @@ def write_public_artifacts(
     archive_date = rss_meta["rss_target_date"]
     archive_path = BACKUP_DIR / f"{archive_date}.md"
     archive_path.parent.mkdir(parents=True, exist_ok=True)
-    archive_path.write_text(build_daily_archive_markdown(records, build_utc, public_site_url), encoding="utf-8")
+    archive_path.write_text(build_daily_archive_markdown(records, build_utc, public_site_url), encoding="utf-8", newline="\n")
 
     manifest = build_versioned_data(records, status, quality_report)
     write_csv(DATA_DIR / "weekly_merged_latest.csv", records)
@@ -1947,17 +2090,21 @@ def write_public_artifacts(
     write_json(DATA_DIR / "map.json", map_payload)
     write_json(DATA_DIR / "epietl_public.json", epietl_payload)
     write_json(DATA_DIR / "build_meta.json", build_meta)
-    (ROOT / "rss.xml").write_text(rss_text, encoding="utf-8")
+    (ROOT / "rss.xml").write_text(rss_text, encoding="utf-8", newline="\n")
     build_event_pages(records, status, public_site_url)
     (ROOT / "sitemap.xml").write_text(
-        build_sitemap(records, public_site_url, status), encoding="utf-8"
+        build_sitemap(records, public_site_url, status), encoding="utf-8", newline="\n"
     )
-    update_index_timestamp(status["build_generated_at"])
+    update_index_timestamp(status["build_generated_at"], archive_date)
     return build_meta
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description="Build EPIC public static data artifacts.")
+    parser.add_argument(
+        "--reviewed-count-sha256", default="",
+        help="One-time manual decision for an independently reviewed count drop. Never set this in a scheduled run.",
+    )
     parser.add_argument(
         "--from-existing",
         action="store_true",
@@ -1969,6 +2116,9 @@ def main(argv=None):
         help="Optional ISO-8601 build timestamp used for deterministic tests and local reconstruction.",
     )
     args = parser.parse_args(argv)
+    if args.reviewed_count_sha256 and (args.from_existing or args.build_at
+            or os.getenv("GITHUB_EVENT_NAME") == "schedule" or not re.fullmatch("[0-9a-f]{64}", args.reviewed_count_sha256)):
+        parser.error("A count review requires a manual live build and a SHA-256 digest")
 
     build_utc = parse_utc_timestamp(args.build_at) if args.build_at else current_utc_datetime()
     if build_utc is None:
@@ -2003,6 +2153,8 @@ def main(argv=None):
     previous_records = read_json(DATA_DIR / "records.json", list)
     previous_meta = read_json(DATA_DIR / "build_meta.json", dict)
 
+    raw_records = []
+    reviewed_overview = None
     compatibility_payload = []
     try:
         raw_records = fetch_json(public_base, "/api/data/")
@@ -2030,12 +2182,8 @@ def main(argv=None):
         retained_existing_snapshot,
     ) = retain_existing_snapshot_if_upstream_empty(compatibility_payload, table_records, warnings)
     if retained_existing_snapshot:
-        records = normalize_records(
-            table_records,
-            build_utc=build_utc,
-            observed_at="",
-            previous_records=previous_records,
-        )
+        # An outage is not permission to rewrite existing IDs, dates or revisions.
+        records = previous_records
         quality_report = {
             "gate_passed": False,
             "checks": [
@@ -2059,21 +2207,30 @@ def main(argv=None):
             upstream_count=len(table_records),
             previous_count=len(previous_records),
         )
+        if not quality_report["gate_passed"] and not warnings:
+            try:
+                candidate_overview = fetch_json(public_base, "/api/data/overview/")
+            except Exception:
+                candidate_overview = None
+            if review_count_change(quality_report, raw_records, table_records, previous_records,
+                                   candidate_overview, build_utc, args.reviewed_count_sha256):
+                reviewed_overview = candidate_overview
+        if args.reviewed_count_sha256 and reviewed_overview is None:
+            raise SystemExit("Count review is inapplicable or the snapshot changed; no files were written")
         if quality_report["gate_passed"]:
             records = accepted_records
             ingest_accepted = True
         else:
             warnings.append("upstream payload failed quality gates; retained the last-known-good snapshot")
-            records = normalize_records(
-                previous_records,
-                build_utc=build_utc,
-                observed_at="",
-                previous_records=previous_records,
-            )
+            records = previous_records
             retained_existing_snapshot = True
             ingest_accepted = False
 
-    if retained_existing_snapshot:
+    if args.reviewed_count_sha256 and retained_existing_snapshot:
+        raise SystemExit("Count review cannot be applied to fallback data")
+    if reviewed_overview is not None:
+        overview = reviewed_overview
+    elif retained_existing_snapshot:
         overview = read_json(DATA_DIR / "overview.json", dict)
     else:
         try:

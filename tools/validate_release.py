@@ -242,8 +242,24 @@ def main(argv=None):
         if date_sort and datetime.fromisoformat(date_sort).date() > build_date:
             fail(f"record {event_id} has a future date_sort")
         source = urlparse(record.get("source") or "")
-        if source.scheme not in {"http", "https"} or not source.netloc:
+        if source.scheme not in {"http", "https"} or not source.hostname or source.username is not None:
             fail(f"record {event_id} has invalid source URL")
+        if "sources" in record:
+            links = record["sources"]
+            urls = set()
+            for link in links:
+                if set(link) != {"url", "organization", "date"}:
+                    fail(f"record {event_id} has unexpected public source fields")
+                parsed = urlparse(link["url"])
+                if parsed.scheme not in {"https", "http"} or not parsed.hostname or parsed.username is not None:
+                    fail(f"record {event_id} has invalid report URL")
+                urls.add(link["url"])
+            if len(urls) != len(links) or record["source"] not in urls:
+                fail(f"record {event_id} has inconsistent report links")
+        if record.get("disease_is_aggregate") and any(
+            record.get(field) is not None for field in ("cases", "deaths", "hospitalizations")
+        ):
+            fail(f"record {event_id} assigns individual counts to a multi-disease report")
         detail_page = ROOT / "events" / event_id / "index.html"
         if not detail_page.exists():
             fail(f"missing event detail page for {event_id}")

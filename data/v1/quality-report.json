@@ -4,13 +4,13 @@
     {
       "id": "upstream_nonzero",
       "status": "pass",
-      "value": 106,
+      "value": 51,
       "threshold": "> 0"
     },
     {
       "id": "record_count_change",
-      "status": "pass",
-      "value": 0.991,
+      "status": "reviewed",
+      "value": 0.486,
       "threshold": ">= 0.5"
     },
     {
@@ -34,18 +34,25 @@
     {
       "id": "coordinates",
       "status": "pass",
-      "value": 0.971,
+      "value": 0.961,
       "threshold": ">= 0.9 preferred"
     },
     {
       "id": "duplicate_signals",
-      "status": "warning",
-      "value": 1,
+      "status": "pass",
+      "value": 0,
       "threshold": "0 after normalization"
     }
   ],
-  "upstream_record_count": 106,
-  "accepted_record_count": 105,
+  "upstream_record_count": 51,
+  "accepted_record_count": 51,
   "quarantined_record_count": 0,
-  "quarantined": []
+  "quarantined": [],
+  "count_review": {
+    "sha256": "e5f2b6a8e01d178efcb1783ca7e05c36af2ba87f6c0abc5d1cd98747a75f9e69",
+    "previous_count": 105,
+    "candidate_count": 51,
+    "latest_date": "2026-12-11",
+    "accepted": true
+  }
 }
