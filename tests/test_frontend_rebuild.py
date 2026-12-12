@@ -1,9 +1,11 @@
 import functools
+import json
 import re
 import threading
 import unittest
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from urllib.parse import urlsplit
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -59,6 +61,14 @@ class FrontendRebuildBrowserTests(unittest.TestCase):
             # First-screen density: metrics and filters must sit above the fold.
             self.assertLessEqual(page.locator("#overview-grid").bounding_box()["y"], 1000)
             self.assertLessEqual(page.locator("#filters-form").bounding_box()["y"], 1000)
+            records = json.loads((ROOT / "data" / "records.json").read_text(encoding="utf-8"))
+            domains = {
+                urlsplit(s["url"]).hostname.removeprefix("www.").rstrip(".")
+                for row in records for s in row["sources"]
+            }
+            self.assertEqual(page.locator("#overview-grid .metric-card__value").nth(1).inner_text(), f"{len(domains):,}")
+            self.assertEqual(page.locator("#overview-grid .metric-card__value").last.inner_text(),
+                             f"{sum(len(r['sources']) for r in records):,}")
 
             # Real map: Leaflet tile layer, controls and event markers must exist.
             page.locator("#map-panel").scroll_into_view_if_needed()

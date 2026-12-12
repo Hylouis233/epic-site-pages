@@ -1217,8 +1217,16 @@
 
     function buildClientOverviewPayload(records, filteredRecords) {
         const visibleRecords = Array.isArray(filteredRecords) ? filteredRecords : [];
+        const domains = new Set();
+        for (const row of visibleRecords) {
+            const links = row.sources?.length ? row.sources : [{url: row.source}];
+            for (const link of links) {
+                if (isWebUrl(link.url)) domains.add(new URL(link.url).hostname.replace(/^www\./, "").replace(/\.$/, ""));
+            }
+        }
         return {
             total_records: visibleRecords.length,
+            source_domain_count: domains.size,
             source_link_count: visibleRecords.reduce((count, record) =>
                 count + (Array.isArray(record.sources) ? record.sources.length : Number(Boolean(record.source))), 0),
             disease_count: new Set(visibleRecords.flatMap(function (record) {
@@ -1502,7 +1510,7 @@
     function renderOverview(payload) {
         const cards = [
             { label: t("Events", "事件"), value: formatCount(payload.total_records) },
-            { label: t("Diseases", "病种"), value: formatCount(payload.disease_count) },
+            { label: t("Websites", "来源网站"), value: formatCount(payload.source_domain_count) },
             { label: t("Continents", "大洲"), value: formatCount(payload.continent_count) },
             { label: t("Source links", "原文链接"), value: formatCount(payload.source_link_count) },
         ];
@@ -1516,7 +1524,9 @@
             `;
         }).join("");
 
-        syncSelectOptions(elements.diseaseSelect, payload.filter_options && payload.filter_options.diseases, t("All diseases", "全部病种"));
+        const diseases = payload.filter_options?.diseases || [];
+        const count = formatCount(diseases.length);
+        syncSelectOptions(elements.diseaseSelect, diseases, t(`Categories (${count})`, `病种分类（${count}）`));
         syncSelectOptions(elements.continentSelect, payload.filter_options && payload.filter_options.continents, t("All continents", "所有大洲"));
         if (elements.filterResult) {
             elements.filterResult.textContent = t(
