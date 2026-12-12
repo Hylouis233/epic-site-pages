@@ -15,7 +15,20 @@
   <meta property="og:image" content="https://hylouis233.github.io/epic-site-pages/og-image.svg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="../../assets/epic/css/app.css?v=20260814-visual">
-  <script>(function(){try{var l=localStorage.getItem("epic-lang")==="zh-CN"?"zh-CN":"en";document.documentElement.lang=l;document.documentElement.dataset.language=l;var s=localStorage.getItem("epic-theme");document.documentElement.dataset.theme=s||"light";}catch(e){document.documentElement.dataset.theme="light";}})();</script>
+  <script>
+    (function() {
+      var root = document.documentElement;
+      var requested = new URLSearchParams(location.search).get("lang");
+      var lang = "en";
+      try {
+        if (localStorage.getItem("epic-lang") === "zh-CN") lang = "zh-CN";
+        root.dataset.theme = localStorage.getItem("epic-theme") || "light";
+      } catch (_) { root.dataset.theme = "light"; }
+      if (requested === "zh-CN" || requested === "zh") lang = "zh-CN";
+      if (requested === "en") lang = "en";
+      root.lang = root.dataset.language = lang;
+    })();
+  </script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Dengue event record", "description": "EPIC recorded a public-source dengue signal in this event snapshot. Structured fields report 3,483 cases, 7 deaths. Use the linked original source to verify context, definitions, and current status.", "url": "https://hylouis233.github.io/epic-site-pages/events/evt_777ecba24c01b92d425e/", "dateModified": "2026-12-12T03:03:24Z", "creator": {"@type": "Organization", "name": "EPIC"}, "isBasedOn": "https://www.shangbaoindonesia.com/read/2026/12/06/society-1796565086", "spatialCoverage": "印度尼西亚 / 东加里曼丹省", "temporalCoverage": "2026-12-06", "license": "https://hylouis233.github.io/epic-site-pages/LICENSE"}</script>
 </head>
 <body class="detail-page">
@@ -67,6 +80,6 @@
       </section>
     </main>
   </div>
-  <script src="../../assets/epic/js/i18n.js?v=20260814-visual"></script>
+  <script src="../../assets/epic/js/i18n.js?v=20261212-language"></script>
 </body>
 </html>

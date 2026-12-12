@@ -15,7 +15,20 @@
   <meta property="og:image" content="https://hylouis233.github.io/epic-site-pages/og-image.svg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="../../assets/epic/css/app.css?v=20260814-visual">
-  <script>(function(){try{var l=localStorage.getItem("epic-lang")==="zh-CN"?"zh-CN":"en";document.documentElement.lang=l;document.documentElement.dataset.language=l;var s=localStorage.getItem("epic-theme");document.documentElement.dataset.theme=s||"light";}catch(e){document.documentElement.dataset.theme="light";}})();</script>
+  <script>
+    (function() {
+      var root = document.documentElement;
+      var requested = new URLSearchParams(location.search).get("lang");
+      var lang = "en";
+      try {
+        if (localStorage.getItem("epic-lang") === "zh-CN") lang = "zh-CN";
+        root.dataset.theme = localStorage.getItem("epic-theme") || "light";
+      } catch (_) { root.dataset.theme = "light"; }
+      if (requested === "zh-CN" || requested === "zh") lang = "zh-CN";
+      if (requested === "en") lang = "en";
+      root.lang = root.dataset.language = lang;
+    })();
+  </script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "COVID-19 event record", "description": "EPIC recorded a public-source covid-19 signal in this event snapshot. Use the linked original source to verify context, definitions, and current status.", "url": "https://hylouis233.github.io/epic-site-pages/events/evt_5c7642f550e0cc77a699/", "dateModified": "2026-12-12T03:03:24Z", "creator": {"@type": "Organization", "name": "EPIC"}, "isBasedOn": "https://www.twjinmedia.com/uncategorized/%E7%96%BE%E7%AE%A1%E7%BD%B2%E8%AD%89%E5%AF%A6%E6%96%B0%E5%86%A0pj-2-1%E9%A6%96%E4%BE%8B%EF%BC%81%E5%A2%83%E5%A4%96%E7%A7%BB%E5%85%A5%E8%87%AA%E5%8D%B0%E5%B0%BC%E3%80%80%E5%85%A8%E7%90%8318%E5%9C%8B", "spatialCoverage": "中国 / 台湾", "temporalCoverage": "2026-11-16", "license": "https://hylouis233.github.io/epic-site-pages/LICENSE"}</script>
 </head>
 <body class="detail-page">
@@ -67,6 +80,6 @@
       </section>
     </main>
   </div>
-  <script src="../../assets/epic/js/i18n.js?v=20260814-visual"></script>
+  <script src="../../assets/epic/js/i18n.js?v=20261212-language"></script>
 </body>
 </html>

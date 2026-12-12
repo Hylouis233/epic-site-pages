@@ -1,4 +1,5 @@
 import json
+import re
 import unittest
 from urllib.parse import parse_qs, urlencode, urlparse
 
@@ -19,7 +20,7 @@ class FilterStateBrowserTests(unittest.TestCase):
         page = browser.new_page(viewport={"width": width, "height": 1000})
         page.route("https://webrd*.is.autonavi.com/**", lambda route: route.abort())
         page.goto(self.base_url + query)
-        page.locator("#overview-grid .metric-card").first.wait_for()
+        page.locator("#overview-grid .metric-card__value:not(.skeleton-line)").first.wait_for()
         return page
 
     def test_shared_select_filters_survive_reload_and_language_switch(self):
@@ -34,16 +35,20 @@ class FilterStateBrowserTests(unittest.TestCase):
                 disease, continent = record['disease'], record['continent']
                 page.locator('#disease-select').select_option(disease)
                 page.locator('#continent-select').select_option(continent)
-                page.wait_for_timeout(350)
+                expect(page.locator("#filter-result")).to_have_text(re.compile(r"^[1-9][0-9,]* matches$"))
                 expected = page.locator('#filter-result').inner_text()
                 self.assertNotEqual(expected, '0 matches')
-                for action in (lambda: page.reload(), lambda: page.locator('#language-toggle').click()):
-                    action()
-                    page.locator("#overview-grid .metric-card").first.wait_for()
-                    self.assertEqual(page.locator('#disease-select').input_value(), disease)
-                    self.assertEqual(page.locator('#continent-select').input_value(), continent)
+                for action in ("reload", "language"):
+                    if action == "reload":
+                        page.reload()
+                    else:
+                        with page.expect_navigation(wait_until="domcontentloaded"):
+                            page.locator('#language-toggle').click()
+                    page.locator("#overview-grid .metric-card__value:not(.skeleton-line)").first.wait_for()
+                    expect(page.locator('#disease-select')).to_have_value(disease)
+                    expect(page.locator('#continent-select')).to_have_value(continent)
                 page.goto(self.base_url + '?' + urlencode({'disease': disease, 'continent': continent, 'lang': 'en'}))
-                page.locator("#overview-grid .metric-card").first.wait_for()
+                page.locator("#overview-grid .metric-card__value:not(.skeleton-line)").first.wait_for()
                 expect(page.locator('#filter-result')).to_have_text(expected)
 
     def test_reset_clears_both_search_fields_on_desktop_and_mobile(self):
@@ -75,6 +80,27 @@ class FilterStateBrowserTests(unittest.TestCase):
                 self.assertEqual(page.locator('html').get_attribute('lang'), 'zh-CN')
                 page.locator('#reset-filters').click()
                 self.assertEqual(parse_qs(urlparse(page.url).query).get('lang'), ['zh-CN'])
+
+    def test_shared_locale_survives_detail_and_return_without_changing_saved_language(self):
+        with sync_playwright() as playwright:
+            with playwright.chromium.launch() as browser:
+                for width, query, expected, saved in (
+                    (390, "zh-CN", "zh-CN", "en"), (1440, "en", "en", "zh-CN"),
+                ):
+                    with self.subTest(width=width):
+                        page = self.open_page(browser, "?lang=" + query, width)
+                        page.evaluate("lang => localStorage.setItem('epic-lang', lang)", saved)
+                        page.locator("#table-panel").scroll_into_view_if_needed()
+                        link = ".event-card__detail" if width < 768 else "#table-body a.event-link"
+                        page.locator(link).first.click()
+                        expect(page.locator(".detail-page")).to_be_visible()
+                        expect(page.locator("html")).to_have_attribute("lang", expected)
+                        expect(page.locator(f'[data-language-content="{expected}"]')).to_be_visible()
+                        self.assertEqual(page.evaluate("localStorage.getItem('epic-lang')"), saved)
+                        page.locator(".detail-nav__controls a").click()
+                        expect(page.locator("#hero-title")).to_be_visible()
+                        expect(page.locator("html")).to_have_attribute("lang", expected)
+                        page.close()
 
     def test_old_shared_link_keeps_unavailable_filters_visible(self):
         with sync_playwright() as playwright:

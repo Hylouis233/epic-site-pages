@@ -391,6 +391,15 @@
     function translateDocument() {
         document.documentElement.lang = language;
         document.documentElement.dataset.language = language;
+        // Keep a shared locale on dashboard return links without sending it to
+        // third-party source URLs or changing the visitor's stored preference.
+        if (document.body.classList.contains("detail-page") && new URLSearchParams(location.search).has("lang")) {
+            document.querySelectorAll('.detail-nav a[href^="../../"], .detail-actions a[href^="../../"]').forEach(function (link) {
+                const url = new URL(link.href);
+                url.searchParams.set("lang", language);
+                link.href = url.href;
+            });
+        }
         document.querySelectorAll("[data-language-content]").forEach(function (element) {
             element.hidden = element.getAttribute("data-language-content") !== language;
         });

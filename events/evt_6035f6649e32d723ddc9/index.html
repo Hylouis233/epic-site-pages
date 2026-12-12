@@ -15,7 +15,20 @@
   <meta property="og:image" content="https://hylouis233.github.io/epic-site-pages/og-image.svg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="../../assets/epic/css/app.css?v=20260814-visual">
-  <script>(function(){try{var l=localStorage.getItem("epic-lang")==="zh-CN"?"zh-CN":"en";document.documentElement.lang=l;document.documentElement.dataset.language=l;var s=localStorage.getItem("epic-theme");document.documentElement.dataset.theme=s||"light";}catch(e){document.documentElement.dataset.theme="light";}})();</script>
+  <script>
+    (function() {
+      var root = document.documentElement;
+      var requested = new URLSearchParams(location.search).get("lang");
+      var lang = "en";
+      try {
+        if (localStorage.getItem("epic-lang") === "zh-CN") lang = "zh-CN";
+        root.dataset.theme = localStorage.getItem("epic-theme") || "light";
+      } catch (_) { root.dataset.theme = "light"; }
+      if (requested === "zh-CN" || requested === "zh") lang = "zh-CN";
+      if (requested === "en") lang = "en";
+      root.lang = root.dataset.language = lang;
+    })();
+  </script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Mpox event record", "description": "EPIC recorded a public-source mpox signal in this event snapshot. Structured fields report 113 cases. Use the linked original source to verify context, definitions, and current status.", "url": "https://hylouis233.github.io/epic-site-pages/events/evt_6035f6649e32d723ddc9/", "dateModified": "2026-12-12T03:03:24Z", "creator": {"@type": "Organization", "name": "EPIC"}, "isBasedOn": "https://life.tw/article/%E5%A4%9A%E5%80%AB%E5%A4%9A%E7%88%86%E7%99%BCm%E7%97%98%E7%96%AB%E6%83%85%E7%B4%AF%E8%A8%88113%E4%BE%8B-%E5%AE%98%E6%96%B9%E6%80%A5%E8%A8%AD%E5%BF%AB%E9%96%83%E8%A8%BA%E6%89%80%E5%82%AC%E6%89%93%E7%96%AB%E8%8B%97-3255285", "spatialCoverage": "加拿大 / 安大略省 / 多伦多市", "temporalCoverage": "2026-09-01", "license": "https://hylouis233.github.io/epic-site-pages/LICENSE"}</script>
 </head>
 <body class="detail-page">
@@ -67,6 +80,6 @@
       </section>
     </main>
   </div>
-  <script src="../../assets/epic/js/i18n.js?v=20260814-visual"></script>
+  <script src="../../assets/epic/js/i18n.js?v=20261212-language"></script>
 </body>
 </html>

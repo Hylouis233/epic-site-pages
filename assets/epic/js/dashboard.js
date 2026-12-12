@@ -1987,6 +1987,15 @@
         }
     }
 
+    function eventDetailsHref(eventId) {
+        if (!eventId) return "#";
+        const href = `./events/${encodeURIComponent(eventId)}/`;
+        // Shared links may override a saved preference without changing it.
+        const requested = new URLSearchParams(window.location.search).get("lang");
+        if (requested === "zh" || requested === "zh-CN") return href + "?lang=zh-CN";
+        return requested === "en" ? href + "?lang=en" : href;
+    }
+
     function renderEventCards(items) {
         if (!elements.eventCards) {
             return;
@@ -1996,7 +2005,7 @@
             return;
         }
         elements.eventCards.innerHTML = items.map(function (item) {
-            const detailUrl = item.event_id ? `./events/${encodeURIComponent(item.event_id)}/` : "#";
+            const detailUrl = eventDetailsHref(item.event_id);
             const cases = item.cases === null || item.cases === undefined ? "—" : formatCount(item.cases);
             const deaths = item.deaths === null || item.deaths === undefined ? "—" : formatCount(item.deaths);
             const score = Number.isFinite(Number(item.data_quality_score)) ? Number(item.data_quality_score) : "—";
@@ -2095,7 +2104,7 @@
                     const tone = Number(score) >= 90 ? "good" : Number(score) >= 70 ? "warning" : "danger";
                     cell.innerHTML = `<span class="quality-badge quality-badge--${tone}"><strong>${escapeHtml(score)}</strong><small>/100</small></span>`;
                 } else if (column.key === "event") {
-                    const detailUrl = item.event_id ? `./events/${encodeURIComponent(item.event_id)}/` : "#";
+                    const detailUrl = eventDetailsHref(item.event_id);
                     const eventLabel = displayDisease(item);
                     cell.innerHTML = `<a class="event-link" href="${detailUrl}" aria-label="${escapeHtml(t(`View details for ${eventLabel}`, `查看 ${eventLabel} 详情`))}">${t("Details →", "详情 →")}</a>`;
                 } else if (column.key === "location") {
