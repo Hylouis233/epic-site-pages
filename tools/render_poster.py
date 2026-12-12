@@ -44,7 +44,7 @@ def render_poster():
             page.wait_for_load_state("networkidle")
             assert page.locator("html").get_attribute("lang") == "en"
             assert page.locator("html").get_attribute("data-theme") == "light"
-            assert "Global infectious-disease" in page.locator("#hero-title").inner_text()
+            assert page.locator("#hero-title").inner_text() == "Global infectious disease monitor"
             assert page.locator("#language-toggle").inner_text() == "中文"
             assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
             page.locator("#language-toggle").focus()
@@ -66,6 +66,7 @@ def render_poster():
                 assert not re.search(r"[\u3400-\u9fff]", page.locator(selector).inner_text())
             assert page.locator("#date-from-input").get_attribute("type") == "text"
             assert page.locator("#date-from-input").get_attribute("placeholder") == "YYYY-MM-DD"
+            page.locator("#toggle-filters").click()
             page.locator("#date-from-input").fill("2026-99-99")
             page.locator("#date-from-input").dispatch_event("change")
             assert page.locator("#date-from-input").get_attribute("aria-invalid") == "true"
@@ -102,7 +103,7 @@ def render_poster():
             with page.expect_navigation(wait_until="networkidle"):
                 page.locator("#language-toggle").click()
             assert page.locator("html").get_attribute("lang") == "zh-CN"
-            assert "全球传染病" in page.locator("#hero-title").inner_text()
+            assert page.locator("#hero-title").inner_text() == "全球传染病事件监测"
             assert page.locator("#language-toggle").inner_text() == "EN"
 
             page.evaluate("window.localStorage.removeItem('epic-lang')")
@@ -124,10 +125,10 @@ def render_poster():
             mobile_page.goto(f"{base_url}/{mobile_detail_url.removeprefix('./')}", wait_until="networkidle")
             assert mobile_page.locator("html").get_attribute("lang") == "en"
             assert mobile_page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
-            status_label_box = mobile_page.locator(".detail-status strong").bounding_box()
-            status_message_box = mobile_page.locator(".detail-status span").bounding_box()
-            assert status_label_box and status_message_box
-            assert status_message_box["y"] >= status_label_box["y"] + status_label_box["height"]
+            facts = mobile_page.locator(".detail-card--facts").bounding_box()
+            reports = mobile_page.locator(".detail-grid .detail-card").nth(1).bounding_box()
+            assert facts and reports and reports["y"] >= facts["y"] + facts["height"]
+            assert mobile_page.locator(".report-links a").count() >= 1
             mobile_page.close()
             browser.close()
     finally:

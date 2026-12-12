@@ -16,6 +16,10 @@ SPEC.loader.exec_module(validator)
 
 
 class FreshIngestValidationTests(unittest.TestCase):
+    def test_build_day_uses_same_midnight_as_its_feed(self):
+        self.assertEqual(validator.build_calendar_date("2026-08-12T15:59:59Z").isoformat(), "2026-08-12")
+        self.assertEqual(validator.build_calendar_date("2026-08-12T16:00:00Z").isoformat(), "2026-08-13")
+
     def test_accepts_healthy_quality_gated_ingest(self):
         validator.validate_fresh_ingest(
             {
@@ -54,13 +58,13 @@ class PublicSurfaceValidationTests(unittest.TestCase):
                 'id="map"',
                 "assets/epic/vendor/leaflet/leaflet.css",
                 "assets/epic/vendor/leaflet/leaflet.js",
-                "Basemap: Amap.",
-                "Some points are country or administrative centroids.",
             ),
             ROOT / "assets" / "epic" / "js" / "dashboard.js": (
                 "window.L.map(elements.map",
                 "window.L.tileLayer",
                 "renderLeafletClusters",
+                'attribution: t("© Amap", "© 高德地图")',
+                'item.geo_resolution_level === "country"',
             ),
         }
         for target, required_markers in markers.items():

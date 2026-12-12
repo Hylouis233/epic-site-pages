@@ -123,7 +123,7 @@ class ManifestFreshnessTests(unittest.TestCase):
                 rendered = self.render(1, {**MANIFEST, "last_successful_ingest_at": timestamp})
                 self.assertEqual(rendered["age"], "Unknown")
                 self.assertEqual(rendered["status"], "stale")
-                self.assertIn("cannot be verified", rendered["message"])
+                self.assertEqual(rendered["message"], "Last update unknown")
 
     def test_published_nonhealthy_states_and_messages_are_preserved(self):
         for status in ("degraded", "failed", "stale"):
@@ -135,9 +135,9 @@ class ManifestFreshnessTests(unittest.TestCase):
 
     def test_computed_stale_status_has_consistent_localized_copy(self):
         rendered = self.render(73, chinese=True)
-        self.assertEqual(rendered["label"], "陈旧")
+        self.assertEqual(rendered["label"], "更新延迟")
         self.assertEqual(rendered["age"], "3 天 1 小时")
-        self.assertIn("超过新鲜度阈值", rendered["message"])
+        self.assertEqual(rendered["message"], "未按期更新")
         self.assertNotIn("质量检查通过", rendered["message"])
 
     def test_open_and_restored_pages_recalculate_without_new_data(self):
@@ -169,12 +169,13 @@ class ManifestFreshnessBrowserTests(unittest.TestCase):
                 page.clock.install(time=INGEST + timedelta(hours=71))
                 page.goto(self.base_url)
                 expect(page.locator("#brief-status")).to_have_text("Healthy")
+                page.locator(".publication-menu summary").click()
                 expect(page.locator("#staleness-hours")).to_have_text("2d 23h")
                 page.clock.fast_forward(2 * 60 * 60 * 1000)
                 expect(page.locator("#brief-status")).to_have_text("Stale")
                 expect(page.locator("#staleness-hours")).to_have_text("3d 1h")
-                expect(page.locator("#status-message")).to_contain_text("older than")
+                expect(page.locator("#status-message")).to_have_text("Update overdue")
                 page.locator("#language-toggle").click()
-                expect(page.locator("#brief-status")).to_have_text("陈旧")
-                expect(page.locator("#status-message")).to_contain_text("超过新鲜度阈值")
+                expect(page.locator("#brief-status")).to_have_text("更新延迟")
+                expect(page.locator("#status-message")).to_have_text("未按期更新")
                 page.close()

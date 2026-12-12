@@ -115,3 +115,43 @@ class FilterStateBrowserTests(unittest.TestCase):
                 expect(page.locator('#disease-select')).to_have_value('')
                 expect(page.locator('#continent-select')).to_have_value('')
                 expect(page.locator('#filter-result')).not_to_have_text('0 matches')
+
+    def test_empty_filter_stays_empty_after_zoom_and_retry(self):
+        with sync_playwright() as playwright:
+            with playwright.chromium.launch() as browser:
+                page = self.open_page(browser)
+                expect(page.locator("#map .cluster-badge").first).to_be_attached()
+                page.locator("#keyword-input").fill("no-such-event-unique-123")
+                expect(page.locator("#filter-result")).to_have_text("0 matches")
+                expect(page.locator("#map .cluster-badge")).to_have_count(0)
+                page.locator(".leaflet-control-zoom-in").evaluate("button => button.click()")
+                page.wait_for_timeout(450)
+                expect(page.locator("#map .cluster-badge")).to_have_count(0)
+                page.locator("#reset-filters").click()
+                expect(page.locator("#map .cluster-badge").first).to_be_attached()
+                page.route("**/data/records.json*", lambda route: route.fulfill(json={"error": "bad dataset"}))
+                page.reload()
+                expect(page.locator("#load-error")).to_be_visible()
+                expect(page.locator("#brief-status")).to_have_text("Failed")
+                page.unroute("**/data/records.json*")
+                page.locator("#retry-records").click()
+                expect(page.locator("#load-error")).to_be_hidden()
+                expect(page.locator("#map .cluster-badge").first).to_be_attached()
+
+    def test_multiword_search_and_map_report_link(self):
+        with sync_playwright() as playwright:
+            with playwright.chromium.launch() as browser:
+                page = self.open_page(browser, "?lang=zh-CN")
+                record = json.loads((frontend.ROOT / "data/records.json").read_text(encoding="utf-8"))[0]
+                query = record["disease"] + "  " + record["continent"]
+                page.locator("#keyword-input").fill(query)
+                page.locator("#keyword-input").press("Enter")
+                expect(page.locator("#filter-result")).not_to_have_text("命中 0 条")
+                self.assertEqual(parse_qs(urlparse(page.url).query)["keyword"], [query])
+                page.locator("#reset-filters").click()
+                marker = page.locator("#map .cluster-badge").first
+                marker.click()
+                expect(page.locator(".epic-map-popup__list a").first).to_have_attribute("href", re.compile(r"/\?lang=zh-CN$"))
+                page.locator(".epic-map-popup__list a").first.click()
+                expect(page.locator("html")).to_have_attribute("lang", "zh-CN")
+                expect(page.locator(".detail-card--facts")).to_be_visible()

@@ -8,6 +8,7 @@ import json
 import os
 import re
 import shutil
+import unicodedata
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 from pathlib import Path
@@ -264,21 +265,20 @@ def parse_utc_timestamp(value):
 
 
 def parse_flexible_date(value):
-    text = clean_text(value)
+    text = unicodedata.normalize("NFKC", clean_text(value))
     if not text:
         return None
 
-    numeric_match = re.search(r"(?<!\d)(20\d{2})\D{0,3}(\d{1,2})\D{0,3}(\d{1,2})(?!\d)", text)
+    numeric_match = re.search(
+        r"(?<!\d)(20\d{2})(?:年\s*(\d{1,2})\s*月\s*(\d{1,2})日?|([./-])(\d{1,2})\4(\d{1,2})|(\d{2})(\d{2}))(?!\d)",
+        text,
+    )
     if numeric_match:
+        year, cm, cd, _, month, day, mm, dd = numeric_match.groups()
         try:
-            return datetime(
-                int(numeric_match.group(1)),
-                int(numeric_match.group(2)),
-                int(numeric_match.group(3)),
-                tzinfo=RSS_TIMEZONE,
-            ).date()
+            return datetime(int(year), int(cm or month or mm), int(cd or day or dd)).date()
         except ValueError:
-            pass
+            return None
 
     english_match = re.search(
         r"(?<!\d)(\d{1,2})\s+([A-Za-z]+)\s+(20\d{2})(?!\d)",
@@ -433,8 +433,9 @@ def select_daily_records(records, build_utc):
             continue
         source_count += 1
         activity_dates = [
-            parse_record_date(record.get("first_seen_at")),
-            parse_record_date(record.get("updated_at")),
+            stamp.astimezone(RSS_TIMEZONE).date()
+            for key in ("first_seen_at", "updated_at")
+            if (stamp := parse_utc_timestamp(record.get(key))) is not None
         ]
         activity_dates = [value for value in activity_dates if value is not None]
         if not activity_dates:
@@ -1038,7 +1039,7 @@ def source_links_html(record):
     for link in links:
         label = link["organization"] or urlsplit(link["url"]).hostname
         items.append(
-            f'<li>{html_escape(link["date"] or "—")} · '
+            f'<li><time>{html_escape(link["date"] or "—")}</time> '
             f'<a class="text-link" href="{html_escape(link["url"])}" target="_blank" '
             f'rel="noopener noreferrer">{html_escape(label)} ↗</a></li>'
         )
@@ -1046,8 +1047,8 @@ def source_links_html(record):
 
 
 def build_english_event_summary(record):
-    disease = clean_text(record.get("disease_name_en")) or "infectious-disease"
-    parts = [f"EPIC recorded a public-source {disease.lower()} signal in this event snapshot."]
+    domain = urlsplit(record["source"]).hostname if is_public_http_url(record.get("source")) else ""
+    parts = [part for part in [record.get("published_at"), domain] if part]
     counts = []
     if record.get("cases") is not None:
         counts.append(f"{record.get('cases'):,} cases")
@@ -1055,28 +1056,22 @@ def build_english_event_summary(record):
         counts.append(f"{record.get('deaths'):,} deaths")
     if record.get("hospitalizations") is not None:
         counts.append(f"{record.get('hospitalizations'):,} hospitalizations")
-    if counts:
-        parts.append(f"Structured fields report {', '.join(counts)}.")
-    parts.append("Use the linked original source to verify context, definitions, and current status.")
-    return " ".join(parts)
+    return " · ".join(parts + counts) or "—"
 
 
 def render_event_page(record, status, public_site_url):
     disease_name_en = clean_text(record.get("disease_name_en")) or "Infectious-disease"
-    title = f"{disease_name_en} event record"
+    title = " · ".join(filter(None, [disease_name_en, clean_text(record.get("country_code"))]))
     chinese_title = f"{record.get('disease_name_zh') or record.get('disease')} · {record.get('location') or '地点未注明'}"
     description = build_english_event_summary(record)
-    chinese_description = trim_public_summary(record.get("description_cn")) or "EPIC 公开来源传染病事件监测记录。"
+    chinese_description = trim_public_summary(record.get("description_cn")) or "—"
     detail_url = event_url(record, public_site_url)
     source_link = record.get("source") if is_public_http_url(record.get("source")) else ""
     source_html = (
-        f'<a class="button button--primary" href="{html_escape(source_link)}" target="_blank" rel="noopener noreferrer" data-zh="查看原始来源 ↗">Original source ↗</a>'
+        f'<a class="button button--primary" href="{html_escape(source_link)}" target="_blank" rel="noopener noreferrer" data-zh="查看原文 ↗">Original report ↗</a>'
         if source_link
         else '<span class="button button--disabled" data-zh="原始来源不可用">Original source unavailable</span>'
     )
-    warning_html = "".join(
-        f"<li>{html_escape(flag)}</li>" for flag in (record.get("quality_flags") or [])
-    ) or '<li data-zh="未触发自动质量警告">No automated quality warnings were triggered.</li>'
     json_ld = {
         "@context": "https://schema.org",
         "@type": "Dataset",
@@ -1093,19 +1088,26 @@ def render_event_page(record, status, public_site_url):
     json_ld = {key: value for key, value in json_ld.items() if value not in (None, "")}
     json_ld_text = json.dumps(json_ld, ensure_ascii=False).replace("</", "<" + "\\/")
     facts = (
-        ("Event start", "事件开始", record.get("event_start_date") or "Not reported"),
-        ("Event end", "事件结束", record.get("event_end_date") or "Not reported"),
-        ("Published", "发布日期", record.get("published_at") or "Not reported"),
-        ("First observed", "首次发现", record.get("first_seen_at") or "Unavailable for historical snapshot"),
-        ("Source organization", "来源机构", record.get("source_org") or "Not reported"),
-        ("Source type", "来源类型", record.get("source_type") or "Unclassified"),
-        ("Cases", "病例", record.get("cases") if record.get("cases") is not None else "Not structured"),
-        ("Deaths", "死亡", record.get("deaths") if record.get("deaths") is not None else "Not structured"),
+        ("Published", "发布日期", record.get("published_at")),
+        ("Location", "地点", record.get("location")),
+        ("Event start", "开始日期", record.get("event_start_date")),
+        ("Event end", "结束日期", record.get("event_end_date")),
+        ("Cases", "病例", record.get("cases")),
+        ("Deaths", "死亡", record.get("deaths")),
+        ("Reports", "原文", len(public_source_links(record))),
+        ("Source", "来源机构", record.get("source_org")),
     )
     facts_html = "".join(
-        f'<div class="detail-fact"><span data-zh="{html_escape(chinese_label)}">{html_escape(label)}</span><strong>{html_escape(value)}</strong></div>'
-        for label, chinese_label, value in facts
+        f'<div class="detail-fact"><dt data-zh="{html_escape(zh)}">{html_escape(en)}</dt><dd>{html_escape(value)}</dd></div>'
+        for en, zh, value in facts if value not in (None, "")
     )
+    reports = source_links_html(record)
+    if not reports and source_link:
+        label = record.get("source_org") or urlsplit(source_link).hostname
+        reports = (f'<ol class="report-links"><li><time>{html_escape(record.get("published_at") or "—")}</time> '
+                   f'<a class="text-link" href="{html_escape(source_link)}" target="_blank" rel="noopener noreferrer">'
+                   f'{html_escape(label)} ↗</a></li></ol>')
+    citation = f"EPIC. {title}. {record.get('published_at') or ''}. {detail_url}"
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -1122,7 +1124,8 @@ def render_event_page(record, status, public_site_url):
   <meta property="og:url" content="{html_escape(detail_url)}">
   <meta property="og:image" content="{html_escape(urljoin(public_site_url, 'og-image.svg'))}">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="../../assets/epic/css/app.css?v=20260814-visual">
+  <link rel="stylesheet" href="../../assets/epic/css/app.css?v=20261212-monitor">
+  <link rel="stylesheet" href="../../assets/epic/css/monitor.css?v=20261212-monitor">
   <script>
     (function() {{
       var root = document.documentElement;
@@ -1142,53 +1145,43 @@ def render_event_page(record, status, public_site_url):
 <body class="detail-page">
   <div class="detail-shell">
     <nav class="detail-nav" aria-label="Breadcrumb">
-      <div class="detail-nav__trail"><a href="../../">EPIC</a><span>/</span><a href="../../#events" data-zh="事件">Events</a><span>/</span><span>{html_escape(record.get('event_id'))}</span></div>
-      <div class="detail-nav__controls"><button class="language-toggle" id="language-toggle" type="button">中文</button><a href="../../" data-zh="返回首页">Back to dashboard</a></div>
+      <div class="detail-nav__trail"><a class="brand" href="../../"><img class="brand-logo" src="../../assets/epic/brand-logo.png" width="42" height="30" alt="">CTModelling</a></div>
+      <div class="detail-nav__controls"><button class="language-toggle" id="language-toggle" type="button">中文</button><a href="../../#table-panel" data-zh="返回列表">Back to events</a></div>
     </nav>
     <main>
       <header class="detail-hero">
-        <div class="detail-hero__signal">PUBLIC-SOURCE SIGNAL · {html_escape((status.get('source_status') or 'unknown').upper())}</div>
-        <p class="detail-hero__eyebrow">{html_escape(record.get('disease_name_en') or 'Infectious-disease event')}</p>
         <h1 data-zh="{html_escape(chinese_title)}">{html_escape(title)}</h1>
         <p class="detail-hero__summary" data-language-content="en">{html_escape(description)}</p>
         <p class="detail-hero__summary" data-language-content="zh-CN" hidden>{html_escape(chinese_description)}</p>
-        <div class="detail-actions">{source_html}<a class="button button--secondary" href="../../#data-access" data-zh="使用数据接口">Use the data</a></div>
+        <div class="detail-actions">{source_html}<button type="button" class="button button--paper" id="copy-event" data-zh="复制链接">Copy link</button></div>
       </header>
-      <section class="detail-status status-banner status-banner--{html_escape(status.get('source_status'))}">
-        <strong data-zh="数据状态：{html_escape(status.get('source_status_label'))}">DATA STATUS: {html_escape(status.get('source_status_label_en') or status.get('source_status', 'unknown').upper())}</strong>
-        <span data-zh="{html_escape(status.get('status_message_zh'))}">{html_escape(status.get('status_message_en') or 'Data status is unavailable.')}</span>
-      </section>
       <section class="detail-grid">
         <article class="detail-card detail-card--facts">
-          <p class="panel-heading__eyebrow">EVENT FACTS</p><h2 data-zh="事件字段">Structured fields</h2>
-          <div class="detail-facts">{facts_html}</div>
+          <h2 data-zh="事件概况">Event details</h2>
+          <dl class="detail-facts">{facts_html}</dl>
         </article>
         <article class="detail-card">
-          <p class="panel-heading__eyebrow">PROVENANCE</p><h2 data-zh="来源与可追溯性">Source &amp; traceability</h2>
-{source_links_html(record)}
-          <p data-zh="本页是公开来源信号的结构化摘要，不替代原始公告，也不构成正式公共卫生预警或医疗建议。">This page is a structured summary of a public-source signal. It does not replace the original notice and is not an official public-health alert or medical advice.</p>
-          <dl class="detail-provenance">
-            <dt>Signal ID</dt><dd>{html_escape(record.get('signal_id'))}</dd>
-            <dt>Cluster ID</dt><dd>{html_escape(record.get('cluster_id'))}</dd>
-            <dt data-zh="修订">Revision</dt><dd>v{html_escape(record.get('revision'))}</dd>
-            <dt data-zh="来源权利">Source rights</dt><dd>{html_escape(record.get('source_rights'))}</dd>
-          </dl>
-        </article>
-        <article class="detail-card">
-          <p class="panel-heading__eyebrow">QUALITY</p><h2 data-zh="数据质量">Data quality</h2>
-          <div class="quality-score"><strong>{html_escape(record.get('data_quality_score'))}</strong><span>/ 100</span></div>
-          <p data-zh="抽取置信度 {html_escape(record.get('extraction_confidence'))} · 复核状态 {html_escape(record.get('review_status'))}">Extraction confidence {html_escape(record.get('extraction_confidence'))} · Review status {html_escape(record.get('review_status'))}</p>
-          <ul class="quality-flags">{warning_html}</ul>
-          <a class="text-link" href="../../methodology.html" data-zh="阅读方法与质量控制 →">Read methodology &amp; quality control →</a>
-        </article>
-        <article class="detail-card detail-card--citation">
-          <p class="panel-heading__eyebrow">CITE THIS RECORD</p><h2 data-zh="推荐引用">Suggested citation</h2>
-          <p>EPIC. “{html_escape(title)}.” EPIC infectious-disease event record, revision {html_escape(record.get('revision'))}. {html_escape(detail_url)}</p>
+          <h2 data-zh="报道时间线">Reports</h2>
+          {reports}
         </article>
       </section>
+      <details class="record-info">
+        <summary data-zh="引用与数据">Citation and data</summary>
+        <p>{html_escape(citation)}</p>
+        <dl class="detail-provenance">
+          <dt data-zh="事件编号">Event ID</dt><dd>{html_escape(record.get('event_id'))}</dd>
+          <dt data-zh="报道编号">Signal ID</dt><dd>{html_escape(record.get('signal_id'))}</dd>
+          <dt data-zh="分组编号">Cluster ID</dt><dd>{html_escape(record.get('cluster_id'))}</dd>
+          <dt data-zh="版本">Revision</dt><dd>{html_escape(record.get('revision'))}</dd>
+          <dt data-zh="首次收录">First seen</dt><dd>{html_escape(record.get('first_seen_at') or '—')}</dd>
+          <dt data-zh="最近修订">Updated</dt><dd>{html_escape(record.get('updated_at') or '—')}</dd>
+          <dt data-zh="数据质量">Data quality</dt><dd>{html_escape(record.get('data_quality_score'))} / 100</dd>
+        </dl>
+        <a class="text-link" href="../../methodology.html" data-zh="数据说明">Methodology</a>
+      </details>
     </main>
   </div>
-  <script src="../../assets/epic/js/i18n.js?v=20261212-language"></script>
+  <script src="../../assets/epic/js/i18n.js?v=20261212-monitor"></script>
 </body>
 </html>
 """
@@ -1242,7 +1235,7 @@ def build_sitemap(records, public_site_url, status):
 
 def build_rss_item_title(record):
     disease = clean_rss_text(record.get("disease_name_en"), "Infectious-disease")
-    return f"{disease} event record"
+    return " · ".join(filter(None, [disease, clean_text(record.get("country_code")), record.get("published_at")]))
 
 
 def build_rss_description(record):

@@ -9,8 +9,6 @@
         "How status works": "查看状态说明",
         "Events": "事件",
         "Map": "地图",
-        "Global infectious-disease": "全球传染病",
-        "event monitor.": "事件监测。",
         "View the register ↓": "查看明细 ↓",
         "Download CSV": "下载 CSV",
         "RSS ↗": "RSS ↗",
@@ -109,7 +107,7 @@
         "Copy filter link": "复制筛选链接",
         "Clear filters": "清空条件",
         "KEYWORD": "关键词",
-        "DISEASE": "疾病类型",
+        "DISEASE": "病种",
         "CONTINENT": "洲别",
         "FROM": "开始日期",
         "TO": "结束日期",
@@ -204,7 +202,6 @@
         "Suggested citation": "建议引用",
         "No quality flags were recorded.": "未记录质量标记。",
         "PUBLIC EVENT MONITORING": "公开来源事件监测",
-        "event monitoring.": "事件监测。",
         "Records come from health-agency notices, ProMED, and other public reports. Each record keeps its source, date, and place. Counts are event reports in this snapshot, not disease burden.": "记录取自卫生机构通报、ProMED 及其他公开报道，并保留来源、日期与地点。计数为本快照中的事件报告数，不是疾病负担。",
         "View records": "查看记录",
         "Data files →": "数据文件 →",
@@ -391,10 +388,15 @@
     function translateDocument() {
         document.documentElement.lang = language;
         document.documentElement.dataset.language = language;
+        const title = document.querySelector("#hero-title, .detail-hero h1");
+        if (title) {
+            const label = isChinese() ? title.getAttribute("data-zh") : title.textContent;
+            if (label) document.title = label + " | CTModelling";
+        }
         // Keep a shared locale on dashboard return links without sending it to
         // third-party source URLs or changing the visitor's stored preference.
-        if (document.body.classList.contains("detail-page") && new URLSearchParams(location.search).has("lang")) {
-            document.querySelectorAll('.detail-nav a[href^="../../"], .detail-actions a[href^="../../"]').forEach(function (link) {
+        if (new URLSearchParams(location.search).has("lang")) {
+            document.querySelectorAll('a[href^="../../"], a[href="./"], a[href^="./#"], a[href="./methodology.html"], a[href="./limitations.html"]').forEach(function (link) {
                 const url = new URL(link.href);
                 url.searchParams.set("lang", language);
                 link.href = url.href;
@@ -414,6 +416,43 @@
             translateAttributes();
         }
         bindLanguageToggle();
+        setupReportControls();
+    }
+
+    function setupReportControls() {
+        const button = document.getElementById("copy-event");
+        if (!button || button.dataset.bound) return;
+        button.dataset.bound = "true";
+        const back = document.querySelector(".detail-nav__controls a");
+        const canonical = document.querySelector('link[rel="canonical"]').href;
+        try {
+            const from = JSON.parse(sessionStorage.getItem("epic-register") || "null");
+            const url = new URL(from.url);
+            const home = new URL("../../", location.href);
+            if (back && url.origin === home.origin && url.pathname === home.pathname &&
+                    from.path === location.pathname && document.referrer.startsWith(home.href)) {
+                url.searchParams.set("lang", language);
+                url.hash = "table-panel";
+                back.href = url.href;
+            }
+        } catch (_) { /* Direct entry uses the ordinary return link. */ }
+        button.addEventListener("click", async function () {
+            const url = new URL(canonical);
+            if (isChinese()) url.searchParams.set("lang", "zh-CN");
+            try {
+                await navigator.clipboard.writeText(url.href);
+                button.textContent = t("Copied", "已复制");
+                window.setTimeout(() => { button.textContent = t("Copy link", "复制链接"); }, 1600);
+            } catch (_) {
+                const field = document.createElement("input");
+                field.readOnly = true;
+                field.value = url.href;
+                field.setAttribute("aria-label", t("Copy link", "复制链接"));
+                field.addEventListener("blur", () => field.remove(), { once: true });
+                button.parentElement.append(field);
+                field.select();
+            }
+        });
     }
 
     function bindLanguageToggle() {

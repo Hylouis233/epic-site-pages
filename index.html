@@ -3,8 +3,8 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>CTModelling 传染病事件监测</title>
-    <meta name="description" content="EPIC turns public outbreak signals from health agencies, ProMED, RSS feeds, and open reporting into queryable, traceable, machine-readable event data.">
+    <title>Global infectious disease monitor | CTModelling</title>
+    <meta name="description" content="Global infectious disease events, maps and source reports">
     <meta name="theme-color" content="#0d0f12">
     <meta name="color-scheme" content="light dark">
     <meta name="robots" content="index,follow,max-image-preview:large">
@@ -20,19 +20,20 @@
     <meta property="og:site_name" content="EPIC">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="zh_CN">
-    <meta property="og:title" content="EPIC — Traceable infectious-disease event intelligence">
-    <meta property="og:description" content="Turn scattered public outbreak signals into queryable, traceable, machine-readable event data.">
+    <meta property="og:title" content="Global infectious disease monitor | CTModelling">
+    <meta property="og:description" content="Global infectious disease events, maps and source reports">
     <meta property="og:url" content="https://hylouis233.github.io/epic-site-pages/">
     <meta property="og:image" content="https://hylouis233.github.io/epic-site-pages/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="EPIC infectious-disease event intelligence poster">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="EPIC — Traceable infectious-disease event intelligence">
-    <meta name="twitter:description" content="Open-source-signal event intelligence for public-health monitoring and early-warning research.">
+    <meta name="twitter:title" content="Global infectious disease monitor | CTModelling">
+    <meta name="twitter:description" content="Global infectious disease events, maps and source reports">
     <meta name="twitter:image" content="https://hylouis233.github.io/epic-site-pages/og-image.png">
 
-    <link rel="stylesheet" href="./assets/epic/css/app.css?v=20260924-search">
+    <link rel="stylesheet" href="./assets/epic/css/app.css?v=20261212-monitor">
+    <link rel="stylesheet" href="./assets/epic/css/monitor.css?v=20261212-monitor">
     <script>
         (function () {
             try {
@@ -58,7 +59,7 @@
         "@type": "Dataset",
         "name": "EPIC Infectious-disease Event Intelligence",
         "alternateName": "EPIC 传染病事件情报",
-        "description": "An open-source-signal, event-level infectious-disease monitoring dataset for public-health and early-warning research.",
+        "description": "Public reports of infectious disease events worldwide",
         "url": "https://hylouis233.github.io/epic-site-pages/",
         "creator": {"@type": "Person", "name": "Hong Liu"},
         "isAccessibleForFree": true,
@@ -72,34 +73,30 @@
     }
     </script>
 </head>
-<body>
+<body class="monitor">
     <a class="skip-link" href="#main-content">Skip to main content</a>
-
-    <div class="site-status" id="site-status" role="status" aria-live="polite">
-        <div class="site-status__inner">
-            <span class="status-orb" aria-hidden="true"></span>
-            <strong id="status-label">Verifying data status</strong>
-            <span id="status-message">Reading the versioned manifest…</span>
-            <a href="./methodology.html">How status works</a>
-        </div>
-    </div>
 
     <header class="site-header">
         <a class="brand" href="./" aria-label="CTModelling">
             <img class="brand-logo" src="./assets/epic/brand-logo.png" alt="" width="51" height="36">
-            <span class="brand__type"><strong>CTModelling</strong><small>传染病事件监测</small></span>
+            <span class="brand__type"><strong>CTModelling</strong></span>
         </a>
-        <nav class="site-nav" aria-label="Primary navigation">
-            <a href="#events">Events</a>
-            <a href="#map-panel">Map</a>
-            <a href="#data-access">Data</a>
-            <a href="./methodology.html">Method &amp; limits</a>
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation" data-zh-aria-label="主导航">
+            <a href="#main-content" aria-current="location" data-zh="总览">Overview</a>
+            <a href="#map-panel" data-zh="地图">Map</a>
+            <a href="#table-panel" data-zh="事件列表">Events</a>
+            <a href="#epietl-title" data-zh="风险摘要">Risk summary</a>
+            <a href="#data-access" data-zh="数据下载">Data</a>
+            <a href="./methodology.html" data-zh="数据说明">Methodology</a>
             <a href="https://github.com/Hylouis233/epic-site-pages" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         </nav>
         <form class="header-search" role="search" action="./" method="get">
             <input id="header-keyword" name="keyword" type="search" placeholder="Disease, place, or source" data-zh-placeholder="疾病、地点或来源" aria-label="Search records" data-zh-aria-label="检索记录">
         </form>
         <div class="header-controls">
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu" data-zh-aria-label="菜单">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg>
+            </button>
             <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to Chinese">中文</button>
             <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">
                 <span aria-hidden="true">◐</span><span class="theme-toggle__label">Dark</span>
@@ -108,78 +105,80 @@
     </header>
 
     <main id="main-content">
-        <section class="hero-section hero-section--compact" aria-labelledby="hero-title">
-            <div class="hero-grid" aria-hidden="true"></div>
+        <section class="hero-section" aria-labelledby="hero-title">
             <div class="hero-copy">
-                <p class="section-index"><span>01</span> PUBLIC EVENT MONITORING</p>
-                <h1 id="hero-title">Global infectious-disease <em>event monitoring.</em></h1>
-                <p class="hero-copy__lead">
-                    Records come from health-agency notices, ProMED, and other public reports. Each record keeps its source, date, and place. Counts are event reports in this snapshot, not disease burden.
-                </p>
-
-                <div class="hero-chips" aria-label="Current data status">
-                    <span class="hero-chip"><small>DATA AS OF</small><strong id="data-as-of">LOADING</strong></span>
-                    <span class="hero-chip"><small>LAST COLLECTION</small><strong id="last-successful-ingest">LOADING</strong></span>
-                    <span class="hero-chip"><small>RECORDS</small><strong id="hero-record-count">—</strong></span>
-                    <span class="hero-chip"><small>DATA LAG</small><strong id="staleness-hours">LOADING</strong></span>
-                    <span class="hero-chip"><small>SCHEMA</small><strong id="schema-version">v—</strong></span>
-                    <span class="hero-chip hero-chip--status"><small>STATUS</small><strong id="brief-status">VERIFYING</strong></span>
+                <h1 id="hero-title" data-zh="全球传染病事件监测">Global infectious disease monitor</h1>
+                <div id="site-status" class="publication" role="status" aria-live="polite">
+                    <span><span data-zh="截至">As of</span> <time id="data-as-of">—</time></span>
+                    <details class="publication-menu">
+                        <summary><span class="status-orb" aria-hidden="true"></span><span id="brief-status">—</span></summary>
+                        <div class="publication-content">
+                            <div><span data-zh="最近采集">Last collection</span><strong id="last-successful-ingest">—</strong></div>
+                            <div><span data-zh="距今">Age</span><strong id="staleness-hours">—</strong></div>
+                            <div><span data-zh="事件总数">All events</span><strong id="hero-record-count">—</strong></div>
+                            <a href="./data/v1/quality-report.json" data-zh="数据检查">Quality report</a>
+                        </div>
+                    </details>
+                    <span id="status-message" hidden></span>
                 </div>
-
-                <div class="hero-actions">
-                    <a class="button button--primary" href="#table-panel">View records <span>↓</span></a>
-                    <a class="button button--paper" href="./data/v1/events.csv">Download CSV</a>
-                    <a class="button button--text" href="./rss.xml">RSS ↗</a>
-                    <a class="button button--text" href="#data-access">Data files →</a>
-                </div>
-                <p class="hero-build" id="build-generated">READING BUILD TIME</p>
+            </div>
+            <div class="hero-actions">
+                <a class="button button--paper" href="./rss.xml">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="1.5" fill="currentColor"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg>
+                    <span data-zh="订阅 RSS">RSS feed</span>
+                </a>
+                <a class="button button--primary" href="./data/v1/events.csv" download>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
+                    <span>Download CSV</span>
+                </a>
             </div>
         </section>
 
-        <section class="monitor-section" id="events" aria-labelledby="monitor-title">
-            <header class="section-heading section-heading--split">
-                <div><p class="section-index"><span>02</span> EVENT RECORDS</p><h2 id="monitor-title">Event records</h2></div>
-                <p>Filter terms are stored in the page address for citation.</p>
-            </header>
-
-            <div class="status-banner" id="status-banner">
-                <div class="status-banner__icon" aria-hidden="true">!</div>
-                <div><strong id="hero-status">Reading source status</strong><p id="status-detail">Freshness and ingest status will appear after verification.</p></div>
-                <a href="./data/v1/quality-report.json">Quality report ↗</a>
-            </div>
-
+        <section class="monitor-section" id="events" aria-labelledby="hero-title">
             <section class="overview-grid" id="overview-grid" aria-label="Monitoring summary">
-                <article class="metric-card"><span class="metric-card__marker">REC</span><p class="metric-card__label">TOTAL RECORDS</p><h3 class="metric-card__value skeleton-line">—</h3></article>
-                <article class="metric-card"><span class="metric-card__marker">DIS</span><p class="metric-card__label">DISEASES</p><h3 class="metric-card__value skeleton-line">—</h3></article>
-                <article class="metric-card"><span class="metric-card__marker">CON</span><p class="metric-card__label">CONTINENTS</p><h3 class="metric-card__value skeleton-line">—</h3></article>
-                <article class="metric-card"><span class="metric-card__marker">DAT</span><p class="metric-card__label">LATEST DATE</p><h3 class="metric-card__value skeleton-line">—</h3></article>
+                <article class="metric-card"><p class="metric-card__label" data-zh="事件">Events</p><strong class="metric-card__value skeleton-line">—</strong></article>
+                <article class="metric-card"><p class="metric-card__label" data-zh="病种">Diseases</p><strong class="metric-card__value skeleton-line">—</strong></article>
+                <article class="metric-card"><p class="metric-card__label" data-zh="大洲">Continents</p><strong class="metric-card__value skeleton-line">—</strong></article>
+                <article class="metric-card"><p class="metric-card__label" data-zh="原文链接">Source links</p><strong class="metric-card__value skeleton-line">—</strong></article>
             </section>
 
-            <section class="control-panel" aria-labelledby="filters-title">
-                <div class="control-panel__head">
-                    <div><p class="panel-label">SEARCH</p><h3 id="filters-title">Search events</h3></div>
-                    <div class="control-panel__actions">
-                        <button class="text-button" id="copy-filter-link" type="button">Copy filter link</button>
-                        <button class="text-button" id="reset-filters" type="button">Clear filters</button>
+            <section class="control-panel" aria-label="Filter events" data-zh-aria-label="筛选">
+                <form class="filters-grid" id="filters-form" role="search">
+                    <label class="field field--search">
+                        <span class="visually-hidden" data-zh="搜索">Search</span>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.75"/><path d="m16 16 5 5"/></svg>
+                        <input id="keyword-input" name="keyword" type="search" placeholder="Disease, place, source" data-zh-placeholder="病种、地点或来源" autocomplete="off">
+                    </label>
+                    <button class="filter-toggle" type="button" id="toggle-filters" aria-expanded="false" aria-controls="extra-filters">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h10m4 0h4M3 17h4m4 0h10"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>
+                        <span data-zh="更多筛选">Filters</span>
+                    </button>
+                    <button class="text-button" id="reset-filters" type="button" data-zh="重置">Reset</button>
+                    <div id="extra-filters" class="extra-filters">
+                    <label class="field"><span class="visually-hidden">DISEASE</span><select id="disease-select" name="disease"><option value="">All diseases</option></select></label>
+                    <label class="field"><span class="visually-hidden">CONTINENT</span><select id="continent-select" name="continent"><option value="">All continents</option></select></label>
+                    <div class="date-filters">
+                    <label class="field"><span class="field__label" data-zh="开始日期">From</span><input id="date-from-input" name="date_from" type="text" inputmode="numeric" pattern="\d{4}-\d{2}-\d{2}" placeholder="YYYY-MM-DD" data-zh-placeholder="YYYY-MM-DD" aria-label="Start date in YYYY-MM-DD format" data-zh-aria-label="开始日期，格式为 YYYY-MM-DD"></label>
+                    <label class="field"><span class="field__label" data-zh="结束日期">To</span><input id="date-to-input" name="date_to" type="text" inputmode="numeric" pattern="\d{4}-\d{2}-\d{2}" placeholder="YYYY-MM-DD" data-zh-placeholder="YYYY-MM-DD" aria-label="End date in YYYY-MM-DD format" data-zh-aria-label="结束日期，格式为 YYYY-MM-DD"></label>
                     </div>
-                </div>
-                <form class="filters-grid" id="filters-form">
-                    <label class="field field--search"><span class="field__label">KEYWORD</span><input id="keyword-input" name="keyword" type="search" placeholder="Disease, place, or source" data-zh-placeholder="疾病、地点或来源"></label>
-                    <label class="field"><span class="field__label">DISEASE</span><select id="disease-select" name="disease"><option value="">All diseases</option></select></label>
-                    <label class="field"><span class="field__label">CONTINENT</span><select id="continent-select" name="continent"><option value="">All continents</option></select></label>
-                    <label class="field"><span class="field__label">FROM</span><input id="date-from-input" name="date_from" type="text" inputmode="numeric" pattern="\d{4}-\d{2}-\d{2}" placeholder="YYYY-MM-DD" data-zh-placeholder="YYYY-MM-DD" aria-label="Start date in YYYY-MM-DD format" data-zh-aria-label="开始日期，格式为 YYYY-MM-DD"></label>
-                    <label class="field"><span class="field__label">TO</span><input id="date-to-input" name="date_to" type="text" inputmode="numeric" pattern="\d{4}-\d{2}-\d{2}" placeholder="YYYY-MM-DD" data-zh-placeholder="YYYY-MM-DD" aria-label="End date in YYYY-MM-DD format" data-zh-aria-label="结束日期，格式为 YYYY-MM-DD"></label>
+                    </div>
                 </form>
-                <div class="filter-summary"><span>FILTER</span><strong id="filter-summary-text">No filter is set.</strong><em id="filter-result">Ready</em></div>
+                <div class="filter-summary" id="filter-summary" hidden>
+                    <strong id="filter-summary-text"></strong>
+                    <span id="filter-result" aria-live="polite"></span>
+                    <button class="text-button" id="copy-filter-link" type="button" data-zh="复制链接">Copy link</button>
+                </div>
+                <p id="filter-warning" class="filter-warning" role="alert" hidden></p>
+                <div id="load-error" role="alert" hidden><span data-zh="事件加载失败">Events unavailable</span><button type="button" id="retry-records" class="text-button" data-zh="重试">Retry</button></div>
             </section>
 
             <section class="panel panel--map" id="map-panel" aria-labelledby="map-title">
                 <div class="panel-heading">
-                    <div><p class="panel-label">GEOGRAPHY</p><h3 id="map-title">Where events were reported</h3></div>
+                    <h2 id="map-title" data-zh="事件地图">Event map</h2>
                     <div class="panel-heading__meta" id="map-meta">Loading the map</div>
                 </div>
                 <div class="map-toolbar">
-                    <p>Point size and colour show the number of records at that place. Select a region on the right to filter the list.</p>
+                    <a class="text-link" href="#table-panel" data-zh="查看列表 ↓">View events ↓</a>
                     <div class="map-legend" aria-label="Cluster intensity legend">
                         <span class="map-legend__label">RECORD COUNT</span>
                         <span class="map-legend__item"><i class="cluster-dot cluster-dot--small"></i>1–2</span>
@@ -196,20 +195,20 @@
                     </div>
                     <aside class="region-sidebar" id="region-sidebar" aria-label="Regional index"></aside>
                 </div>
-                <p class="map-footnote">Basemap: Amap. Some points are country or administrative centroids.</p>
+
             </section>
 
             <section class="panel panel--table" id="table-panel" aria-labelledby="table-title">
                 <div class="panel-heading">
-                    <div><p class="panel-label">EVENT LIST</p><h3 id="table-title">Event list</h3></div>
-                    <div class="panel-heading__meta" id="table-meta">Loads on entry</div>
+                    <h2 id="table-title" data-zh="事件列表">Events</h2>
+                    <div class="panel-heading__meta" id="table-meta">—</div>
                 </div>
                 <div class="density-toggle" role="group" aria-label="Table density">
                     <span>DENSITY</span>
-                    <button type="button" id="density-compact" class="density-toggle__button is-active" aria-pressed="true">Compact</button>
-                    <button type="button" id="density-comfortable" class="density-toggle__button" aria-pressed="false">Comfortable</button>
+                    <button type="button" id="density-comfortable" class="density-toggle__button is-active" aria-pressed="true" data-zh="精简">Summary</button>
+                    <button type="button" id="density-compact" class="density-toggle__button" aria-pressed="false" data-zh="全部字段">All fields</button>
                 </div>
-                <div class="table-placeholder" id="table-placeholder"><span></span><span></span><span></span><p>Records load by page.</p></div>
+                <div class="table-placeholder" id="table-placeholder"><span></span><span></span><span></span></div>
                 <div class="table-shell hidden" id="table-shell">
                     <div class="table-status-row"><span id="table-count">0 records</span><span id="table-page-status">Page 1</span></div>
                     <div class="table-scroll">
@@ -224,102 +223,57 @@
             </section>
         </section>
 
-        <section class="data-section" id="data-access" aria-labelledby="data-title">
-            <header class="section-heading section-heading--split section-heading--light">
-                <div><p class="section-index"><span>03</span> DATA</p><h2 id="data-title">Data files</h2></div>
-                <p>Schema v1 records time, identifier, source, and quality.</p>
-            </header>
-            <div class="data-layout">
-                <div class="format-grid">
-                    <a class="format-card" href="./data/v1/records.json"><span>JSON</span><strong>Event records</strong><small>Programs</small></a>
-                    <a class="format-card" href="./data/v1/events.csv"><span>CSV</span><strong>Analysis table</strong><small>Excel / R / Python</small></a>
-                    <a class="format-card" href="./data/v1/events.parquet"><span>PARQUET</span><strong>Column table</strong><small>DuckDB / Arrow</small></a>
-                    <a class="format-card" href="./data/v1/events.geojson"><span>GEOJSON</span><strong>Map data</strong><small>GIS</small></a>
-                    <a class="format-card" href="./data/v1/events.ndjson"><span>NDJSON</span><strong>Line records</strong><small>Command line</small></a>
-                    <a class="format-card" href="./data/v1/schema.json"><span>SCHEMA</span><strong>Field rules</strong><small>JSON Schema 2020-12</small></a>
-                </div>
-                <div class="code-card">
-                    <div class="code-card__head"><span>EXAMPLE</span><button type="button" data-copy-target="curl-example">COPY</button></div>
-                    <pre id="curl-example"><code>curl -s https://hylouis233.github.io/epic-site-pages/data/v1/records.json | jq '.[] | select(.disease_id == "dengue") | {event_id, location, event_start_date, cases, source}'</code></pre>
-                    <div class="code-card__meta">
-                        <span>RECORDS <strong id="data-record-count">—</strong></span>
-                        <span>SOURCES <strong id="data-source-count">—</strong></span>
-                        <span>FORMATS <strong>7</strong></span>
-                    </div>
-                </div>
-            </div>
-            <div class="license-note">
-                <strong>LICENCE</strong>
-                <p>Event records are published for consultation. Third-party sources follow their own terms.</p>
-                <a href="./LICENSE">Read the license →</a>
-            </div>
-        </section>
-
-        <section class="agent-section" id="agent-query" aria-labelledby="agent-title">
-            <div class="agent-copy">
-                <p class="section-index"><span>04</span> QUERY</p>
-                <h2 id="agent-title">Search by field</h2>
-                <p>Records can be filtered by disease, place, and date. Results include the source and the data status.</p>
-                <div class="agent-actions">
-                    <a class="button button--primary" href="./skills/epic-disease-query/SKILL.md">Query notes</a>
-                    <a class="button button--paper" href="./data/v1/manifest.json">Data manifest</a>
-                </div>
-            </div>
-            <div class="agent-demo" aria-label="Query example">
-                <div class="agent-demo__bar"><span>EXAMPLE</span></div>
-                <div class="agent-message agent-message--user"><small>REQUEST</small><p>List dengue events in Asia, sort by case count, and keep the source.</p></div>
-                <div class="agent-message agent-message--epic"><small>RESULT</small><p>Matched <strong id="agent-match-count">—</strong> records.</p></div>
-            </div>
-        </section>
-
-        <section class="method-section" id="methodology" aria-labelledby="method-title">
-            <header class="section-heading section-heading--split">
-                <div><p class="section-index"><span>05</span> METHOD</p><h2 id="method-title">How records are prepared</h2></div>
-                <p>Time, source, and quality checks are stored with each record.</p>
-            </header>
-            <div class="method-grid">
-                <article><span>TIME</span><h3>Separate the time fields</h3><p>Build time, the data-as-of date, and the time of the last successful collection are stored separately. An empty collection keeps the previous snapshot.</p></article>
-                <article><span>FIELDS</span><h3>Standardize the fields</h3><p>Event date, reporting period, and publication date stay distinct. Disease names are assigned to one category. Counts are split into cases, deaths, and hospitalizations.</p></article>
-                <article><span>CHECK</span><h3>Check before release</h3><p>Future dates, sudden drops in record count, source addresses, coordinates, duplicate records, and schema validity are checked before release.</p></article>
-                <article><span>SCOPE</span><h3>Coordinates</h3><p>Some coordinates are given only at country level.</p></article>
-            </div>
-            <div class="method-links">
-                <a href="./methodology.html">Methodology</a>
-                <a href="./limitations.html">Known limitations</a>
-                <a href="./DATA_DICTIONARY.md">Data dictionary</a>
-                <a href="./data/v1/quality-report.json">Current quality report</a>
-                <a href="./CITATION.cff">How to cite</a>
-            </div>
-            <div class="who-strip" aria-label="Who it serves">
-                <span><strong>RESEARCH</strong> Use the source and quality fields in event analysis.</span>
-                <span><strong>APPLICATION</strong> Read the record, then check the original notice.</span>
-                <span><strong>DATA</strong> Use the versioned files and the schema.</span>
-            </div>
-        </section>
-
         <section class="panel panel--intel" aria-labelledby="epietl-title">
             <div class="panel-heading">
-                <div><p class="section-index"><span>06</span> RISK</p><h3 id="epietl-title">Risk summary</h3></div>
-                <div class="panel-heading__meta" id="epietl-meta">Loading the summary</div>
+                <h2 id="epietl-title" data-zh="风险摘要">Risk summary</h2>
+                <div class="panel-heading__meta" id="epietl-meta">—</div>
             </div>
-            <p class="intel-disclaimer">Scores order events for research. Check the original source and the method version before use.</p>
             <div class="intel-grid">
                 <div class="intel-metrics" id="epietl-metrics">
-                    <article class="metric-card"><span class="metric-card__marker">CHN</span><p class="metric-card__label">CHANNELS</p><h3 class="metric-card__value skeleton-line">—</h3></article>
-                    <article class="metric-card"><span class="metric-card__marker">RPT</span><p class="metric-card__label">TOTAL REPORTS</p><h3 class="metric-card__value skeleton-line">—</h3></article>
-                    <article class="metric-card"><span class="metric-card__marker">PDG</span><p class="metric-card__label">PENDING</p><h3 class="metric-card__value skeleton-line">—</h3></article>
-                    <article class="metric-card"><span class="metric-card__marker">RSK</span><p class="metric-card__label">RISK EVENTS</p><h3 class="metric-card__value skeleton-line">—</h3></article>
+                    <article class="metric-card"><p class="metric-card__label">CHANNELS</p><h3 class="metric-card__value skeleton-line">—</h3></article>
+                    <article class="metric-card"><p class="metric-card__label">TOTAL REPORTS</p><h3 class="metric-card__value skeleton-line">—</h3></article>
+                    <article class="metric-card"><p class="metric-card__label">PENDING</p><h3 class="metric-card__value skeleton-line">—</h3></article>
+                    <article class="metric-card"><p class="metric-card__label">RISK EVENTS</p><h3 class="metric-card__value skeleton-line">—</h3></article>
                 </div>
-                <div class="intel-block"><div class="intel-block__header"><strong>COUNTRY RISK DISTRIBUTION</strong><span id="epietl-summary-text">Waiting for snapshot</span></div><div class="intel-risk-list" id="epietl-country-risks"></div></div>
-                <div class="intel-block"><div class="intel-block__header"><strong>PRIORITY EVENTS</strong><span id="epietl-events-meta">Waiting for snapshot</span></div><div class="intel-event-list" id="epietl-events"></div></div>
+                <div class="intel-block"><div class="intel-block__header"><strong>COUNTRY RISK DISTRIBUTION</strong><span id="epietl-summary-text">—</span></div><div class="intel-risk-list" id="epietl-country-risks"></div></div>
+                <div class="intel-block"><div class="intel-block__header"><strong>PRIORITY EVENTS</strong><span id="epietl-events-meta">—</span></div><div class="intel-event-list" id="epietl-events"></div></div>
             </div>
+        </section>
+        <section class="data-section panel" id="data-access" aria-labelledby="data-title">
+            <div class="panel-heading">
+                <h2 id="data-title" data-zh="数据下载">Data downloads</h2>
+                <a href="./data/v1/manifest.json" data-zh="数据清单">Data manifest</a>
+            </div>
+            <div class="format-grid">
+                <a class="format-card" href="./data/v1/events.csv" download><strong>CSV</strong><span>↓</span></a>
+                <a class="format-card" href="./data/v1/records.json" download><strong>JSON</strong><span>↓</span></a>
+                <a class="format-card" href="./data/v1/events.geojson" download><strong>GeoJSON</strong><span>↓</span></a>
+                <a class="format-card" href="./data/v1/events.parquet" download><strong>Parquet</strong><span>↓</span></a>
+                <a class="format-card" href="./data/v1/events.ndjson" download><strong>NDJSON</strong><span>↓</span></a>
+                <a class="format-card" href="./data/v1/schema.json" download><strong>Schema</strong><span>↓</span></a>
+            </div>
+            <details class="code-card" id="agent-query">
+                <summary data-zh="查询示例">Query example</summary>
+                <div class="code-card__head">
+                    <a href="./skills/epic-disease-query/SKILL.md" data-zh="查询文档">Query guide</a>
+                    <button type="button" data-copy-target="curl-example" data-zh="复制">Copy</button>
+                </div>
+                <pre id="curl-example"><code>curl -s https://hylouis233.github.io/epic-site-pages/data/v1/records.json | jq '.[] | select(.disease_id == "dengue") | {event_id, location, event_start_date, cases, source}'</code></pre>
+            </details>
+            <nav class="method-links" id="methodology" aria-label="Documentation" data-zh-aria-label="文档">
+                <a href="./methodology.html" data-zh="数据说明">Methodology</a>
+                <a href="./limitations.html" data-zh="数据范围">Coverage</a>
+                <a href="./DATA_DICTIONARY.md" data-zh="数据字典">Data dictionary</a>
+                <a href="./data/v1/quality-report.json" data-zh="数据检查">Quality report</a>
+                <a href="./CITATION.cff" data-zh="引用">Cite</a>
+            </nav>
         </section>
     </main>
 
     <footer class="site-footer">
-        <div class="site-footer__brand"><strong>CTModelling</strong><p>Infectious-disease event records from public reports, for search and citation.</p></div>
+        <div class="site-footer__brand"><strong>CTModelling</strong></div>
         <div class="site-footer__links"><a href="./rss.xml">RSS</a><a href="./data/v1/manifest.json">Data manifest</a><a href="./BACKUP/2026-12-12.md">Daily archive</a><a href="./README.md">Documentation</a><a href="./LICENSE">Licence</a><a href="https://github.com/Hylouis233/epic-site-pages">GitHub</a></div>
-        <div class="site-footer__legal"><span>© 2026 Hong Liu</span><span>The source may be read. Redistribution is not permitted.</span></div>
+        <div class="site-footer__legal"><span>© 2026 Hong Liu</span></div>
     </footer>
 
     <script>
@@ -334,7 +288,7 @@
     </script>
     <link rel="stylesheet" href="./assets/epic/vendor/leaflet/leaflet.css?v=20260815-rebuild">
     <script src="./assets/epic/vendor/leaflet/leaflet.js?v=20260815-rebuild"></script>
-    <script src="./assets/epic/js/i18n.js?v=20261212-language"></script>
-    <script src="./assets/epic/js/dashboard.js?v=20261212-language"></script>
+    <script src="./assets/epic/js/i18n.js?v=20261212-monitor"></script>
+    <script src="./assets/epic/js/dashboard.js?v=20261212-monitor"></script>
 </body>
 </html>

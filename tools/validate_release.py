@@ -5,7 +5,7 @@ import csv
 import json
 import re
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlparse
@@ -89,16 +89,14 @@ def validate_english_surface():
             fail(f"public page is missing the Chinese language switch: {html_file.relative_to(ROOT)}")
 
     index_text = (ROOT / "index.html").read_text(encoding="utf-8")
-    if "Global infectious-disease" not in index_text:
-        fail("homepage English hero copy is missing")
+    if 'id="hero-title" data-zh="全球传染病事件监测">Global infectious disease monitor</h1>' not in index_text:
+        fail("homepage title is missing or inconsistent across languages")
 
     required_surface_markers = {
         'id="event-cards"': "responsive event cards",
         'id="map"': "interactive event map",
         "assets/epic/vendor/leaflet/leaflet.css": "self-hosted Leaflet styles",
         "assets/epic/vendor/leaflet/leaflet.js": "self-hosted Leaflet runtime",
-        "Basemap: Amap.": "map provider attribution",
-        "Some points are country or administrative centroids.": "map precision footnote",
         'id="density-compact"': "table density switch",
         'type="text" inputmode="numeric"': "locale-neutral date inputs",
         'placeholder="YYYY-MM-DD"': "ISO date guidance",
@@ -125,6 +123,8 @@ def validate_english_surface():
         "window.L.map(elements.map",
         "window.L.tileLayer",
         "renderLeafletClusters",
+        'attribution: t("© Amap", "© 高德地图")',
+        'item.geo_resolution_level === "country"',
     ):
         if marker not in dashboard_text:
             fail(f"dashboard regression: missing {marker}")
@@ -172,6 +172,10 @@ def validate_english_surface():
             fail(f"deployed public artifact links to the upstream VPS: {artifact.relative_to(ROOT)}")
     if PUBLIC_SITE_URL not in index_text or PUBLIC_SITE_URL not in rss_text:
         fail("public artifacts do not use the deployed GitHub Pages base URL")
+
+
+def build_calendar_date(value):
+    return datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(timezone(timedelta(hours=8))).date()
 
 
 def validate_fresh_ingest(manifest):
@@ -222,7 +226,11 @@ def main(argv=None):
     if args.require_fresh_ingest:
         validate_fresh_ingest(manifest)
 
-    build_date = datetime.fromisoformat(manifest["build_generated_at"].replace("Z", "+00:00")).date()
+    build_date = build_calendar_date(manifest["build_generated_at"])
+    if manifest.get("quality_gate", {}).get("ingest_accepted"):
+        latest_day = max((r.get("date_sort") or "" for r in records), default="")
+        if manifest.get("data_as_of") != latest_day:
+            fail("manifest data_as_of does not match accepted records")
     ids = set()
     signals = set()
     for index, record in enumerate(records):

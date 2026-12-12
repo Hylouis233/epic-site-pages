@@ -436,7 +436,8 @@
         },
         page: 1,
         pageSize: window.matchMedia("(max-width: 820px)").matches ? 8 : 20,
-        tableLoaded: false,
+        rows: [],
+        recordsUnavailable: false,
         overviewController: null,
         manifestController: null,
         epietlController: null,
@@ -448,11 +449,8 @@
         staticManifestPromise: null,
         staticEpietlPayload: null,
         staticEpietlPromise: null,
-        staticLandPayload: null,
-        staticLandPromise: null,
         leafletMap: null,
         leafletClusterLayer: null,
-        leafletLandLayer: null,
         lastMapItems: null,
     };
 
@@ -611,8 +609,11 @@
         if (raw && !containsHan(raw)) {
             return raw;
         }
-        const country = englishCountryName(record && record.country_code);
-        return country ? `Public-health source, ${country}` : "Source organization not specified";
+        try {
+            return new URL(record.source).hostname.replace(/^www\./, "");
+        } catch (_) {
+            return "—";
+        }
     }
 
     const DETAIL_PUNCTUATION = Object.freeze({
@@ -631,7 +632,7 @@
 
     function translateDetailText(value, fallback) {
         if (isChinese()) {
-            return value || fallback;
+            return value || "—";
         }
         const raw = String(value || "").trim();
         if (!raw) {
@@ -689,15 +690,15 @@
     }
 
     function displaySymptoms(record) {
-        return translateDetailText(record && record.symptoms, "See source for clinical details");
+        return translateDetailText(record && record.symptoms, "—");
     }
 
     function displayMeasures(record) {
-        return translateDetailText(record && record.measures, "See source for response measures");
+        return translateDetailText(record && record.measures, "—");
     }
 
     function displayTransmission(record) {
-        return translateDetailText(record && record.transmission, "See source for transmission details");
+        return translateDetailText(record && record.transmission, "—");
     }
 
     function buildEnglishSummary(record) {
@@ -713,8 +714,7 @@
         if (record.hospitalizations !== null && record.hospitalizations !== undefined) {
             metrics.push(`${formatCount(record.hospitalizations)} hospitalizations`);
         }
-        const metricSentence = metrics.length ? ` Structured fields report ${metrics.join(", ")}.` : "";
-        return `${disease} signal reported in ${location}.${metricSentence}`;
+        return [disease, location, ...metrics].filter(Boolean).join(" · ");
     }
 
     function displaySummary(record) {
@@ -807,11 +807,13 @@
         if (state.filters.date_to) {
             parts.push(t(`Through ${state.filters.date_to}`, `截止 ${state.filters.date_to}`));
         }
-        return parts.length ? parts.join(" / ") : t("No filters applied.", "未应用筛选。");
+        return parts.join(" · ");
     }
 
     function updateFilterSummary() {
         elements.filterSummary.textContent = summarizeFilters();
+        document.getElementById("filter-summary").hidden = !elements.filterSummary.textContent;
+        elements.resetButton.disabled = !elements.filterSummary.textContent;
     }
 
     function syncFiltersToUrl() {
@@ -820,6 +822,7 @@
         if (language) {
             searchParams.set("lang", language);
         }
+        if (state.page > 1) searchParams.set("page", state.page);
         const query = searchParams.toString();
         const nextUrl = `${window.location.pathname}${query ? `?${query}` : ""}${window.location.hash || "#events"}`;
         window.history.replaceState({}, "", nextUrl);
@@ -827,6 +830,8 @@
 
     function hydrateFiltersFromUrl() {
         const searchParams = new URLSearchParams(window.location.search);
+        const page = Number(searchParams.get("page"));
+        state.page = Number.isSafeInteger(page) && page > 0 ? page : 1;
         const fields = {
             keyword: elements.keywordInput,
             disease: elements.diseaseSelect,
@@ -849,10 +854,13 @@
             }
         });
         if (!readFiltersFromDom()) {
+            const message = document.getElementById("filter-warning").textContent;
             elements.dateFromInput.value = "";
             elements.dateToInput.value = "";
             readFiltersFromDom();
             syncFiltersToUrl();
+            document.getElementById("filter-warning").hidden = false;
+            document.getElementById("filter-warning").textContent = message;
         }
     }
 
@@ -886,17 +894,23 @@
         }
         const dateFrom = elements.dateFromInput.value.trim();
         const dateTo = elements.dateToInput.value.trim();
-        const formatMessage = t("Enter a real date as YYYY-MM-DD.", "请输入有效日期，格式为 YYYY-MM-DD。");
-        const rangeMessage = t("The end date must be on or after the start date.", "结束日期不能早于开始日期。");
+        const formatMessage = t("Invalid date", "日期无效");
+        const rangeMessage = t("End date precedes start date", "结束日期早于开始日期");
         const invalidFrom = Boolean(dateFrom) && !isValidIsoDate(dateFrom);
         const invalidTo = Boolean(dateTo) && !isValidIsoDate(dateTo);
         const invalidRange = !invalidFrom && !invalidTo && Boolean(dateFrom && dateTo) && dateFrom > dateTo;
 
         setDateValidity(elements.dateFromInput, invalidFrom ? formatMessage : "");
         setDateValidity(elements.dateToInput, invalidTo ? formatMessage : invalidRange ? rangeMessage : "");
+        const warning = document.getElementById("filter-warning");
+        warning.textContent = invalidFrom || invalidTo ? formatMessage : invalidRange ? rangeMessage : "";
+        warning.hidden = !warning.textContent;
+        if (warning.textContent) elements.resetButton.disabled = false;
         if (invalidFrom || invalidTo || invalidRange) {
+            elements.copyFilterLink.disabled = true;
             return false;
         }
+        elements.copyFilterLink.disabled = false;
 
         state.filters.keyword = elements.keywordInput.value.trim();
         state.filters.disease = elements.diseaseSelect.value.trim();
@@ -928,19 +942,12 @@
     }
 
     function normalizeDateSort(value) {
-        const text = String(value || "").trim();
-        if (!text) {
-            return "";
-        }
-        const compactDigits = text.replace(/\D/g, "");
-        if (compactDigits.length >= 8) {
-            return `${compactDigits.slice(0, 4)}-${compactDigits.slice(4, 6)}-${compactDigits.slice(6, 8)}`;
-        }
-        const parts = text.match(/\d+/g) || [];
-        if (parts.length >= 3 && parts[0].length === 4) {
-            return `${parts[0]}-${parts[1].padStart(2, "0")}-${parts[2].padStart(2, "0")}`;
-        }
-        return "";
+        const match = String(value || "").normalize("NFKC").match(
+            /(?:^|[^\d])(\d{4})(?:年\s*(\d{1,2})\s*月\s*(\d{1,2})日?|([./-])(\d{1,2})\4(\d{1,2})|(\d{2})(\d{2}))(?!\d)/);
+        if (!match) return "";
+        const day = [match[1], (match[2] || match[5] || match[7]).padStart(2, "0"),
+            (match[3] || match[6] || match[8]).padStart(2, "0")].join("-");
+        return isValidIsoDate(day) ? day : "";
     }
 
     function debounce(callback, delay) {
@@ -1035,7 +1042,7 @@
     }
 
     function matchesKeyword(record, keyword) {
-        const keywordLower = String(keyword || "").trim().toLowerCase();
+        const keywordLower = String(keyword || "").normalize("NFKC").trim().toLowerCase();
         if (!keywordLower) {
             return true;
         }
@@ -1045,6 +1052,9 @@
             record.location,
             displayLocation(record),
             record.disease,
+            record.disease_raw,
+            record.continent,
+            displayContinent(record.continent),
             record.disease_name_en,
             displayDisease(record),
             record.description_cn,
@@ -1053,7 +1063,9 @@
             displaySourceOrg(record),
             record.source,
         ];
-        if (searchableParts.join(" ").toLowerCase().includes(keywordLower)) {
+        for (const source of record.sources || []) searchableParts.push(source.organization, source.url, source.date);
+        const haystack = searchableParts.join(" ").normalize("NFKC").toLowerCase();
+        if (keywordLower.split(/\s+/).every((term) => haystack.includes(term))) {
             return true;
         }
         const canonical = matchDiseaseToken(keyword);
@@ -1099,7 +1111,8 @@
         ["西尼罗病毒病", "西尼罗病毒", "西尼罗病毒感染", "西尼罗河热", "西尼罗河病毒", "西尼罗热", "west nile virus", "west nile", "wnv"],
         ["流行性感冒", "季节性流感", "流感", "influenza", "seasonal influenza", "flu"],
         ["甲型流感", "甲型H1N1流感", "influenza a"],
-        ["禽流感", "人感染禽流感A(H9N2)病毒"],
+        ["禽流感", "人感染禽流感A(H9N2)病毒", "avian influenza", "H9N2"],
+        ["尼帕病毒感染", "立百病毒感染症", "尼帕病毒", "立百病毒", "nipah", "nipah virus infection"],
         ["登革热", "dengue", "dengue fever"],
         ["基孔肯雅热", "chikungunya"],
         ["猴痘", "mpox", "monkeypox"],
@@ -1173,7 +1186,7 @@
             if (!matchesKeyword(record, filters.keyword)) {
                 return false;
             }
-            if (filters.disease && expandDiseases(record.disease).indexOf(filters.disease) < 0) {
+            if (filters.disease && !expandDiseases(record.disease).includes(matchDiseaseToken(filters.disease) || filters.disease)) {
                 return false;
             }
             if (filters.continent && record.continent !== filters.continent) {
@@ -1206,15 +1219,18 @@
         const visibleRecords = Array.isArray(filteredRecords) ? filteredRecords : [];
         return {
             total_records: visibleRecords.length,
+            source_link_count: visibleRecords.reduce((count, record) =>
+                count + (Array.isArray(record.sources) ? record.sources.length : Number(Boolean(record.source))), 0),
             disease_count: new Set(visibleRecords.flatMap(function (record) {
                 return expandDiseases(record.disease);
             }).filter(Boolean)).size,
             continent_count: new Set(visibleRecords.map(function (record) {
                 return record.continent;
             }).filter(Boolean)).size,
-            latest_date: visibleRecords.find(function (record) {
-                return record.original_date;
-            })?.original_date || "",
+            latest_date: visibleRecords.reduce((latest, record) => {
+                const day = normalizeDateSort(record.date_sort) || normalizeDateSort(record.original_date);
+                return day > latest ? day : latest;
+            }, ""),
             filter_options: buildClientFilterOptions(records),
             last_modified: getStaticGeneratedAt(),
         };
@@ -1253,6 +1269,7 @@
                 geo_status: record.geo_status,
                 geo_status_label: record.geo_status_label,
                 geo_precision: record.geo_precision,
+                geo_resolution_level: record.geo_resolution_level,
                 geo_confidence: record.geo_confidence,
                 geo_coordinates: record.geo_coordinates,
                 geo_x: record.geo_x,
@@ -1263,8 +1280,8 @@
     }
 
     function buildClientTablePayload(filteredRecords, page, pageSize) {
-        const safePage = Math.max(Number(page) || 1, 1);
         const safePageSize = Math.max(Number(pageSize) || 50, 1);
+        const safePage = Math.max(1, Math.min(Math.ceil(filteredRecords.length / safePageSize), Number(page) || 1));
         const start = (safePage - 1) * safePageSize;
         const end = start + safePageSize;
         return {
@@ -1274,38 +1291,6 @@
             page_size: safePageSize,
             last_modified: getStaticGeneratedAt(),
         };
-    }
-
-    function getClusterTone(count) {
-        if (count >= 25) {
-            return "critical";
-        }
-        if (count >= 12) {
-            return "high";
-        }
-        if (count >= 6) {
-            return "elevated";
-        }
-        if (count >= 3) {
-            return "medium";
-        }
-        return "small";
-    }
-
-    function getClusterSize(count) {
-        if (count >= 25) {
-            return 58;
-        }
-        if (count >= 12) {
-            return 54;
-        }
-        if (count >= 6) {
-            return 50;
-        }
-        if (count >= 3) {
-            return 46;
-        }
-        return 42;
     }
 
     async function fetchJsonUrl(requestUrl, controllerName) {
@@ -1336,7 +1321,8 @@
         }
         state.staticRecordsPromise = fetchJsonUrl(config.staticDataUrl, "overviewController")
             .then(function (payload) {
-                state.staticRecords = Array.isArray(payload) ? payload : [];
+                if (!Array.isArray(payload)) throw new Error("Invalid event data");
+                state.staticRecords = payload;
                 return state.staticRecords;
             })
             .finally(function () {
@@ -1397,14 +1383,14 @@
         if (manifest.source_status === "healthy" && (ageHours === null || ageHours > threshold)) {
             Object.assign(display, {
                 source_status: "stale",
-                source_status_label: "陈旧",
+                source_status_label: "更新延迟",
                 source_status_label_en: "Stale",
                 status_message_en: ageHours === null
-                    ? "Freshness cannot be verified from the last successful collection time."
-                    : "The snapshot is older than the update limit.",
+                    ? "Last update unknown"
+                    : "Update overdue",
                 status_message_zh: ageHours === null
-                    ? "无法根据最近一次成功采集时间核验数据新鲜度。"
-                    : "数据快照已超过新鲜度阈值，请谨慎使用。",
+                    ? "更新时间未知"
+                    : "未按期更新",
             });
         }
         return display;
@@ -1412,7 +1398,7 @@
 
     function renderManifest(publishedManifest) {
         const manifest = resolveManifestFreshness(publishedManifest);
-        const status = manifest.source_status || "failed";
+        const status = state.recordsUnavailable ? "failed" : (manifest.source_status || "failed");
         const englishLabels = {
             healthy: "Healthy",
             degraded: "Degraded",
@@ -1425,7 +1411,7 @@
             stale: "The snapshot is older than the update limit.",
             failed: "No data snapshot is available.",
         };
-        const label = t(englishLabels[status] || "Unknown", manifest.source_status_label || "未知");
+        const label = t(englishLabels[status] || "Unknown", state.recordsUnavailable ? "加载失败" : manifest.source_status_label || "未知");
         const message = status === "healthy" ? "" : t(
             manifest.status_message_en || englishMessages[status] || "Data status is unavailable.",
             manifest.status_message_zh || "数据状态不可用。",
@@ -1441,19 +1427,14 @@
         }
         if (elements.statusMessage) {
             elements.statusMessage.textContent = message;
-            elements.statusMessage.hidden = !message;
+            elements.statusMessage.hidden = !message || state.recordsUnavailable;
         }
-        if (elements.statusDetail) {
-            elements.statusDetail.textContent = t(
-                `Data as of ${formatDate(manifest.data_as_of)}; last collection ${formatDateTime(manifest.last_successful_ingest_at)}; data lag ${formatHours(manifest.staleness_hours)}.`,
-                `数据截至 ${formatDate(manifest.data_as_of)}；最近采集 ${formatDateTime(manifest.last_successful_ingest_at)}；数据时滞 ${formatHours(manifest.staleness_hours)}。`,
-            );
-        }
+        if (elements.statusDetail) elements.statusDetail.textContent = formatHours(manifest.staleness_hours);
         if (elements.briefStatus) {
             elements.briefStatus.textContent = label;
         }
         if (elements.heroRecordCount) {
-            elements.heroRecordCount.textContent = formatCount(manifest.record_count);
+            elements.heroRecordCount.textContent = manifest.record_count == null ? "—" : formatCount(manifest.record_count);
         }
         if (elements.dataAsOf) {
             elements.dataAsOf.textContent = formatDate(manifest.data_as_of);
@@ -1477,7 +1458,7 @@
             elements.dataRecordCount.textContent = formatCount(manifest.record_count);
         }
         if (elements.dataSourceCount) {
-            elements.dataSourceCount.textContent = formatCount(manifest.source_count);
+            elements.dataSourceCount.textContent = formatCount(manifest.source_link_count ?? manifest.source_count);
         }
         const tone = status === "healthy" ? "status--good" : status === "failed" ? "status--danger" : "status--warning";
         setHeroStatus(t(`Data status: ${label}`, `数据状态：${label}`), tone);
@@ -1513,31 +1494,30 @@
                 source_status: "failed",
                 source_status_label: t("Unavailable", "不可用"),
                 status_message_en: "Unable to read the data-status manifest.",
-                status_message_zh: t("Unable to read the data-status manifest.", "无法读取数据状态清单。"),
+                status_message_zh: "加载失败",
             });
         }
     }
 
     function renderOverview(payload) {
         const cards = [
-            { marker: "REC", label: t("Total records", "记录总数"), value: formatCount(payload.total_records) },
-            { marker: "DIS", label: t("Disease types", "疾病类型"), value: formatCount(payload.disease_count) },
-            { marker: "CON", label: t("Continents", "洲别覆盖"), value: formatCount(payload.continent_count) },
-            { marker: "UPD", label: t("Latest date", "最新日期"), value: payload.latest_date || t("None", "暂无") },
+            { label: t("Events", "事件"), value: formatCount(payload.total_records) },
+            { label: t("Diseases", "病种"), value: formatCount(payload.disease_count) },
+            { label: t("Continents", "大洲"), value: formatCount(payload.continent_count) },
+            { label: t("Source links", "原文链接"), value: formatCount(payload.source_link_count) },
         ];
 
         elements.overviewGrid.innerHTML = cards.map(function (card) {
             return `
                 <article class="metric-card">
-                    <span class="metric-card__marker">${card.marker}</span>
                     <p class="metric-card__label">${card.label}</p>
                     <h2 class="metric-card__value">${escapeHtml(card.value)}</h2>
                 </article>
             `;
         }).join("");
 
-        syncSelectOptions(elements.diseaseSelect, payload.filter_options && payload.filter_options.diseases, t("All diseases", "全部疾病"));
-        syncSelectOptions(elements.continentSelect, payload.filter_options && payload.filter_options.continents, t("All continents", "全部洲别"));
+        syncSelectOptions(elements.diseaseSelect, payload.filter_options && payload.filter_options.diseases, t("All diseases", "全部病种"));
+        syncSelectOptions(elements.continentSelect, payload.filter_options && payload.filter_options.continents, t("All continents", "所有大洲"));
         if (elements.filterResult) {
             elements.filterResult.textContent = t(
                 `${formatCount(payload.total_records)} matches`,
@@ -1578,7 +1558,7 @@
         document.querySelectorAll("[data-region-filter]").forEach(function (button) {
             button.addEventListener("click", function () {
                 const region = button.getAttribute("data-region-filter") || "";
-                elements.continentSelect.value = region;
+                elements.continentSelect.value = state.filters.continent === region ? "" : region;
                 if (readFiltersFromDom()) {
                     refreshDataAfterFilters();
                 }
@@ -1602,13 +1582,53 @@
         return 42;
     }
 
+    // Merge neighbouring screen circles after binning. Two reports can be
+    // close in pixels even when their coordinates fall on opposite cell edges.
+    function separateMarkers(groups, zoom) {
+        if (groups.length < 2) return groups;
+        const scale = 256 * Math.pow(2, zoom);
+        const pending = groups.map((group) => {
+            const r = Math.max(-85, Math.min(85, group.latitude)) * Math.PI / 180;
+            return { group, x: group.longitude * scale / 360, y: Math.asinh(Math.tan(r)) * scale / (2 * Math.PI) };
+        });
+        const placed = [];
+        for (const point of pending) {
+            const a = point.group;
+            for (let i = 0; i < placed.length; ) {
+                const other = placed[i];
+                const b = other.group;
+                const distance = Math.hypot(point.x - other.x, point.y - other.y);
+                if (distance >= (a.size + b.size) / 2 + 4) {
+                    i++;
+                    continue;
+                }
+                const weight = b.count / (a.count + b.count);
+                point.x += (other.x - point.x) * weight;
+                point.y += (other.y - point.y) * weight;
+                a.latitude = Math.atan(Math.sinh(point.y * 2 * Math.PI / scale)) * 180 / Math.PI;
+                a.longitude = point.x * 360 / scale;
+                a.items.push(...b.items);
+                a.items.sort((left, right) => String(right.date_sort || right.original_date || "")
+                    .localeCompare(String(left.date_sort || left.original_date || "")));
+                a.count += b.count;
+                a.size = getClusterSize(a.count);
+                a.tone = getClusterTone(a.count);
+                placed.splice(i, 1);
+                i = 0;
+            }
+            placed.push(point);
+        }
+        return placed.map((p) => p.group);
+    }
+
     function aggregateMapItems(items, zoom) {
-        const safeZoom = Math.max(Number(zoom) || 2, 1);
-        const gridSize = 42 / Math.pow(2, Math.max(safeZoom - 2, 0));
+        const gridSize = 360 * 54 / (256 * Math.pow(2, zoom));
         const clusters = new Map();
         (Array.isArray(items) ? items : []).forEach(function (item) {
             if (!hasValidCoordinates(item)) return;
-            const key = `${Math.round(item.latitude / gridSize)}:${Math.round(item.longitude / (gridSize * 1.4))}`;
+            const lat = Math.max(-85, Math.min(85, item.latitude)) * Math.PI / 180;
+            const projected = 180 / Math.PI * Math.asinh(Math.tan(lat));
+            const key = `${Math.floor(projected / gridSize)}:${Math.floor(item.longitude / gridSize)}`;
             if (!clusters.has(key)) {
                 clusters.set(key, { latitude: 0, longitude: 0, count: 0, items: [] });
             }
@@ -1625,21 +1645,6 @@
             cluster.size = getClusterSize(cluster.count);
             return cluster;
         });
-    }
-
-    async function loadStaticLandPayload() {
-        if (state.staticLandPayload) return state.staticLandPayload;
-        if (state.staticLandPromise) return state.staticLandPromise;
-        if (!config.staticLandUrl) return null;
-        state.staticLandPromise = fetchJsonUrl(config.staticLandUrl, "mapController")
-            .then(function (payload) {
-                state.staticLandPayload = payload;
-                return payload;
-            })
-            .catch(function () {
-                return null;
-            });
-        return state.staticLandPromise;
     }
 
     function outOfChina(latitude, longitude) {
@@ -1684,26 +1689,29 @@
         state.leafletMap = window.L.map(elements.map, {
             center: [20, 10],
             zoom: 2,
-            minZoom: 2,
+            minZoom: 0,
+            zoomSnap: 0.25,
             maxZoom: 16,
             zoomControl: true,
-            scrollWheelZoom: true,
+            scrollWheelZoom: false,
             touchZoom: true,
-            worldCopyJump: true,
+            worldCopyJump: false,
             attributionControl: { prefix: false },
         });
         window.L.tileLayer("https://webrd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=7&x={x}&y={y}&z={z}", {
             subdomains: ["1", "2", "3", "4"],
-            minZoom: 2,
+            noWrap: true,
+            minZoom: 0,
+            minNativeZoom: 2,
             maxZoom: 16,
-            attribution: "© 高德地图",
+            attribution: t("© Amap", "© 高德地图"),
         }).addTo(state.leafletMap);
         if (state.leafletMap.attributionControl) {
             state.leafletMap.attributionControl.setPrefix(false);
         }
 
         state.leafletMap.on("zoomend", function () {
-            if (state.lastMapItems) {
+            if (state.lastMapItems?.length) {
                 renderLeafletClusters(aggregateMapItems(state.lastMapItems, state.leafletMap.getZoom()));
             }
         });
@@ -1711,42 +1719,26 @@
     }
 
     function renderLeafletPopup(cluster) {
-        const previewItems = cluster.items.slice(0, 4);
-        const moreCount = Math.max(cluster.count - previewItems.length, 0);
-        const topDiseases = topEntries(previewItems.reduce(function (map, item) {
-            const disease = displayDisease(item);
-            map.set(disease, (map.get(disease) || 0) + 1);
-            return map;
-        }, new Map()), 2).map(function (entry) { return entry[0]; });
-        const latestDate = previewItems.reduce(function (latest, item) {
-            return (item.original_date || "") > latest ? item.original_date : latest;
-        }, "");
-        const locationLabel = displayLocation(cluster.items[0] || {});
-        const countryLevel = (cluster.items[0] && String(cluster.items[0].geo_precision || "").indexOf("country") !== -1)
-            ? `<div class="leaflet-popup__precision">${t("Country-level location", "定位精度：国家级")}</div>`
-            : "";
         return `
             <div class="epic-map-popup">
-                <strong class="epic-map-popup__title">${escapeHtml(locationLabel)}</strong>
-                <div class="epic-map-popup__meta">
-                    ${t(`${formatCount(cluster.count)} events`, `${formatCount(cluster.count)} 条事件`)} ·
-                    ${escapeHtml(topDiseases.join(" / ") || t("No disease label", "无疾病标签"))}
-                </div>
-                <div class="epic-map-popup__meta">${latestDate ? t(`Latest ${latestDate}`, `最新 ${latestDate}`) : t("Date unavailable", "日期不可用")}</div>
-                ${countryLevel}
+                <strong class="epic-map-popup__title">${formatCount(cluster.count)} ${t("events", "条事件")}</strong>
                 <ul class="epic-map-popup__list">
-                    ${previewItems.map(function (item) {
-                        return `<li><strong>${escapeHtml(displayDisease(item))}</strong><span>${escapeHtml(item.original_date || "")}</span></li>`;
+                    ${cluster.items.map((item) => {
+                        const country = item.geo_resolution_level === "country";
+                        const precision = country ? t("Country level", "国家级") : "";
+                        return `<li>
+                            <a href="${eventDetailsHref(item.event_id)}">${escapeHtml(displayDisease(item))} · ${escapeHtml(displayLocation(item))}</a>
+                            <span>${escapeHtml([item.original_date, precision].filter(Boolean).join(" · "))}</span>
+                        </li>`;
                     }).join("")}
                 </ul>
-                ${moreCount ? `<div class="epic-map-popup__meta">${t(`+ ${formatCount(moreCount)} more`, `另有 ${formatCount(moreCount)} 条`)}</div>` : ""}
-                <a class="epic-map-popup__action" href="#table-panel">${t("Filter the register →", "筛选事件明细 →")}</a>
             </div>
         `;
     }
 
     function renderLeafletClusters(clusters) {
         if (!state.leafletMap) return;
+        clusters = separateMarkers(clusters, state.leafletMap.getZoom());
         if (state.leafletClusterLayer) state.leafletClusterLayer.remove();
         state.leafletClusterLayer = window.L.layerGroup();
         clusters.forEach(function (cluster) {
@@ -1765,31 +1757,9 @@
             });
             marker.bindPopup(renderLeafletPopup(cluster), {
                 className: "epic-map-popup-shell",
-                maxWidth: 320,
-                minWidth: 240,
-            });
-            marker.on("click", function () {
-                if (cluster.count > 1 && state.leafletMap.getZoom() < state.leafletMap.getMaxZoom()) {
-                    const bounds = window.L.latLngBounds(cluster.items.map(function (item) {
-                        return wgs84ToGcj02(item.latitude, item.longitude);
-                    }));
-                    if (bounds.isValid()) {
-                        state.leafletMap.fitBounds(bounds.pad(0.4), { maxZoom: state.leafletMap.getMaxZoom() });
-                    }
-                }
-            });
-            marker.on("popupopen", function (event) {
-                const action = event.popup.getElement().querySelector(".epic-map-popup__action");
-                if (!action) return;
-                action.addEventListener("click", function (clickEvent) {
-                    clickEvent.preventDefault();
-                    const locationKeyword = (cluster.items[0] && cluster.items[0].location) || "";
-                    elements.keywordInput.value = locationKeyword;
-                    if (readFiltersFromDom()) {
-                        refreshDataAfterFilters();
-                    }
-                    elements.tablePanel.scrollIntoView({ behavior: "smooth" });
-                });
+                maxWidth: Math.max(180, Math.min(360, elements.map.clientWidth - 74)),
+                minWidth: Math.max(162, Math.min(220, elements.map.clientWidth - 82)),
+                maxHeight: Math.max(142, Math.min(320, elements.map.clientHeight - 105)),
             });
             marker.addTo(state.leafletClusterLayer);
         });
@@ -1800,7 +1770,7 @@
         if (!elements.regionSidebar) return;
         elements.regionSidebar.innerHTML = `
             <div class="region-sidebar__head">
-                ${t("REGIONAL INDEX", "区域索引")}
+                ${t("Continents", "大洲")}
                 <span>${t(`${formatCount(total)} records`, `${formatCount(total)} 条记录`)}</span>
             </div>
             ${regions.map(function (region, index) {
@@ -1809,7 +1779,7 @@
                 const diseases = topEntries(region.diseases, 2).map(function (entry) { return entry[0]; });
                 const regionLabel = displayContinent(region.key);
                 return `
-                    <button class="region-sidebar__item" type="button" data-region-filter="${escapeHtml(region.key)}" aria-label="${escapeHtml(t(`Filter events to ${regionLabel}`, `筛选${regionLabel}事件`))}">
+                    <button class="region-sidebar__item" type="button" aria-pressed="${state.filters.continent === region.key}" data-region-filter="${escapeHtml(region.key)}" aria-label="${escapeHtml(t(`Filter events to ${regionLabel}`, `筛选${regionLabel}事件`))}">
                         <span class="region-sidebar__row">
                             <strong>${escapeHtml(regionLabel)}</strong>
                             <b>${formatCount(region.items.length)}</b>
@@ -1819,7 +1789,7 @@
                         <span class="region-sidebar__locations">${locations.map(function (entry) {
                             return `<span>${escapeHtml(entry[0])}<b>${formatCount(entry[1])}</b></span>`;
                         }).join("")}</span>
-                        <span class="region-sidebar__action">${t("Filter →", "筛选 →")}</span>
+
                     </button>
                 `;
             }).join("")}
@@ -1829,6 +1799,7 @@
 
     function renderMap(items) {
         const safeItems = Array.isArray(items) ? items : [];
+        state.lastMapItems = safeItems;
         const regions = aggregateRegions(safeItems);
         elements.mapMeta.textContent = t(
             `${formatCount(safeItems.length)} located records across ${formatCount(regions.length)} regions`,
@@ -1840,19 +1811,25 @@
                 state.leafletClusterLayer.remove();
                 state.leafletClusterLayer = null;
             }
+            state.leafletMap?.closePopup();
+            elements.mapEmpty.textContent = t("No mapped events", "暂无可定位事件");
             elements.mapEmpty.classList.remove("hidden");
             renderRegionSidebar([], safeItems.length);
             return;
         }
 
         elements.mapEmpty.classList.add("hidden");
-        state.lastMapItems = safeItems;
         renderRegionSidebar(regions, safeItems.length);
         if (ensureLeafletMap()) {
-            renderLeafletClusters(aggregateMapItems(safeItems, state.leafletMap.getZoom()));
-            window.requestAnimationFrame(function () {
-                if (state.leafletMap) state.leafletMap.invalidateSize();
-            });
+            const map = state.leafletMap;
+            map.closePopup();
+            map.invalidateSize({ animate: false });
+            const points = safeItems.map((item) => wgs84ToGcj02(item.latitude, item.longitude));
+            map.fitBounds(window.L.latLngBounds(points), { padding: [36, 36], maxZoom: 7, animate: false });
+            renderLeafletClusters(aggregateMapItems(safeItems, map.getZoom()));
+        } else {
+            elements.mapEmpty.textContent = t("Map unavailable", "地图加载失败");
+            elements.mapEmpty.classList.remove("hidden");
         }
     }
 
@@ -1917,12 +1894,7 @@
             `;
         }).join("");
 
-        elements.epietlMeta.textContent = meta.fetched_at
-            ? t(
-                `Public snapshot ${formatDateTime(meta.fetched_at)} · ${formatCount(meta.dashboard_days)}-day risk window`,
-                `公开快照 ${formatDateTime(meta.fetched_at)} · 风险窗口 ${formatCount(meta.dashboard_days)} 天`,
-            )
-            : t("No EpiETL public snapshot synced", "未同步 EpiETL 公共快照");
+        elements.epietlMeta.textContent = meta.fetched_at ? formatDateTime(meta.fetched_at) : "—";
 
         elements.epietlSummaryText.textContent = meta.reports_analyzed
             ? t(
@@ -1962,7 +1934,7 @@
                 const regionText = Array.isArray(item.regions) && item.regions.length
                     ? item.regions.map(displayPlaceName).join(" / ")
                     : t("Unspecified region", "未标注地区");
-                const sourceLink = item.source_url
+                const sourceLink = isWebUrl(item.source_url)
                     ? `<a href="${escapeHtml(item.source_url)}" target="_blank" rel="noopener noreferrer" class="table-cell__link">${t("View source", "查看来源")}</a>`
                     : t("No source link", "无来源链接");
                 return `
@@ -1987,6 +1959,15 @@
         }
     }
 
+    function isWebUrl(value) {
+        try {
+            const url = new URL(value);
+            return ["https:", "http:"].includes(url.protocol) && !url.username && !url.password;
+        } catch (_) {
+            return false;
+        }
+    }
+
     function eventDetailsHref(eventId) {
         if (!eventId) return "#";
         const href = `./events/${encodeURIComponent(eventId)}/`;
@@ -2001,7 +1982,7 @@
             return;
         }
         if (!items.length) {
-            elements.eventCards.innerHTML = `<p class="event-cards__empty">${t("No detailed records match the current filters.", "当前筛选条件下没有明细记录。")}</p>`;
+            elements.eventCards.innerHTML = `<p class="event-cards__empty">${t("No matching events", "没有符合条件的事件")}</p>`;
             return;
         }
         elements.eventCards.innerHTML = items.map(function (item) {
@@ -2010,7 +1991,7 @@
             const deaths = item.deaths === null || item.deaths === undefined ? "—" : formatCount(item.deaths);
             const score = Number.isFinite(Number(item.data_quality_score)) ? Number(item.data_quality_score) : "—";
             const tone = Number(score) >= 90 ? "good" : Number(score) >= 70 ? "warning" : "danger";
-            const sourceLink = item.source
+            const sourceLink = isWebUrl(item.source)
                 ? `<a class="event-card__source" href="${escapeHtml(item.source)}" target="_blank" rel="noopener noreferrer">${escapeHtml(displaySourceOrg(item))} ↗</a>`
                 : `<span class="event-card__source">${t("Source unavailable", "来源不可用")}</span>`;
             return `
@@ -2020,21 +2001,22 @@
                         <span class="quality-badge quality-badge--${tone}"><strong>${escapeHtml(score)}</strong><small>/100</small></span>
                     </div>
                     <p class="event-card__place">${escapeHtml(displayLocation(item))}</p>
-                    <h4>${escapeHtml(displayDisease(item))}</h4>
+                    <h4><a href="${detailUrl}">${escapeHtml(displayDisease(item))}</a></h4>
                     <p class="event-card__summary">${escapeHtml(displaySummary(item))}</p>
+                    <details class="card-disclosure"><summary>${t("More fields", "更多字段")}</summary>
                     <dl class="event-card__details">
                         <div><dt>${t("Symptoms", "症状")}</dt><dd>${escapeHtml(displaySymptoms(item))}</dd></div>
                         <div><dt>${t("Measures", "措施")}</dt><dd>${escapeHtml(displayMeasures(item))}</dd></div>
                         <div><dt>${t("Transmission", "传播方式")}</dt><dd>${escapeHtml(displayTransmission(item))}</dd></div>
                         <div><dt>${t("Source org", "来源机构")}</dt><dd>${escapeHtml(displaySourceOrg(item))}</dd></div>
-                    </dl>
+                    </dl></details>
                     <div class="event-card__metrics">
                         <span><b>${cases}</b><small>${t("Cases", "病例")}</small></span>
                         <span><b>${deaths}</b><small>${t("Deaths", "死亡")}</small></span>
                     </div>
                     <div class="event-card__actions">
                         ${sourceLink}
-                        <a class="event-card__detail" href="${detailUrl}">${t("Open record →", "打开记录 →")}</a>
+                        <a class="event-card__detail" href="${detailUrl}">${t("Details →", "事件详情 →")}</a>
                     </div>
                 </article>
             `;
@@ -2047,7 +2029,7 @@
             const row = document.createElement("tr");
             const cell = document.createElement("td");
             cell.colSpan = tableColumns.length;
-            cell.textContent = t("No detailed records match the current filters.", "当前筛选条件下没有明细记录。");
+            cell.textContent = t("No matching events", "没有符合条件的事件");
             row.appendChild(cell);
             elements.tableBody.appendChild(row);
             renderEventCards(items);
@@ -2062,18 +2044,15 @@
                     cell.classList.add(column.className);
                 }
 
-                if (column.key === "source" && item.source) {
+                if (column.key === "source" && isWebUrl(item.source)) {
                     const wrapper = document.createElement("div");
                     wrapper.className = "source-cell";
-                    const organization = document.createElement("strong");
-                    organization.textContent = displaySourceOrg(item);
                     const link = document.createElement("a");
                     link.href = item.source;
                     link.target = "_blank";
                     link.rel = "noopener noreferrer";
                     link.className = "table-cell__link";
-                    link.textContent = t("Original source ↗", "原始来源 ↗");
-                    wrapper.appendChild(organization);
+                    link.textContent = t("Source ↗", "原文 ↗");
                     wrapper.appendChild(link);
                     cell.appendChild(wrapper);
                 } else if (column.key === "description_cn") {
@@ -2110,7 +2089,7 @@
                 } else if (column.key === "location") {
                     cell.textContent = displayLocation(item);
                 } else if (column.key === "disease") {
-                    cell.textContent = displayDisease(item);
+                    cell.innerHTML = `<a class="table-disease" href="${eventDetailsHref(item.event_id)}">${escapeHtml(displayDisease(item))}</a>`;
                 } else {
                     cell.textContent = item[column.key] || "—";
                 }
@@ -2139,6 +2118,7 @@
             button.disabled = !!disabled;
             if (active) {
                 button.classList.add("is-active");
+                button.setAttribute("aria-current", "page");
             }
             button.addEventListener("click", onClick);
             buttons.appendChild(button);
@@ -2165,59 +2145,34 @@
         elements.pagination.appendChild(buttons);
     }
 
-    async function loadOverview() {
-        if (isStaticMode()) {
-            try {
-                const records = await loadStaticDataset();
-                const filteredRecords = applyClientFilters(records, state.filters);
-                renderOverview(buildClientOverviewPayload(records, filteredRecords));
-            } catch (error) {
-                if (error.name === "AbortError") {
-                    return;
-                }
-                setHeroStatus(t("Summary data failed to load", "摘要数据加载失败"), "status--danger");
-            }
-            return;
-        }
-
+    let pending = 0;
+    async function refreshDashboard() {
+        const seq = ++pending;
+        const error = document.getElementById("load-error");
         try {
-            const payload = await fetchJson("overviewUrl", "overviewController", buildQuery());
-            renderOverview(payload);
-        } catch (error) {
-            if (error.name === "AbortError") {
-                return;
-            }
-            setHeroStatus(t("Summary data failed to load", "摘要数据加载失败"), "status--danger");
-        }
-    }
-
-    async function loadMap() {
-        elements.mapMeta.textContent = t("Refreshing map points", "正在刷新地图点位");
-
-        if (isStaticMode()) {
-            try {
-                const records = await loadStaticDataset();
-                const filteredRecords = applyClientFilters(records, state.filters);
-                renderMap(buildClientMapPayload(filteredRecords));
-            } catch (error) {
-                if (error.name === "AbortError") {
-                    return;
-                }
-                elements.mapMeta.textContent = t("Map failed to load", "地图加载失败");
-                elements.mapEmpty.classList.remove("hidden");
-            }
-            return;
-        }
-
-        try {
-            const payload = await fetchJson("mapUrl", "mapController", buildQuery());
-            renderMap(payload);
-        } catch (error) {
-            if (error.name === "AbortError") {
-                return;
-            }
-            elements.mapMeta.textContent = t("Map failed to load", "地图加载失败");
-            elements.mapEmpty.classList.remove("hidden");
+            const records = await loadStaticDataset();
+            if (seq !== pending) return;
+            state.recordsUnavailable = false;
+            state.rows = applyClientFilters(records, state.filters);
+            error.hidden = true;
+            if (state.staticManifestPayload) renderManifest(state.staticManifestPayload);
+            renderOverview(buildClientOverviewPayload(records, state.rows));
+            renderMap(buildClientMapPayload(state.rows));
+            loadTable(state.page, false);
+        } catch (err) {
+            if (err.name === "AbortError" || seq !== pending) return;
+            state.recordsUnavailable = true;
+            state.rows = [];
+            state.staticRecords = null;
+            renderManifest(state.staticManifestPayload || {});
+            error.hidden = false;
+            elements.overviewGrid.querySelectorAll(".metric-card__value").forEach((el) => { el.textContent = "—"; });
+            elements.filterResult.textContent = "—";
+            elements.tableMeta.textContent = t("Unable to load", "加载失败");
+            elements.tablePlaceholder.classList.add("hidden");
+            elements.tableShell.classList.add("hidden");
+            renderMap([]);
+            elements.mapEmpty.textContent = t("Unable to load", "加载失败");
         }
     }
 
@@ -2243,103 +2198,127 @@
         }
     }
 
-    async function loadTable(page) {
-        state.page = page || 1;
-        state.tableLoaded = true;
-        elements.tableMeta.textContent = t("Loading paginated records", "正在加载分页明细");
+    function loadTable(page, navigate = true) {
+        const payload = buildClientTablePayload(state.rows, page, state.pageSize);
+        state.page = payload.page;
+        const requested = new URLSearchParams(location.search).get("page");
+        if (navigate || (requested && String(state.page) !== requested)) syncFiltersToUrl();
         elements.tablePlaceholder.classList.add("hidden");
         elements.tableShell.classList.remove("hidden");
-        elements.tableBody.innerHTML = `<tr><td colspan="${tableColumns.length}">${t("Loading records, please wait…", "正在加载明细，请稍候…")}</td></tr>`;
-
-        if (isStaticMode()) {
-            try {
-                const records = await loadStaticDataset();
-                const filteredRecords = applyClientFilters(records, state.filters);
-                const payload = buildClientTablePayload(filteredRecords, state.page, state.pageSize);
-                renderTableRows(payload.items || []);
-                elements.tableCount.textContent = t(
-                    `${formatCount(payload.total)} records`,
-                    `${formatCount(payload.total)} 条记录`,
-                );
-                elements.tablePageStatus.textContent = t(
-                    `Page ${payload.page} / ${payload.page_size} per page`,
-                    `第 ${payload.page} 页 / 每页 ${payload.page_size} 条`,
-                );
-                elements.tableMeta.textContent = t(
-                    `${formatCount(payload.total)} traceable records loaded`,
-                    `已加载 ${formatCount(payload.total)} 条可追溯记录`,
-                );
-                buildPagination(payload.total || 0, payload.page || 1, payload.page_size || state.pageSize);
-            } catch (error) {
-                if (error.name === "AbortError") {
-                    return;
-                }
-                console.error(error);
-                elements.tableMeta.textContent = t("Table failed to load", "表格加载失败");
-                elements.tableBody.innerHTML = `<tr><td colspan="${tableColumns.length}">${t("The record API failed to load. Please try again later.", "明细接口加载失败，请稍后重试。")}</td></tr>`;
-                elements.pagination.innerHTML = "";
-            }
-            return;
-        }
-
-        try {
-            const payload = await fetchJson("tableUrl", "tableController", buildQuery({
-                page: state.page,
-                page_size: state.pageSize,
-            }));
-            renderTableRows(payload.items || []);
-            elements.tableCount.textContent = t(
-                `${formatCount(payload.total)} records`,
-                `${formatCount(payload.total)} 条记录`,
-            );
-            elements.tablePageStatus.textContent = t(
-                `Page ${payload.page} / ${payload.page_size} per page`,
-                `第 ${payload.page} 页 / 每页 ${payload.page_size} 条`,
-            );
-            elements.tableMeta.textContent = t(
-                `Records loaded · updated ${formatDateTime(payload.last_modified)}`,
-                `明细已加载，更新时间 ${formatDateTime(payload.last_modified)}`,
-            );
-            buildPagination(payload.total || 0, payload.page || 1, payload.page_size || state.pageSize);
-        } catch (error) {
-            if (error.name === "AbortError") {
-                return;
-            }
-            console.error(error);
-            elements.tableMeta.textContent = t("Table failed to load", "表格加载失败");
-            elements.tableBody.innerHTML = `<tr><td colspan="${tableColumns.length}">${t("The record API failed to load. Please try again later.", "明细接口加载失败，请稍后重试。")}</td></tr>`;
-            elements.pagination.innerHTML = "";
+        renderTableRows(payload.items);
+        const pages = Math.max(1, Math.ceil(payload.total / state.pageSize));
+        elements.tableCount.textContent = t(`${formatCount(payload.total)} events`, `${formatCount(payload.total)} 条事件`);
+        elements.tablePageStatus.textContent = t(`Page ${state.page} of ${pages}`, `第 ${state.page} / ${pages} 页`);
+        elements.tableMeta.textContent = elements.tableCount.textContent;
+        buildPagination(payload.total, payload.page, payload.page_size);
+        elements.pagination.hidden = !payload.total;
+        if (navigate) {
+            document.querySelector(".table-scroll").scrollTop = 0;
+            elements.tablePanel.scrollIntoView({ block: "start" });
         }
     }
 
     function refreshDataAfterFilters() {
         state.page = 1;
         syncFiltersToUrl();
-        loadOverview();
-        loadMap();
-        if (state.tableLoaded) {
-            loadTable(1);
-        } else {
-            elements.tableMeta.textContent = t("Scroll here to load automatically", "滚动到此区域后自动加载");
+        refreshDashboard();
+    }
+
+    function setupNavigation() {
+        const menu = document.getElementById("menu-toggle");
+        const nav = document.getElementById("site-nav");
+        const setOpen = (open) => {
+            menu.setAttribute("aria-expanded", String(open));
+            nav.classList.toggle("is-open", open);
+        };
+        menu.addEventListener("click", () => setOpen(menu.getAttribute("aria-expanded") !== "true"));
+        document.addEventListener("click", (event) => {
+            const report = event.target.closest('a[href^="./events/"]');
+            if (report) {
+                try {
+                    sessionStorage.setItem("epic-register", JSON.stringify({
+                        path: new URL(report.href).pathname,
+                        url: location.href,
+                    }));
+                } catch (_) { /* Keep normal navigation. */ }
+            }
+            if (!menu.contains(event.target)) setOpen(false);
+            const info = document.querySelector(".publication-menu");
+            if (info && !info.contains(event.target)) info.open = false;
+        });
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "Escape") {
+                if (menu.getAttribute("aria-expanded") === "true") menu.focus();
+                setOpen(false);
+                const info = document.querySelector(".publication-menu");
+                if (info?.open) {
+                    info.open = false;
+                    info.querySelector("summary").focus();
+                }
+            }
+        });
+        const links = Array.from(nav.querySelectorAll('a[href^="#"]'));
+        let frame = 0;
+        function markActive() {
+            frame = 0;
+            const current = links.filter((link) => document.querySelector(link.hash)?.getBoundingClientRect().top <= 125).pop() || links[0];
+            for (const link of links) {
+                if (link === current) link.setAttribute("aria-current","location");
+                else link.removeAttribute("aria-current");
+            }
         }
+        window.addEventListener("scroll", () => { if (!frame) frame = requestAnimationFrame(markActive); }, { passive: true });
+        markActive();
+        const media = window.matchMedia("(max-width: 820px)");
+        media.addEventListener("change", () => {
+            setOpen(false);
+            const first = (state.page - 1) * state.pageSize;
+            state.pageSize = media.matches ? 8 : 20;
+            if (state.staticRecords) {
+                state.page = Math.floor(first / state.pageSize) + 1;
+                syncFiltersToUrl();
+                renderMap(buildClientMapPayload(state.rows));
+                loadTable(state.page, false);
+            }
+        });
     }
 
     function setupFilterEvents() {
-        function applyFilterChange(validationTarget) {
-            if (!readFiltersFromDom()) {
-                if (validationTarget && typeof validationTarget.reportValidity === "function") {
-                    validationTarget.reportValidity();
-                }
-                return;
-            }
+        const toggle = document.getElementById("toggle-filters");
+        const expand = (open) => {
+            toggle.setAttribute("aria-expanded", String(open));
+            toggle.querySelector("span").textContent = open ? t("Fewer filters", "收起筛选") : t("Filters", "更多筛选");
+        };
+        toggle.addEventListener("click", () => expand(toggle.getAttribute("aria-expanded") !== "true"));
+        if (state.filters.date_from || state.filters.date_to || !document.getElementById("filter-warning").hidden) expand(true);
+        let timer = null;
+        function applyFilterChange() {
+            clearTimeout(timer);
+            if (!readFiltersFromDom()) { expand(true); return; }
             refreshDataAfterFilters();
         }
-
-        const debouncedKeywordHandler = debounce(function () {
+        elements.keywordInput.addEventListener("input", (event) => {
+            clearTimeout(timer);
+            if (!event.isComposing) timer = setTimeout(applyFilterChange, 220);
+        });
+        elements.keywordInput.addEventListener("keydown", (event) => {
+            if (event.key !== "Enter" || event.isComposing) return;
+            event.preventDefault();
             applyFilterChange();
-        }, 300);
-
-        elements.keywordInput.addEventListener("input", debouncedKeywordHandler);
+        });
+        document.getElementById("filters-form").addEventListener("submit", (event) => {
+            event.preventDefault();
+            applyFilterChange();
+        });
+        document.querySelector(".header-search").addEventListener("submit", (event) => {
+            event.preventDefault();
+            applyFilterChange();
+            elements.tablePanel.scrollIntoView();
+        });
+        document.getElementById("retry-records").addEventListener("click", () => {
+            if (!state.staticManifestPayload) loadManifest();
+            refreshDashboard();
+        });
         elements.diseaseSelect.addEventListener("change", function () {
             applyFilterChange();
         });
@@ -2358,10 +2337,12 @@
             elements.continentSelect.value = "";
             elements.dateFromInput.value = "";
             elements.dateToInput.value = "";
+            expand(false);
             applyFilterChange();
         });
         if (elements.copyFilterLink) {
             elements.copyFilterLink.addEventListener("click", async function () {
+                if (!readFiltersFromDom()) return;
                 syncFiltersToUrl();
                 try {
                     await navigator.clipboard.writeText(window.location.href);
@@ -2396,32 +2377,6 @@
         });
     }
 
-    async function loadAgentExampleCount() {
-        if (!elements.agentMatchCount) {
-            return;
-        }
-        try {
-            const records = await loadStaticDataset();
-            const matches = records.filter(function (record) {
-                return record.disease_id === "dengue" && ["Asia", "亚洲"].includes(record.continent);
-            });
-            elements.agentMatchCount.textContent = formatCount(matches.length);
-        } catch (error) {
-            elements.agentMatchCount.textContent = "—";
-        }
-    }
-
-    function setupLazyTableLoad() {
-        const observer = new IntersectionObserver(function (entries) {
-            entries.forEach(function (entry) {
-                if (entry.isIntersecting && !state.tableLoaded) {
-                    loadTable(1);
-                }
-            });
-        }, { rootMargin: "0px 0px 160px 0px", threshold: 0.15 });
-        observer.observe(elements.tablePanel);
-    }
-
     function setTableDensity(mode) {
         const density = mode === "comfortable" ? "comfortable" : "compact";
         document.body.dataset.density = density;
@@ -2444,11 +2399,11 @@
         const compactButton = document.getElementById("density-compact");
         const comfortableButton = document.getElementById("density-comfortable");
         if (!compactButton || !comfortableButton) return;
-        let saved = "compact";
+        let saved = "comfortable";
         try {
-            saved = window.localStorage.getItem(DENSITY_STORAGE_KEY) || "compact";
+            saved = window.localStorage.getItem(DENSITY_STORAGE_KEY) || "comfortable";
         } catch (error) {
-            saved = "compact";
+            saved = "comfortable";
         }
         setTableDensity(saved);
         compactButton.addEventListener("click", function () { setTableDensity("compact"); });
@@ -2479,13 +2434,11 @@
         setupFilterEvents();
         setupCopyButtons();
         setupDensityToggle();
-        setupLazyTableLoad();
+        setupNavigation();
         loadManifest();
         setupManifestFreshnessUpdates();
-        loadOverview();
+        refreshDashboard();
         loadEpietl();
-        loadMap();
-        loadAgentExampleCount();
     }
 
     document.addEventListener("DOMContentLoaded", bootstrap);

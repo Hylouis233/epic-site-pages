@@ -16,6 +16,25 @@ SPEC.loader.exec_module(builder)
 
 
 class DateNormalizationTests(unittest.TestCase):
+    def test_dates_do_not_consume_other_numbers_in_the_text(self):
+        for text, expected in [
+            ("2026年12月9日（12月10日更新）", "2026-12-09"), ("20261209", "2026-12-09"),
+            ("2026/1/4 11:55", "2026-01-04"), ("２０２６年３月２日", "2026-03-02"),
+            ("2026-12-91", ""), ("2026-10", ""), ("2026年第12期9例", ""),
+        ]:
+            with self.subTest(value=text):
+                self.assertEqual(builder.extract_date_sort_key(text), expected)
+
+    def test_rss_observation_window_uses_shanghai_midnight(self):
+        rows = [
+            {"event_id": "previous", "updated_at": "2026-08-12T15:59:59Z"},
+            {"event_id": "midnight", "first_seen_at": "2026-08-12T16:00:00Z"},
+            {"event_id": "later", "updated_at": "2026-08-13T23:00:00+08:00"},
+            {"event_id": "next", "updated_at": "2026-08-13T16:00:00Z"},
+        ]
+        selected, _ = builder.select_daily_records(rows, self.build_utc)
+        self.assertEqual([row["event_id"] for row in selected], ["midnight", "later"])
+
     def test_publication_does_not_establish_an_event_window(self):
         dates = builder.extract_date_fields({"original_date": "2026年8月9日（8月10日更新）"}, self.build_utc)
         self.assertEqual(dates["published_at"], "2026-08-09")
@@ -212,7 +231,8 @@ class SnapshotTests(unittest.TestCase):
         self.assertFalse(any("original_text" in record for record in self.records))
 
     def test_snapshot_has_no_future_sort_dates(self):
-        build_date = self.manifest["build_generated_at"][:10]
+        generated = builder.parse_utc_timestamp(self.manifest["build_generated_at"])
+        build_date = generated.astimezone(builder.RSS_TIMEZONE).date().isoformat()
         self.assertFalse(any((record.get("date_sort") or "") > build_date for record in self.records))
 
     def test_index_and_archive_reference_the_published_snapshot(self):
@@ -236,13 +256,24 @@ class SnapshotTests(unittest.TestCase):
             self.assertFalse(any(line != line.rstrip() for line in text.splitlines()))
 
     def test_manifest_separates_build_and_data_time(self):
-        self.assertNotEqual(self.manifest["build_generated_at"][:10], self.manifest["data_as_of"])
+        self.assertIsNotNone(builder.parse_utc_timestamp(self.manifest["build_generated_at"]))
+        self.assertEqual(self.manifest["data_as_of"], max(r["date_sort"] for r in self.records))
         self.assertIn(self.manifest["source_status"], {"healthy", "degraded", "stale"})
         if self.manifest["source_status"] == "healthy":
             self.assertTrue(self.manifest["quality_gate"]["passed"])
             self.assertTrue(self.manifest["quality_gate"]["ingest_accepted"])
         else:
             self.assertFalse(self.manifest["quality_gate"]["ingest_accepted"])
+
+    def test_same_day_reports_and_late_ingestion_both_preserve_source_date(self):
+        for day in ("2026-10-02", "2026-10-03"):
+            status = builder.build_status_payload(
+                build_utc=datetime(2026, 10, 3, 5, tzinfo=timezone.utc),
+                records=[{"date_sort": day}], warnings=[], retained_existing_snapshot=False,
+                ingest_accepted=True, previous_meta={}, quality_report={"gate_passed": True},
+            )
+            self.assertEqual(status["data_as_of"], day)
+            self.assertEqual(status["build_generated_at"], "2026-10-03T05:00:00Z")
 
     def test_compatibility_csv_excludes_third_party_full_text(self):
         with (ROOT / "data" / "weekly_merged_latest.csv").open(

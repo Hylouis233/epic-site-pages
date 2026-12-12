@@ -66,13 +66,17 @@ class FrontendRebuildBrowserTests(unittest.TestCase):
             page.wait_for_selector("#map .leaflet-control-zoom")
             page.wait_for_selector("#map .cluster-badge")
             self.assertGreater(page.locator(".leaflet-tile").count(), 0)
-            self.assertIn("Amap", page.locator(".map-footnote").inner_text())
+            self.assertIn("Amap", page.locator(".leaflet-control-attribution").inner_text())
             self.assertGreater(page.locator(".cluster-badge").count(), 0)
             self.assertGreater(page.locator(".region-sidebar__item").count(), 0)
 
             # Register density: compact restores the four data-bearing fields.
             page.locator("#table-panel").scroll_into_view_if_needed()
             page.wait_for_timeout(1600)
+            self.assertEqual(page.locator('body').get_attribute("data-density"), "comfortable")
+            self.assertFalse(page.locator(".data-table th.th--detail").first.is_visible())
+            page.click("#density-compact")
+            self.assertTrue(page.locator(".data-table th.th--detail").first.is_visible())
             headers = page.locator(".data-table th").all_inner_texts()
             for expected in ("SYMPTOMS", "MEASURES", "TRANSMISSION", "SOURCE ORG"):
                 self.assertIn(expected, headers)
@@ -84,10 +88,11 @@ class FrontendRebuildBrowserTests(unittest.TestCase):
             self.assertEqual(hidden_headers.count(), 3)
             page.click("#density-compact")
 
-            # Chinese switch keeps the compliance footnote localised.
+            # Map attribution stays on the map in both languages.
             page.goto(self.base_url + "?lang=zh-CN", wait_until="networkidle")
             page.wait_for_timeout(900)
-            self.assertIn("高德地图", page.locator(".map-footnote").inner_text())
+            self.assertIn("高德地图", page.locator(".leaflet-control-attribution").inner_text())
+            self.assertEqual(page.locator("#hero-title").inner_text(), "全球传染病事件监测")
 
             context.close()
 
