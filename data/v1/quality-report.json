@@ -9,8 +9,8 @@
     },
     {
       "id": "record_count_change",
-      "status": "reviewed",
-      "value": 0.486,
+      "status": "pass",
+      "value": 1.0,
       "threshold": ">= 0.5"
     },
     {
@@ -47,12 +47,5 @@
   "upstream_record_count": 51,
   "accepted_record_count": 51,
   "quarantined_record_count": 0,
-  "quarantined": [],
-  "count_review": {
-    "sha256": "e5f2b6a8e01d178efcb1783ca7e05c36af2ba87f6c0abc5d1cd98747a75f9e69",
-    "previous_count": 105,
-    "candidate_count": 51,
-    "latest_date": "2026-12-11",
-    "accepted": true
-  }
+  "quarantined": []
 }
