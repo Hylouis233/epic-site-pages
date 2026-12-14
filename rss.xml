@@ -5,80 +5,8 @@
     <link>https://hylouis233.github.io/epic-site-pages/</link>
     <description>Public-source infectious-disease event records first observed or updated in the current daily window.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:14:44 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:43:14 +0800</lastBuildDate>
     <generator>EPIC Public Pages Builder</generator>
     <ttl>1440</ttl>
-    <item>
-      <title>Measles · US · 2026-12-12</title>
-      <link>https://hylouis233.github.io/epic-site-pages/events/evt_de57b634ed36ad5b34de/</link>
-      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_de57b634ed36ad5b34de/</guid>
-      <pubDate>Sun, 13 Dec 2026 16:14:44 +0000</pubDate>
-      <description>&lt;p&gt;2026-12-12 · outbreaknewstoday.substack.com · 722 cases&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Measles&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;美国 / 威斯康星州&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-12-12&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-12&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;截至2026年12月11日共报告2388例确诊和 probable 病例,覆盖36个县;此次新增722例包含近期病例及既往漏报病例;4人死亡。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;ProMED / 暴发新闻今日(引述威斯康星州卫生服务部)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;100/100&lt;/li&gt;&lt;/ul&gt;&lt;ol class="report-links"&gt;&lt;li&gt;&lt;time&gt;2026-12-05&lt;/time&gt; &lt;a class="text-link" href="https://www.promedmail.org/?alert_id=8736450" target="_blank" rel="noopener noreferrer"&gt;ProMED ↗&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;time&gt;2026-12-12&lt;/time&gt; &lt;a class="text-link" href="https://outbreaknewstoday.substack.com/p/wisconsin-sees-measles-cases-balloon" target="_blank" rel="noopener noreferrer"&gt;暴发新闻今日(引述威斯康星州卫生服务部) ↗&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
-      <category>Measles</category>
-      <source url="https://outbreaknewstoday.substack.com/p/wisconsin-sees-measles-cases-balloon">ProMED / 暴发新闻今日(引述威斯康星州卫生服务部)</source>
-    </item>
-    <item>
-      <title>Mpox · SG · 2026-12-12</title>
-      <link>https://hylouis233.github.io/epic-site-pages/events/evt_96cc2a95191ba83c6206/</link>
-      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_96cc2a95191ba83c6206/</guid>
-      <pubDate>Sun, 13 Dec 2026 16:14:44 +0000</pubDate>
-      <description>&lt;p&gt;2026-12-12 · www.straitstimes.com · 76 cases · 2 hospitalizations&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Mpox&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;新加坡&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-11-29&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-12&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;2026年累计报告76例创新高,其中42例本地传播,11月29日至12月5日一周新增14例,2例住院治疗&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;海峡时报&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;92/100&lt;/li&gt;&lt;/ul&gt;</description>
-      <category>Mpox</category>
-      <source url="https://www.straitstimes.com/singapore/health/14-new-mpox-cases-in-singapore-in-a-week-pushing-infections-in-2026-to-record-high">海峡时报</source>
-    </item>
-    <item>
-      <title>Ebola virus disease · CD · 2026-12-12</title>
-      <link>https://hylouis233.github.io/epic-site-pages/events/evt_852f584b2bb809048113/</link>
-      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_852f584b2bb809048113/</guid>
-      <pubDate>Sun, 13 Dec 2026 16:14:44 +0000</pubDate>
-      <description>&lt;p&gt;2026-12-12 · m.fznews.com.cn · 6,495 deaths&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Ebola virus disease&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;刚果民主共和国&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-05-15&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-12&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;截至12月9日累计确诊13037例、死亡6495例,病死率49.8%;波及8个省的69个卫生区&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;福州新闻网&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;92/100&lt;/li&gt;&lt;/ul&gt;</description>
-      <category>Ebola virus disease</category>
-      <source url="https://m.fznews.com.cn/gngj/20261212/uJkw6V3xKU.shtml">福州新闻网</source>
-    </item>
-    <item>
-      <title>Dengue · PE · 2026-12-12</title>
-      <link>https://hylouis233.github.io/epic-site-pages/events/evt_48f496f12aefbbc6f89d/</link>
-      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_48f496f12aefbbc6f89d/</guid>
-      <pubDate>Sun, 13 Dec 2026 16:14:44 +0000</pubDate>
-      <description>&lt;p&gt;2026-12-12 · medicalxpress.com · 193 deaths&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Dengue&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;秘鲁&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-01-01&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-12&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;今年以来死亡193人,超过去年死亡数三倍&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;Medical Xpress&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;92/100&lt;/li&gt;&lt;/ul&gt;</description>
-      <category>Dengue</category>
-      <source url="https://medicalxpress.com/news/2026-12-peru-dengue-deaths-surge-el.html">Medical Xpress</source>
-    </item>
-    <item>
-      <title>Measles · US · 2026-12-10</title>
-      <link>https://hylouis233.github.io/epic-site-pages/events/evt_133262d9cdca0834fd82/</link>
-      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_133262d9cdca0834fd82/</guid>
-      <pubDate>Sun, 13 Dec 2026 16:14:44 +0000</pubDate>
-      <description>&lt;p&gt;2026-12-10 · www.mprnews.org · 245 cases&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Measles&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;美国 / 明尼苏达州&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-11-25&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-10&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;2026年以来明尼苏达州已报告245例麻疹病例;1名麻疹患者曾到访美国商城&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;MPR News&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;92/100&lt;/li&gt;&lt;/ul&gt;</description>
-      <category>Measles</category>
-      <source url="https://www.mprnews.org/story/2026/12/09/measles-exposure-confirmed-at-mall-of-america">MPR News</source>
-    </item>
-    <item>
-      <title>Multiple diseases · US · 2026-12-08</title>
-      <link>https://hylouis233.github.io/epic-site-pages/events/evt_f68e7b12f3166d37c337/</link>
-      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_f68e7b12f3166d37c337/</guid>
-      <pubDate>Sun, 13 Dec 2026 16:14:44 +0000</pubDate>
-      <description>&lt;p&gt;2026-12-08 · www.witn.com&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Multiple diseases&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;美国 / 北卡罗来纳州&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-12-08&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-08&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;本流行季共1937人因流感、COVID-19、RSV等病毒住院,其中28人死于流感&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;美国WITN电视台&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;92/100&lt;/li&gt;&lt;/ul&gt;</description>
-      <category>Multiple diseases</category>
-      <source url="https://www.witn.com/2026/12/08/preventing-respiratory-illnesses-ahead-holidays">美国WITN电视台</source>
-    </item>
-    <item>
-      <title>Avian influenza · BD · 2026-12-08</title>
-      <link>https://hylouis233.github.io/epic-site-pages/events/evt_fe04770d058327758f80/</link>
-      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_fe04770d058327758f80/</guid>
-      <pubDate>Sun, 13 Dec 2026 16:14:44 +0000</pubDate>
-      <description>&lt;p&gt;2026-12-08 · www.ecdc.europa.eu · 1 deaths&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Avian influenza&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;孟加拉国；柬埔寨；美国；中国&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-09-01&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-08&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;16例,其中1例死亡&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;欧洲疾病预防控制中心&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;100/100&lt;/li&gt;&lt;/ul&gt;</description>
-      <category>Avian influenza</category>
-      <source url="https://www.ecdc.europa.eu/en/publications-data/avian-influenza-overview-september-november-2026">欧洲疾病预防控制中心</source>
-    </item>
-    <item>
-      <title>Measles · CN · 2026-12-08</title>
-      <link>https://hylouis233.github.io/epic-site-pages/events/evt_b9d41a5e1c1c590eb1d1/</link>
-      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_b9d41a5e1c1c590eb1d1/</guid>
-      <pubDate>Sun, 13 Dec 2026 16:14:44 +0000</pubDate>
-      <description>&lt;p&gt;2026-12-08 · today.line.me · 1 cases&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Measles&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;中国 / 台湾&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-11-27&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-08&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;新增1例境外移入病例;今年累计12例(国内感染3例,境外移入9例)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;疾管署 / 台湾疾病管制署&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;92/100&lt;/li&gt;&lt;/ul&gt;&lt;ol class="report-links"&gt;&lt;li&gt;&lt;time&gt;2026-12-08&lt;/time&gt; &lt;a class="text-link" href="https://today.line.me/tw/v3/article/QwkgxWG" target="_blank" rel="noopener noreferrer"&gt;疾管署 ↗&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;time&gt;2026-12-08&lt;/time&gt; &lt;a class="text-link" href="https://www.cdc.gov.tw/Bulletin/Detail/H1wzmulr3Pfo7h1sg3i4bg?typeId=9" target="_blank" rel="noopener noreferrer"&gt;台湾疾病管制署 ↗&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
-      <category>Measles</category>
-      <source url="https://today.line.me/tw/v3/article/QwkgxWG">疾管署 / 台湾疾病管制署</source>
-    </item>
   </channel>
 </rss>
