@@ -1,15 +1,15 @@
 {
   "meta": {
-    "fetched_at": "2026-12-13T17:54:01.086308+08:00",
+    "fetched_at": "2026-12-15T18:05:48.699798+08:00",
     "base_url": "https://epietl.com",
     "dashboard_days": 60,
     "channel_count": 145,
-    "total_reports": 8409,
-    "complete_reports": 8409,
+    "total_reports": 8432,
+    "complete_reports": 8432,
     "pending_reports": 0,
     "failed_reports": 0,
     "reports_analyzed": 68,
-    "risk_generated_at": "2026-12-13T08:19:36",
+    "risk_generated_at": "2026-12-15T02:12:58",
     "health": {
       "status": "ok",
       "agent_ready": true,
@@ -140,14 +140,14 @@
         "top_pathogen": "Hantavirus"
       },
       {
-        "country": "Mexico",
+        "country": "Bangladesh",
         "score": 59,
         "level": "medium",
         "top_pathogen": "Measles morbillivirus"
       },
       {
-        "country": "Bangladesh",
-        "score": 58,
+        "country": "Mexico",
+        "score": 59,
         "level": "medium",
         "top_pathogen": "Measles morbillivirus"
       },
@@ -176,16 +176,16 @@
         "top_pathogen": "Plasmodium"
       },
       {
+        "country": "India",
+        "score": 46,
+        "level": "medium",
+        "top_pathogen": "Nipah virus"
+      },
+      {
         "country": "Nigeria",
         "score": 46,
         "level": "medium",
         "top_pathogen": "Corynebacterium diphtheriae"
-      },
-      {
-        "country": "Colombia",
-        "score": 45,
-        "level": "medium",
-        "top_pathogen": "Yellow fever virus"
       }
     ]
   },
@@ -278,6 +278,19 @@
       "source_url": "https://www.paho.org/en/documents/epidemiological-update-dengue-and-chikungunya-americas-region-20-october-2026"
     },
     {
+      "title": "Nipah virus outbreak in Telangana, India",
+      "severity": "high",
+      "category": "other",
+      "pathogen": "Nipah virus",
+      "summary": "Kemenkes (13 Dec 2026): 6 confirmed Nipah cases, 5 deaths in Telangana, India; first outbreak in state.",
+      "epi_week": "2026-W50",
+      "regions": [
+        "India"
+      ],
+      "source_org": "Kemenkes",
+      "source_url": "https://infeksiemerging.kemkes.go.id/spot-report/spot-report-kasus-konfirmasi-penyakit-virus-nipah-di-india"
+    },
+    {
       "title": "Andes virus outbreak on MV Hondius cruise ship",
       "severity": "high",
       "category": "vector_borne",
@@ -332,19 +345,6 @@
       "source_url": "https://www.paho.org/en/documents/epidemiological-alert-yellow-fever-americas-region-10-december-2026"
     },
     {
-      "title": "Suspected Nipah virus outbreak in Telangana, India",
-      "severity": "high",
-      "category": "other",
-      "pathogen": "Nipah virus",
-      "summary": "Indonesia Kemenkes (09 Dec 2026): 4 suspected Nipah cases in India, 2 deaths, 350 contacts under monitoring.",
-      "epi_week": "2026-W50",
-      "regions": [
-        "India"
-      ],
-      "source_org": "Indonesia Kemenkes",
-      "source_url": "https://infeksiemerging.kemkes.go.id/spot-report/suspek-penyakit-virus-nipah-di-india"
-    },
-    {
       "title": "Seasonal Influenza A (H1N1) Surge in China",
       "severity": "high",
       "category": "respiratory",
@@ -372,7 +372,7 @@
       "complete_reports": 703,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:28"
+      "last_sync": "2026-12-15T02:07:11"
     },
     {
       "id": "pk_nih_idsrs",
@@ -387,7 +387,7 @@
       "complete_reports": 406,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:43"
+      "last_sync": "2026-12-15T02:07:25"
     },
     {
       "id": "paho_alerts",
@@ -402,7 +402,7 @@
       "complete_reports": 364,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:37"
+      "last_sync": "2026-12-15T02:07:19"
     },
     {
       "id": "who_emro_respiratory",
@@ -413,11 +413,11 @@
       "language": "en",
       "base_url": "https://www.emro.who.int/health-topics/influenza/updates.html",
       "status": "active",
-      "total_reports": 327,
-      "complete_reports": 327,
+      "total_reports": 328,
+      "complete_reports": 328,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:08"
+      "last_sync": "2026-12-15T02:07:50"
     },
     {
       "id": "who_don",
@@ -432,7 +432,7 @@
       "complete_reports": 304,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:05"
+      "last_sync": "2026-12-15T02:07:48"
     },
     {
       "id": "uk_ukhsa_noids",
@@ -447,7 +447,7 @@
       "complete_reports": 257,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:02"
+      "last_sync": "2026-12-15T02:07:45"
     },
     {
       "id": "uk_ukhsa_flu",
@@ -462,7 +462,7 @@
       "complete_reports": 256,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:02"
+      "last_sync": "2026-12-15T02:07:44"
     },
     {
       "id": "africa_cdc_ebs",
@@ -477,7 +477,7 @@
       "complete_reports": 255,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:17"
+      "last_sync": "2026-12-15T02:07:00"
     },
     {
       "id": "lk_epid_weekly",
@@ -492,7 +492,7 @@
       "complete_reports": 224,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:34"
+      "last_sync": "2026-12-15T02:07:17"
     },
     {
       "id": "tw_cdc_surveillance_express",
@@ -507,7 +507,7 @@
       "complete_reports": 223,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:59"
+      "last_sync": "2026-12-15T02:07:41"
     },
     {
       "id": "tw_cdc_flu_express_zh",
@@ -522,7 +522,7 @@
       "complete_reports": 213,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:59"
+      "last_sync": "2026-12-15T02:07:41"
     },
     {
       "id": "tw_cdc_flu",
@@ -537,7 +537,7 @@
       "complete_reports": 213,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:58"
+      "last_sync": "2026-12-15T02:07:41"
     },
     {
       "id": "us_pmc_covid",
@@ -548,11 +548,11 @@
       "language": "en",
       "base_url": "https://www.pmc19.com/data/index.php",
       "status": "active",
-      "total_reports": 202,
-      "complete_reports": 202,
+      "total_reports": 213,
+      "complete_reports": 213,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:04"
+      "last_sync": "2026-12-15T02:07:46"
     },
     {
       "id": "es_isciii_flu",
@@ -567,7 +567,7 @@
       "complete_reports": 183,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:30"
+      "last_sync": "2026-12-15T02:07:12"
     },
     {
       "id": "who_emergency_sitrep",
@@ -578,11 +578,11 @@
       "language": "en",
       "base_url": "https://www.who.int/publications/m?meetingreporttypes=ce6cf3c6-43fc-49bf-9c4c-71bd965ee047",
       "status": "active",
-      "total_reports": 179,
-      "complete_reports": 179,
+      "total_reports": 182,
+      "complete_reports": 182,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:08"
+      "last_sync": "2026-12-15T02:07:50"
     },
     {
       "id": "br_svsa_respiratory",
@@ -597,7 +597,7 @@
       "complete_reports": 155,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:21"
+      "last_sync": "2026-12-15T02:07:04"
     },
     {
       "id": "cncdc_flu_weekly",
@@ -612,7 +612,7 @@
       "complete_reports": 153,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:21"
+      "last_sync": "2026-12-15T02:07:04"
     },
     {
       "id": "au_nsw_respiratory",
@@ -627,7 +627,7 @@
       "complete_reports": 141,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:19"
+      "last_sync": "2026-12-15T02:07:01"
     },
     {
       "id": "us_cdc_mmwr",
@@ -642,7 +642,7 @@
       "complete_reports": 118,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:03"
+      "last_sync": "2026-12-15T02:07:45"
     },
     {
       "id": "tw_cdc_covid",
@@ -657,7 +657,7 @@
       "complete_reports": 106,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:58"
+      "last_sync": "2026-12-15T02:07:40"
     },
     {
       "id": "who_afro_respiratory",
@@ -672,7 +672,7 @@
       "complete_reports": 102,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:05"
+      "last_sync": "2026-12-15T02:07:47"
     },
     {
       "id": "cncdc_arism",
@@ -687,7 +687,7 @@
       "complete_reports": 100,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:21"
+      "last_sync": "2026-12-15T02:07:04"
     },
     {
       "id": "za_nicd_respiratory",
@@ -702,7 +702,7 @@
       "complete_reports": 98,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:09"
+      "last_sync": "2026-12-15T02:07:52"
     },
     {
       "id": "in_idsp",
@@ -717,7 +717,7 @@
       "complete_reports": 93,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:32"
+      "last_sync": "2026-12-15T02:07:15"
     },
     {
       "id": "pa_minsa_boletin",
@@ -732,7 +732,7 @@
       "complete_reports": 90,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:35"
+      "last_sync": "2026-12-15T02:07:18"
     },
     {
       "id": "sg_moh_flu",
@@ -747,7 +747,7 @@
       "complete_reports": 86,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:58"
+      "last_sync": "2026-12-15T02:07:40"
     },
     {
       "id": "id_kemkes_infem",
@@ -758,11 +758,26 @@
       "language": "id",
       "base_url": "https://infeksiemerging.kemkes.go.id/",
       "status": "active",
-      "total_reports": 82,
-      "complete_reports": 82,
+      "total_reports": 84,
+      "complete_reports": 84,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:31"
+      "last_sync": "2026-12-15T02:07:13"
+    },
+    {
+      "id": "uk_phs_respiratory",
+      "name": "Scotland PHS – Viral respiratory diseases surveillance report",
+      "organization": "Public Health Scotland (PHS)",
+      "country_or_region": "United Kingdom (Scotland)",
+      "source_type": "report_collection",
+      "language": "en",
+      "base_url": "https://publichealthscotland.scot/publications/?q=viral+respiratory+diseases+in+scotland+surveillance+report",
+      "status": "active",
+      "total_reports": 77,
+      "complete_reports": 77,
+      "pending_reports": 0,
+      "failed_reports": 0,
+      "last_sync": "2026-12-15T02:07:42"
     },
     {
       "id": "who_searo_bulletin",
@@ -777,22 +792,7 @@
       "complete_reports": 75,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:08"
-    },
-    {
-      "id": "uk_phs_respiratory",
-      "name": "Scotland PHS – Viral respiratory diseases surveillance report",
-      "organization": "Public Health Scotland (PHS)",
-      "country_or_region": "United Kingdom (Scotland)",
-      "source_type": "report_collection",
-      "language": "en",
-      "base_url": "https://publichealthscotland.scot/publications/?q=viral+respiratory+diseases+in+scotland+surveillance+report",
-      "status": "active",
-      "total_reports": 75,
-      "complete_reports": 75,
-      "pending_reports": 0,
-      "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:59"
+      "last_sync": "2026-12-15T02:07:51"
     },
     {
       "id": "uk_outbreaks_under_monitoring",
@@ -807,7 +807,7 @@
       "complete_reports": 66,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:59"
+      "last_sync": "2026-12-15T02:07:41"
     },
     {
       "id": "py_dgvs_boletin",
@@ -822,7 +822,7 @@
       "complete_reports": 66,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:57"
+      "last_sync": "2026-12-15T02:07:39"
     },
     {
       "id": "kh_cdc_flu",
@@ -837,7 +837,7 @@
       "complete_reports": 63,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:33"
+      "last_sync": "2026-12-15T02:07:16"
     },
     {
       "id": "cncdc_covid19",
@@ -848,11 +848,11 @@
       "language": "zh",
       "base_url": "https://www.chinacdc.cn/jksj/xgbdyq/",
       "status": "active",
-      "total_reports": 62,
-      "complete_reports": 62,
+      "total_reports": 63,
+      "complete_reports": 63,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:21"
+      "last_sync": "2026-12-15T02:07:04"
     },
     {
       "id": "us_cdc_travel_notices",
@@ -867,7 +867,7 @@
       "complete_reports": 62,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:03"
+      "last_sync": "2026-12-15T02:07:45"
     },
     {
       "id": "br_ms_chikungunya",
@@ -882,7 +882,7 @@
       "complete_reports": 60,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:19"
+      "last_sync": "2026-12-15T02:07:02"
     },
     {
       "id": "de_rki_epidbull",
@@ -897,7 +897,7 @@
       "complete_reports": 60,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:23"
+      "last_sync": "2026-12-15T02:07:06"
     },
     {
       "id": "ke_who_sitrep",
@@ -912,7 +912,7 @@
       "complete_reports": 60,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:33"
+      "last_sync": "2026-12-15T02:07:16"
     },
     {
       "id": "kr_kdca_weekly",
@@ -927,7 +927,7 @@
       "complete_reports": 58,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:34"
+      "last_sync": "2026-12-15T02:07:16"
     },
     {
       "id": "bo_minsalud_epidemiologico_weekly",
@@ -942,7 +942,7 @@
       "complete_reports": 57,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:19"
+      "last_sync": "2026-12-15T02:07:02"
     },
     {
       "id": "ar_ben",
@@ -957,7 +957,7 @@
       "complete_reports": 55,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:18"
+      "last_sync": "2026-12-15T02:07:01"
     },
     {
       "id": "who_flu_weekly",
@@ -972,7 +972,7 @@
       "complete_reports": 54,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:08"
+      "last_sync": "2026-12-15T02:07:50"
     },
     {
       "id": "br_ms_influenza",
@@ -987,7 +987,7 @@
       "complete_reports": 53,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:20"
+      "last_sync": "2026-12-15T02:07:03"
     },
     {
       "id": "br_ms_srag",
@@ -1002,7 +1002,7 @@
       "complete_reports": 51,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:20"
+      "last_sync": "2026-12-15T02:07:03"
     },
     {
       "id": "cncdc_global_risk",
@@ -1017,7 +1017,7 @@
       "complete_reports": 50,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:21"
+      "last_sync": "2026-12-15T02:07:04"
     },
     {
       "id": "jp_jihs_idwr",
@@ -1032,7 +1032,7 @@
       "complete_reports": 49,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:33"
+      "last_sync": "2026-12-15T02:07:15"
     },
     {
       "id": "za_nicd_diphtheria",
@@ -1047,7 +1047,7 @@
       "complete_reports": 49,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:09"
+      "last_sync": "2026-12-15T02:07:51"
     },
     {
       "id": "br_ms_dengue",
@@ -1062,7 +1062,7 @@
       "complete_reports": 48,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:20"
+      "last_sync": "2026-12-15T02:07:03"
     },
     {
       "id": "hk_cedd_flu",
@@ -1077,7 +1077,7 @@
       "complete_reports": 48,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:31"
+      "last_sync": "2026-12-15T02:07:13"
     },
     {
       "id": "jp_mhlw_covid",
@@ -1092,7 +1092,7 @@
       "complete_reports": 48,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:33"
+      "last_sync": "2026-12-15T02:07:15"
     },
     {
       "id": "nz_phf_virology",
@@ -1107,7 +1107,22 @@
       "complete_reports": 47,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:35"
+      "last_sync": "2026-12-15T02:07:17"
+    },
+    {
+      "id": "wpro_dengue_weekly",
+      "name": "WHO WPRO – Dengue Situation Update",
+      "organization": "WHO Regional Office for the Western Pacific",
+      "country_or_region": "Western Pacific",
+      "source_type": "report_collection",
+      "language": "en",
+      "base_url": "https://www.who.int/westernpacific/publications/m",
+      "status": "active",
+      "total_reports": 46,
+      "complete_reports": 46,
+      "pending_reports": 0,
+      "failed_reports": 0,
+      "last_sync": "2026-12-15T02:07:51"
     },
     {
       "id": "br_ms_covid",
@@ -1122,22 +1137,7 @@
       "complete_reports": 45,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:20"
-    },
-    {
-      "id": "wpro_dengue_weekly",
-      "name": "WHO WPRO – Dengue Situation Update",
-      "organization": "WHO Regional Office for the Western Pacific",
-      "country_or_region": "Western Pacific",
-      "source_type": "report_collection",
-      "language": "en",
-      "base_url": "https://www.who.int/westernpacific/publications/m",
-      "status": "active",
-      "total_reports": 45,
-      "complete_reports": 45,
-      "pending_reports": 0,
-      "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:09"
+      "last_sync": "2026-12-15T02:07:02"
     },
     {
       "id": "de_rki_grippeweb",
@@ -1152,7 +1152,7 @@
       "complete_reports": 44,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:24"
+      "last_sync": "2026-12-15T02:07:06"
     },
     {
       "id": "uy_msp_boletin",
@@ -1167,7 +1167,7 @@
       "complete_reports": 44,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:04"
+      "last_sync": "2026-12-15T02:07:47"
     },
     {
       "id": "ec_gob_ec_brotes",
@@ -1182,7 +1182,7 @@
       "complete_reports": 43,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:24"
+      "last_sync": "2026-12-15T02:07:07"
     },
     {
       "id": "ec_gob_ec_vectoriales",
@@ -1197,7 +1197,7 @@
       "complete_reports": 42,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:25"
+      "last_sync": "2026-12-15T02:07:07"
     },
     {
       "id": "ss_who_idsr",
@@ -1212,7 +1212,7 @@
       "complete_reports": 42,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:58"
+      "last_sync": "2026-12-15T02:07:40"
     },
     {
       "id": "fr_spf_arboviroses",
@@ -1227,7 +1227,7 @@
       "complete_reports": 41,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:30"
+      "last_sync": "2026-12-15T02:07:12"
     },
     {
       "id": "id_kemkes_surveilans_infem",
@@ -1242,7 +1242,7 @@
       "complete_reports": 41,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:31"
+      "last_sync": "2026-12-15T02:07:14"
     },
     {
       "id": "paho_influenza_weekly",
@@ -1257,7 +1257,7 @@
       "complete_reports": 39,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:38"
+      "last_sync": "2026-12-15T02:07:20"
     },
     {
       "id": "who_wer",
@@ -1272,7 +1272,7 @@
       "complete_reports": 39,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:08"
+      "last_sync": "2026-12-15T02:07:51"
     },
     {
       "id": "jm_moh_weekly",
@@ -1287,7 +1287,7 @@
       "complete_reports": 37,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:33"
+      "last_sync": "2026-12-15T02:07:15"
     },
     {
       "id": "rs_batut_grip",
@@ -1302,7 +1302,7 @@
       "complete_reports": 35,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:57"
+      "last_sync": "2026-12-15T02:07:40"
     },
     {
       "id": "ecdc_respiratory_weekly",
@@ -1317,7 +1317,7 @@
       "complete_reports": 33,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:29"
+      "last_sync": "2026-12-15T02:07:11"
     },
     {
       "id": "gr_eody_wnv",
@@ -1332,7 +1332,7 @@
       "complete_reports": 32,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:30"
+      "last_sync": "2026-12-15T02:07:13"
     },
     {
       "id": "ie_hpsc_sari",
@@ -1347,7 +1347,7 @@
       "complete_reports": 31,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:32"
+      "last_sync": "2026-12-15T02:07:14"
     },
     {
       "id": "it_iss_covid",
@@ -1362,7 +1362,7 @@
       "complete_reports": 31,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:32"
+      "last_sync": "2026-12-15T02:07:15"
     },
     {
       "id": "dk_ssi_epinews",
@@ -1377,7 +1377,7 @@
       "complete_reports": 30,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:24"
+      "last_sync": "2026-12-15T02:07:06"
     },
     {
       "id": "co_ins_boletin",
@@ -1392,7 +1392,7 @@
       "complete_reports": 28,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:22"
+      "last_sync": "2026-12-15T02:07:05"
     },
     {
       "id": "reliefweb_disasters",
@@ -1407,7 +1407,22 @@
       "complete_reports": 28,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:57"
+      "last_sync": "2026-12-15T02:07:39"
+    },
+    {
+      "id": "np_edcd_weekly",
+      "name": "Nepal EDCD – Weekly Surveillance Bulletin",
+      "organization": "Epidemiology and Disease Control Division, Ministry of Health and Food Safety, Nepal",
+      "country_or_region": "Nepal",
+      "source_type": "report_collection",
+      "language": "en",
+      "base_url": "https://edcd.gov.np/",
+      "status": "active",
+      "total_reports": 28,
+      "complete_reports": 28,
+      "pending_reports": 0,
+      "failed_reports": 0,
+      "last_sync": "2026-12-15T02:07:17"
     },
     {
       "id": "cr_minsa_boletin",
@@ -1422,22 +1437,7 @@
       "complete_reports": 27,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:23"
-    },
-    {
-      "id": "np_edcd_weekly",
-      "name": "Nepal EDCD – Weekly Surveillance Bulletin",
-      "organization": "Epidemiology and Disease Control Division, Ministry of Health and Food Safety, Nepal",
-      "country_or_region": "Nepal",
-      "source_type": "report_collection",
-      "language": "en",
-      "base_url": "https://edcd.gov.np/",
-      "status": "active",
-      "total_reports": 27,
-      "complete_reports": 27,
-      "pending_reports": 0,
-      "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:35"
+      "last_sync": "2026-12-15T02:07:05"
     },
     {
       "id": "do_dige_pi_boletin",
@@ -1452,7 +1452,7 @@
       "complete_reports": 26,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:24"
+      "last_sync": "2026-12-15T02:07:07"
     },
     {
       "id": "paho_measles_biweekly",
@@ -1467,7 +1467,7 @@
       "complete_reports": 23,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:38"
+      "last_sync": "2026-12-15T02:07:20"
     },
     {
       "id": "at_meduni_vei",
@@ -1482,7 +1482,7 @@
       "complete_reports": 23,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:18"
+      "last_sync": "2026-12-15T02:07:01"
     },
     {
       "id": "pt_dgs_sazonal",
@@ -1497,7 +1497,7 @@
       "complete_reports": 23,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:56"
+      "last_sync": "2026-12-15T02:07:38"
     },
     {
       "id": "za_nicd_measles",
@@ -1512,7 +1512,7 @@
       "complete_reports": 23,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:09"
+      "last_sync": "2026-12-15T02:07:51"
     },
     {
       "id": "th_ddc_flu",
@@ -1527,7 +1527,7 @@
       "complete_reports": 23,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:58"
+      "last_sync": "2026-12-15T02:07:40"
     },
     {
       "id": "au_nndss_fortnightly",
@@ -1542,7 +1542,7 @@
       "complete_reports": 22,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:18"
+      "last_sync": "2026-12-15T02:07:01"
     },
     {
       "id": "cd_bvd_sitrep",
@@ -1557,7 +1557,7 @@
       "complete_reports": 22,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:21"
+      "last_sync": "2026-12-15T02:07:04"
     },
     {
       "id": "pl_nizp_epimeld",
@@ -1572,7 +1572,7 @@
       "complete_reports": 22,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:43"
+      "last_sync": "2026-12-15T02:07:26"
     },
     {
       "id": "ie_hpsc_irv_weekly",
@@ -1587,7 +1587,7 @@
       "complete_reports": 21,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:32"
+      "last_sync": "2026-12-15T02:07:14"
     },
     {
       "id": "ec_gob_ec_etas",
@@ -1602,7 +1602,7 @@
       "complete_reports": 20,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:24"
+      "last_sync": "2026-12-15T02:07:07"
     },
     {
       "id": "woah_asf",
@@ -1617,7 +1617,7 @@
       "complete_reports": 18,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:09"
+      "last_sync": "2026-12-15T02:07:51"
     },
     {
       "id": "woah_hpai",
@@ -1632,7 +1632,7 @@
       "complete_reports": 18,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:09"
+      "last_sync": "2026-12-15T02:07:51"
     },
     {
       "id": "il_moh_respiratory",
@@ -1647,7 +1647,7 @@
       "complete_reports": 17,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:32"
+      "last_sync": "2026-12-15T02:07:14"
     },
     {
       "id": "us_cdc_outbreaks",
@@ -1662,7 +1662,7 @@
       "complete_reports": 17,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:03"
+      "last_sync": "2026-12-15T02:07:45"
     },
     {
       "id": "paho_yellow_fever",
@@ -1677,7 +1677,7 @@
       "complete_reports": 16,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:38"
+      "last_sync": "2026-12-15T02:07:20"
     },
     {
       "id": "jp_jihs_measles",
@@ -1692,7 +1692,7 @@
       "complete_reports": 16,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:33"
+      "last_sync": "2026-12-15T02:07:15"
     },
     {
       "id": "pe_cdc_malaria",
@@ -1707,7 +1707,7 @@
       "complete_reports": 16,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:38"
+      "last_sync": "2026-12-15T02:07:20"
     },
     {
       "id": "pe_cdc_zika",
@@ -1722,7 +1722,7 @@
       "complete_reports": 16,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:38"
+      "last_sync": "2026-12-15T02:07:20"
     },
     {
       "id": "paho_dengue_weekly",
@@ -1737,7 +1737,7 @@
       "complete_reports": 15,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:37"
+      "last_sync": "2026-12-15T02:07:19"
     },
     {
       "id": "it_iss_wnv",
@@ -1752,7 +1752,7 @@
       "complete_reports": 15,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:33"
+      "last_sync": "2026-12-15T02:07:15"
     },
     {
       "id": "pe_cdc_iras",
@@ -1767,7 +1767,7 @@
       "complete_reports": 15,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:38"
+      "last_sync": "2026-12-15T02:07:20"
     },
     {
       "id": "ro_insp_respiratorii",
@@ -1782,7 +1782,7 @@
       "complete_reports": 15,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:57"
+      "last_sync": "2026-12-15T02:07:40"
     },
     {
       "id": "fr_spf_beh",
@@ -1797,7 +1797,7 @@
       "complete_reports": 14,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:30"
+      "last_sync": "2026-12-15T02:07:13"
     },
     {
       "id": "who_wpro_psss",
@@ -1812,7 +1812,7 @@
       "complete_reports": 14,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:08"
+      "last_sync": "2026-12-15T02:07:51"
     },
     {
       "id": "us_cdc_han",
@@ -1827,7 +1827,7 @@
       "complete_reports": 14,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:03"
+      "last_sync": "2026-12-15T02:07:45"
     },
     {
       "id": "gt_mspas_vectorial",
@@ -1842,7 +1842,7 @@
       "complete_reports": 13,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:30"
+      "last_sync": "2026-12-15T02:07:13"
     },
     {
       "id": "mx_dge_boletin",
@@ -1857,7 +1857,7 @@
       "complete_reports": 13,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:35"
+      "last_sync": "2026-12-15T02:07:17"
     },
     {
       "id": "kr_kdca_flu",
@@ -1872,7 +1872,7 @@
       "complete_reports": 13,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:33"
+      "last_sync": "2026-12-15T02:07:16"
     },
     {
       "id": "who_wpro_respiratory",
@@ -1887,7 +1887,7 @@
       "complete_reports": 13,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:09"
+      "last_sync": "2026-12-15T02:07:51"
     },
     {
       "id": "who_afro_outbreaks",
@@ -1902,7 +1902,7 @@
       "complete_reports": 12,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:04"
+      "last_sync": "2026-12-15T02:07:47"
     },
     {
       "id": "cz_szu_ari",
@@ -1917,7 +1917,22 @@
       "complete_reports": 12,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:23"
+      "last_sync": "2026-12-15T02:07:05"
+    },
+    {
+      "id": "pe_cdc_sala",
+      "name": "Peru CDC – Dengue sala situacional weekly",
+      "organization": "Centro Nacional de Epidemiología, Prevención y Control de Enfermedades (CDC Perú / DGE)",
+      "country_or_region": "Peru",
+      "source_type": "report_collection",
+      "language": "es",
+      "base_url": "https://www.dge.gob.pe/portalnuevo/sala-de-situacion/",
+      "status": "active",
+      "total_reports": 12,
+      "complete_reports": 12,
+      "pending_reports": 0,
+      "failed_reports": 0,
+      "last_sync": "2026-12-15T02:07:20"
     },
     {
       "id": "at_ages_radar",
@@ -1932,7 +1947,7 @@
       "complete_reports": 11,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:18"
+      "last_sync": "2026-12-15T02:07:01"
     },
     {
       "id": "gt_mspas_zoonotic",
@@ -1947,22 +1962,7 @@
       "complete_reports": 11,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:31"
-    },
-    {
-      "id": "pe_cdc_sala",
-      "name": "Peru CDC – Dengue sala situacional weekly",
-      "organization": "Centro Nacional de Epidemiología, Prevención y Control de Enfermedades (CDC Perú / DGE)",
-      "country_or_region": "Peru",
-      "source_type": "report_collection",
-      "language": "es",
-      "base_url": "https://www.dge.gob.pe/portalnuevo/sala-de-situacion/",
-      "status": "active",
-      "total_reports": 11,
-      "complete_reports": 11,
-      "pending_reports": 0,
-      "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:38"
+      "last_sync": "2026-12-15T02:07:13"
     },
     {
       "id": "se_fohm_respiratory",
@@ -1977,7 +1977,7 @@
       "complete_reports": 10,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:57"
+      "last_sync": "2026-12-15T02:07:40"
     },
     {
       "id": "who_covid_variants",
@@ -1992,7 +1992,7 @@
       "complete_reports": 7,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:05"
+      "last_sync": "2026-12-15T02:07:47"
     },
     {
       "id": "ng_ncdc_weekly",
@@ -2007,7 +2007,7 @@
       "complete_reports": 6,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:35"
+      "last_sync": "2026-12-15T02:07:17"
     },
     {
       "id": "gt_mspas_arbovirus",
@@ -2022,7 +2022,7 @@
       "complete_reports": 5,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:30"
+      "last_sync": "2026-12-15T02:07:13"
     },
     {
       "id": "gt_mspas_etas",
@@ -2037,7 +2037,7 @@
       "complete_reports": 5,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:30"
+      "last_sync": "2026-12-15T02:07:13"
     },
     {
       "id": "it_iss_respivirnet",
@@ -2052,7 +2052,7 @@
       "complete_reports": 4,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:33"
+      "last_sync": "2026-12-15T02:07:15"
     },
     {
       "id": "et_ephi_bulletin",
@@ -2067,7 +2067,7 @@
       "complete_reports": 3,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:30"
+      "last_sync": "2026-12-15T02:07:12"
     },
     {
       "id": "hr_hzjz_gripa",
@@ -2082,7 +2082,7 @@
       "complete_reports": 2,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:31"
+      "last_sync": "2026-12-15T02:07:13"
     },
     {
       "id": "ca_phac_covid",
@@ -2097,7 +2097,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:21"
+      "last_sync": "2026-12-15T02:07:04"
     },
     {
       "id": "ca_phac_flu",
@@ -2112,7 +2112,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:21"
+      "last_sync": "2026-12-15T02:07:04"
     },
     {
       "id": "ca_phac_rsv",
@@ -2127,7 +2127,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:21"
+      "last_sync": "2026-12-15T02:07:04"
     },
     {
       "id": "ca_phac_snapshot",
@@ -2142,7 +2142,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:21"
+      "last_sync": "2026-12-15T02:07:04"
     },
     {
       "id": "ca_phac_wastewater",
@@ -2157,7 +2157,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:21"
+      "last_sync": "2026-12-15T02:07:04"
     },
     {
       "id": "tw_nidss_covid",
@@ -2172,7 +2172,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:59"
+      "last_sync": "2026-12-15T02:07:41"
     },
     {
       "id": "tw_nidss_dengue",
@@ -2187,7 +2187,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:59"
+      "last_sync": "2026-12-15T02:07:41"
     },
     {
       "id": "tw_nidss_enterovirus",
@@ -2202,7 +2202,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:59"
+      "last_sync": "2026-12-15T02:07:41"
     },
     {
       "id": "tw_nidss_flu",
@@ -2217,7 +2217,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:59"
+      "last_sync": "2026-12-15T02:07:41"
     },
     {
       "id": "ecdc_dengue_monthly",
@@ -2232,7 +2232,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:29"
+      "last_sync": "2026-12-15T02:07:11"
     },
     {
       "id": "web_news",
@@ -2247,7 +2247,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:19:36"
+      "last_sync": "2026-12-15T02:12:58"
     },
     {
       "id": "who_covid_dashboard",
@@ -2262,7 +2262,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:05"
+      "last_sync": "2026-12-15T02:07:47"
     },
     {
       "id": "nl_rivm_weekly",
@@ -2277,7 +2277,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:35"
+      "last_sync": "2026-12-15T02:07:17"
     },
     {
       "id": "no_fhi_respiratory",
@@ -2292,7 +2292,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:35"
+      "last_sync": "2026-12-15T02:07:17"
     },
     {
       "id": "ch_bag_idd",
@@ -2307,7 +2307,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:09:21"
+      "last_sync": "2026-12-15T02:07:04"
     },
     {
       "id": "us_cdc_fluview",
@@ -2322,7 +2322,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:03"
+      "last_sync": "2026-12-15T02:07:45"
     },
     {
       "id": "us_cdc_measles",
@@ -2337,7 +2337,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:03"
+      "last_sync": "2026-12-15T02:07:45"
     },
     {
       "id": "us_cdc_nwss_covid",
@@ -2352,7 +2352,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:03"
+      "last_sync": "2026-12-15T02:07:45"
     },
     {
       "id": "us_cdc_nwss_variants",
@@ -2367,7 +2367,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:03"
+      "last_sync": "2026-12-15T02:07:45"
     },
     {
       "id": "us_cdc_respiratory",
@@ -2382,7 +2382,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:03"
+      "last_sync": "2026-12-15T02:07:45"
     },
     {
       "id": "us_hi_doh_flu",
@@ -2397,7 +2397,7 @@
       "complete_reports": 1,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-13T08:10:03"
+      "last_sync": "2026-12-15T02:07:45"
     },
     {
       "id": "au_cdc_publications",
@@ -2427,7 +2427,7 @@
       "complete_reports": 0,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-12T21:50:04"
+      "last_sync": "2026-12-14T16:37:09"
     },
     {
       "id": "hk_cdc_flu_data",
@@ -2442,7 +2442,7 @@
       "complete_reports": 0,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-12T21:50:06"
+      "last_sync": "2026-12-14T16:37:11"
     },
     {
       "id": "ecdc_erviss_positivity",
@@ -2457,7 +2457,7 @@
       "complete_reports": 0,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-12T21:47:41"
+      "last_sync": "2026-12-14T16:30:26"
     },
     {
       "id": "who_flunet_api",
@@ -2472,7 +2472,7 @@
       "complete_reports": 0,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-12T02:57:21"
+      "last_sync": "2026-12-14T02:40:16"
     },
     {
       "id": "who_dengue_api",
@@ -2487,7 +2487,7 @@
       "complete_reports": 0,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-12T02:58:28"
+      "last_sync": "2026-12-14T02:41:23"
     },
     {
       "id": "uk_ukhsa_dashboard_api",
@@ -2502,7 +2502,7 @@
       "complete_reports": 0,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-12T02:54:14"
+      "last_sync": "2026-12-14T02:36:43"
     },
     {
       "id": "us_cdc_nrevss_api",
@@ -2517,7 +2517,7 @@
       "complete_reports": 0,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-12T02:54:21"
+      "last_sync": "2026-12-13T08:10:30"
     },
     {
       "id": "us_delphi_epidata_v5",
@@ -2532,7 +2532,7 @@
       "complete_reports": 0,
       "pending_reports": 0,
       "failed_reports": 0,
-      "last_sync": "2026-12-12T02:54:58"
+      "last_sync": "2026-12-14T02:37:52"
     }
   ],
   "public_access": {
