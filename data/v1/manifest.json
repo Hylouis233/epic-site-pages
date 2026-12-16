@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "build_generated_at": "2026-12-15T21:52:29Z",
+  "build_generated_at": "2026-12-16T13:35:59Z",
   "data_as_of": "2026-12-15",
-  "last_successful_ingest_at": "2026-12-15T21:52:29Z",
+  "last_successful_ingest_at": "2026-12-16T13:35:59Z",
   "source_status": "healthy",
   "source_status_label": "正常",
   "source_status_label_en": "Healthy",
@@ -33,7 +33,7 @@
     "events.csv": "81d4c3d0efa48e0b38082573e566b18aa516371cb8e3a20bce8d9753c8fc7c3a",
     "events.geojson": "452d6fcac94bdbcce13422eb5b2860547f8a427ccfb470160921885399f78bcc",
     "schema.json": "c1e361ba8c0fa5ccaccb7f7eb2177bf3f582e54acb37718aee69df37e91a2a3a",
-    "quality-report.json": "0a40463411872de8a52862f918789ee7f716e7f756ec32b7abf8c004251ec1cb",
+    "quality-report.json": "33a043b47fafc61387b822eebdb1827c42ab418f8b392eaf05cecc5faf6be31a",
     "events.parquet": "4c9013c76635f2beda78e2626b2f3ba06330aedbb05750e4d9a59a02f8fe7ec5"
   },
   "license": {
