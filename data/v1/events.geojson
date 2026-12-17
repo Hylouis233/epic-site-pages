@@ -3,6 +3,102 @@
   "features": [
     {
       "type": "Feature",
+      "id": "evt_2007118f6dd8173638c4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5,
+          2.5
+        ]
+      },
+      "properties": {
+        "event_id": "evt_2007118f6dd8173638c4",
+        "published_at": "2026-12-16",
+        "disease_id": "dengue",
+        "disease_name_zh": "登革热",
+        "location": "马来西亚 / 吉隆坡",
+        "continent": "亚洲",
+        "source_org": "The Vibes",
+        "source_type": "other_open_source",
+        "source": "https://www.thevibes.com/articles/news/130818/dbkl-releases-2.6-million-wolbachia-mosquitoes-as-dengue-cases-surge",
+        "description_cn": "吉隆坡登革热病例达13527例(截至2026年11月28日,同比增110.5%)、死亡8例,市政厅于12月15日启动释放沃尔巴克氏体蚊控疫。",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_c23e1ce85a7fc02e00ee",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.8,
+          7.9
+        ]
+      },
+      "properties": {
+        "event_id": "evt_c23e1ce85a7fc02e00ee",
+        "published_at": "2026-12-16",
+        "disease_id": "dengue",
+        "disease_name_zh": "登革热",
+        "location": "斯里兰卡",
+        "continent": "亚洲",
+        "source_org": "Ada Derana",
+        "source_type": "other_open_source",
+        "source": "https://adaderana.lk/news/253421",
+        "description_cn": "斯里兰卡2026年登革热病例超12万例,死亡87例,较2025年翻倍。",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_e8ba9dc8c172f55b5162",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.4,
+          23.7
+        ]
+      },
+      "properties": {
+        "event_id": "evt_e8ba9dc8c172f55b5162",
+        "published_at": "2026-12-16",
+        "disease_id": "dengue",
+        "disease_name_zh": "登革热",
+        "location": "孟加拉国",
+        "continent": "亚洲",
+        "source_org": "bdnews24",
+        "source_type": "news_media",
+        "source": "https://bdnews24.com/health/3jahvhshh2",
+        "description_cn": "孟加拉国24小时内新增1例登革热死亡和585例住院病例,累计死亡554例。",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_547030109ddce7b83872",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0,
+          23.7
+        ]
+      },
+      "properties": {
+        "event_id": "evt_547030109ddce7b83872",
+        "published_at": "2026-12-16",
+        "disease_id": "unclassified-77a27040",
+        "disease_name_zh": "屈公病",
+        "location": "中国 / 台湾",
+        "continent": "亚洲",
+        "source_org": "台湾疾病管制署 / Pinnews",
+        "source_type": "news_media",
+        "source": "https://pinnews.com.tw/archives/165792",
+        "description_cn": "台湾新增1例自菲律宾境外移入屈公病,今年累计15例均境外移入。",
+        "data_quality_score": 80
+      }
+    },
+    {
+      "type": "Feature",
       "id": "evt_e954303af526a148c54a",
       "geometry": {
         "type": "Point",
@@ -27,26 +123,26 @@
     },
     {
       "type": "Feature",
-      "id": "evt_aaafe574347ad27ee9e4",
+      "id": "evt_be1f8cea63ea1d6f0007",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          121.0,
-          23.7
+          113.5,
+          22.2
         ]
       },
       "properties": {
-        "event_id": "evt_aaafe574347ad27ee9e4",
+        "event_id": "evt_be1f8cea63ea1d6f0007",
         "published_at": "2026-12-15",
-        "disease_id": "unclassified-77a27040",
-        "disease_name_zh": "屈公病",
-        "location": "中国 / 台湾",
+        "disease_id": "influenza",
+        "disease_name_zh": "流行性感冒",
+        "location": "中国 / 澳门",
         "continent": "亚洲",
-        "source_org": "台湾疾病管制署",
-        "source_type": "official_health_authority",
-        "source": "https://www.cdc.gov.tw/Bulletin/Detail/qrSSmuiqCb73d_qxysSfBw?typeId=9",
-        "description_cn": "台湾新增1例自菲律宾境外移入屈公病病例,已完成防治工作。",
-        "data_quality_score": 88
+        "source_org": "澳门特别行政区政府卫生局",
+        "source_type": "official_government_site",
+        "source": "https://www.gov.mo/zh-hant/news/1289149",
+        "description_cn": "澳门5所学校及托儿所共36人出现流感样症状,部分检出甲型流感阳性。",
+        "data_quality_score": 100
       }
     },
     {
@@ -186,7 +282,7 @@
         "disease_name_zh": "猴痘",
         "location": "加拿大 / 安大略省 / 多伦多市",
         "continent": "北美洲",
-        "source_org": "央视新闻 / 客家新闻网 / Medscape",
+        "source_org": "Medscape",
         "source_type": "other_open_source",
         "source": "https://www.medscape.com/viewarticle/torontos-mpox-outbreak-what-do-clinicians-need-know-2026a1001cdp",
         "description_cn": "多伦多宣布猴痘疫情暴发,9月以来确诊113例,6人住院,呼吁完成两剂疫苗接种。",
@@ -843,54 +939,6 @@
     },
     {
       "type": "Feature",
-      "id": "evt_de950658489cf6ebe293",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_de950658489cf6ebe293",
-        "published_at": "2026-12-09",
-        "disease_id": "measles",
-        "disease_name_zh": "麻疹",
-        "location": "中国 / 台湾",
-        "continent": "亚洲",
-        "source_org": "疾管署 / 健康医疗网",
-        "source_type": "news_media",
-        "source": "https://health.ftvnews.com.tw/news/detail/2026C09W0448",
-        "description_cn": "台湾疾管署通报1例自越南移入麻疹病例,匡列120名接触者监测。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_9280368ce4360aec5f61",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.774,
-          12.8797
-        ]
-      },
-      "properties": {
-        "event_id": "evt_9280368ce4360aec5f61",
-        "published_at": "2026-12-09",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "菲律宾 / Cagayan de Oro City",
-        "continent": "亚洲",
-        "source_org": "INQUIRER.net",
-        "source_type": "news_media",
-        "source": "https://newsinfo.inquirer.net/2354787/cagayan-de-oro-logs-1241-dengue-cases-since-january-up-13",
-        "description_cn": "卡加延德奥罗市今年登革热病例1241例,死亡至少3人,同比增13%。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
       "id": "evt_bac411d95fa6706c4196",
       "geometry": {
         "type": "Point",
@@ -911,222 +959,6 @@
         "source": "https://www.gov.mo/zh-hant/news/1288179",
         "description_cn": "澳门通报1例本地猴痘病例,外地雇员因高风险性行为感染,已住院治疗。",
         "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_e879488c0f83b717211f",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          107.8,
-          16.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_e879488c0f83b717211f",
-        "published_at": "2026-12-09",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "越南 / 多乐省",
-        "continent": "亚洲",
-        "source_org": "越南政府门户网站",
-        "source_type": "other_open_source",
-        "source": "https://www.vietnam.vn/zh-cn/sot-xuat-huyet-dien-bien-phuc-tap-dak-lak-yeu-cau-cac-xa-phuong-vao-cuoc-quyet-liet",
-        "description_cn": "越南多乐省登革热疫情严重,累计14853例4死",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_5d6fc07139b780ca96e4",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          90.4,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_5d6fc07139b780ca96e4",
-        "published_at": "2026-12-09",
-        "disease_id": "mpox",
-        "disease_name_zh": "猴痘",
-        "location": "孟加拉国 / 达卡",
-        "continent": "亚洲",
-        "source_org": "ProMED",
-        "source_type": "promed",
-        "source": "https://www.promedmail.org/?alert_id=8736482",
-        "description_cn": "一名近期从沙特阿拉伯返回达卡者确诊猴痘,已隔离治疗",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_25f6b3f7bae589c2b39c",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_25f6b3f7bae589c2b39c",
-        "published_at": "2026-12-09",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "中国 / 台湾 / 高雄市 / 鼓山区；中国 / 台湾 / 高雄市 / 小港区；中国 / 台湾 / 高雄市 / 前镇区",
-        "continent": "亚洲",
-        "source_org": "SETN",
-        "source_type": "other_open_source",
-        "source": "https://health.setn.com/news/1952160",
-        "description_cn": "台湾登革热累计282例,含32例本土;高雄鼓山群聚12例,小港群聚监测中。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_f68e7b12f3166d37c337",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.0,
-          38.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_f68e7b12f3166d37c337",
-        "published_at": "2026-12-08",
-        "disease_id": "multiple-diseases",
-        "disease_name_zh": "多病种通报",
-        "location": "美国 / 北卡罗来纳州",
-        "continent": "北美洲",
-        "source_org": "美国WITN电视台",
-        "source_type": "other_open_source",
-        "source": "https://www.witn.com/2026/12/08/preventing-respiratory-illnesses-ahead-holidays",
-        "description_cn": "北卡州呼吸道病毒活动上升,本季1937人住院,其中流感死亡28人",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_087a01f12de52077904b",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.0,
-          -32.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_087a01f12de52077904b",
-        "published_at": "2026-12-08",
-        "disease_id": "ebola-virus-disease",
-        "disease_name_zh": "埃博拉",
-        "location": "澳大利亚 / 新南威尔士州 / 西米德生物隔离设施",
-        "continent": "大洋洲",
-        "source_org": "墨尔本生活资讯",
-        "source_type": "other_open_source",
-        "source": "https://www.yeeyi.com/news/details/3305885",
-        "description_cn": "新州一名从刚果返回居民被列为埃博拉疑似病例,已送设施检测,社区风险低。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_fe04770d058327758f80",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          90.4,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_fe04770d058327758f80",
-        "published_at": "2026-12-08",
-        "disease_id": "avian-influenza",
-        "disease_name_zh": "禽流感",
-        "location": "孟加拉国；柬埔寨；美国；中国",
-        "continent": "亚洲",
-        "source_org": "欧洲疾病预防控制中心",
-        "source_type": "official_health_authority",
-        "source": "https://www.ecdc.europa.eu/en/publications-data/avian-influenza-overview-september-november-2026",
-        "description_cn": "2026年9月至11月四国报告16例人感染禽流感,其中1例死亡。",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_7842309a37a0e144eea0",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.5,
-          22.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_7842309a37a0e144eea0",
-        "published_at": "2026-12-08",
-        "disease_id": "influenza",
-        "disease_name_zh": "流行性感冒",
-        "location": "中国 / 澳门 / 仁伯爵综合医院；中国 / 澳门 / 氹仔 / 澳门大学附属应用学校",
-        "continent": "亚洲",
-        "source_org": "澳门特别行政区政府卫生局",
-        "source_type": "official_government_site",
-        "source": "https://www.gov.mo/zh-hant/news/1288027",
-        "description_cn": "澳门报告1例甲流死亡病例;一学校另发生5人流感样聚集,2人甲流阳性",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_8783356f6ca36dfecfa5",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          105.0,
-          35.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_8783356f6ca36dfecfa5",
-        "published_at": "2026-12-08",
-        "disease_id": "multiple-notifiable-diseases",
-        "disease_name_zh": "多种法定传染病",
-        "location": "中国 / 宁夏回族自治区",
-        "continent": "亚洲",
-        "source_org": "宁夏回族自治区卫生健康委员会",
-        "source_type": "official_health_authority",
-        "source": "https://wsjkw.nx.gov.cn/xwzx_279/tzgg/202612/t20261208_5429458.html",
-        "description_cn": "宁夏11月报告法定传染病8534例,死亡2例。",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_0458c05bf1725e83daa0",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.5,
-          22.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_0458c05bf1725e83daa0",
-        "published_at": "2026-12-08",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "中国 / 澳门",
-        "continent": "亚洲",
-        "source_org": "澳门电台",
-        "source_type": "other_open_source",
-        "source": "https://www2.tdm.com.mo/zh-hant/news-detail/1265124?category=all&isvideo=false",
-        "description_cn": "澳门接获内地通报1例曾访澳登革热确诊病例,将在风险区灭蚊防控。",
-        "data_quality_score": 92
       }
     }
   ]

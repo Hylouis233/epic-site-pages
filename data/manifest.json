@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "build_generated_at": "2026-12-16T13:35:59Z",
-  "data_as_of": "2026-12-15",
-  "last_successful_ingest_at": "2026-12-16T13:35:59Z",
+  "build_generated_at": "2026-12-17T08:37:30Z",
+  "data_as_of": "2026-12-16",
+  "last_successful_ingest_at": "2026-12-17T08:37:30Z",
   "source_status": "healthy",
   "source_status_label": "正常",
   "source_status_label_en": "Healthy",
@@ -11,13 +11,13 @@
   "staleness_hours": 0,
   "stale_after_hours": 72,
   "warnings": [],
-  "record_count": 49,
-  "event_count": 49,
-  "signal_count": 49,
-  "source_count": 49,
-  "source_link_count": 61,
-  "disease_count": 16,
-  "continent_count": 6,
+  "record_count": 42,
+  "event_count": 42,
+  "signal_count": 42,
+  "source_count": 42,
+  "source_link_count": 51,
+  "disease_count": 15,
+  "continent_count": 5,
   "formats": {
     "json": "records.json",
     "ndjson": "events.ndjson",
@@ -28,13 +28,13 @@
     "parquet": "events.parquet"
   },
   "checksums_sha256": {
-    "records.json": "e06627ac12dfe6d6e1a06aae296496f377fe4cebad2a8b7970371a4ec306a8b0",
-    "events.ndjson": "81a6ac7684cafdc9a49bea37506c424e8f3556e0504821393bcbf1cf321b38c5",
-    "events.csv": "81d4c3d0efa48e0b38082573e566b18aa516371cb8e3a20bce8d9753c8fc7c3a",
-    "events.geojson": "452d6fcac94bdbcce13422eb5b2860547f8a427ccfb470160921885399f78bcc",
+    "records.json": "6eb7958f660d0d04f55db56d840cdf97e48e5aa5241f630aace9f2f5b02f6dfd",
+    "events.ndjson": "2a9d36fd9362d4e4e91a34019f6324c61d49587dbfceb95de84be43bde787e69",
+    "events.csv": "705fc362d0bed3649080552bb5a9a7848d1a1c3c93b606306c67ccb38a41877a",
+    "events.geojson": "03aa80f2b9ff3274c0bbd784efad9e0ecf53acc752c4cf45ab1ca3f6b14c79c2",
     "schema.json": "c1e361ba8c0fa5ccaccb7f7eb2177bf3f582e54acb37718aee69df37e91a2a3a",
-    "quality-report.json": "33a043b47fafc61387b822eebdb1827c42ab418f8b392eaf05cecc5faf6be31a",
-    "events.parquet": "4c9013c76635f2beda78e2626b2f3ba06330aedbb05750e4d9a59a02f8fe7ec5"
+    "quality-report.json": "952403e487a5eb11f5497a38348e753f4b79a4b2ff3fcce6b2ef08b62e646cb8",
+    "events.parquet": "a78ad5cfbe400f5e0b0ac532fcd69ed041d53faeda19e97d3819185e9c1a97b3"
   },
   "license": {
     "repository": "proprietary-source-available",
@@ -44,7 +44,7 @@
   "quality_gate": {
     "passed": true,
     "ingest_accepted": true,
-    "accepted_record_count": 49,
+    "accepted_record_count": 42,
     "quarantined_record_count": 0
   }
 }
