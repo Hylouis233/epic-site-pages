@@ -5,62 +5,89 @@
     <link>https://hylouis233.github.io/epic-site-pages/</link>
     <description>Public-source infectious-disease event records first observed or updated in the current daily window.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:37:30 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:30:32 +0800</lastBuildDate>
     <generator>EPIC Public Pages Builder</generator>
     <ttl>1440</ttl>
+    <item>
+      <title>Unclassified · CN · 2026-12-17</title>
+      <link>https://hylouis233.github.io/epic-site-pages/events/evt_83c0894de708b8f26c27/</link>
+      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_83c0894de708b8f26c27/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:32 +0000</pubDate>
+      <description>&lt;p&gt;2026-12-17 · health.ettoday.net · 3 cases&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Unclassified&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;中国 / 台湾 / 台中市&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-12-11&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-17&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;本土首例,1例确诊住院;今年累计3例(1本土2境外)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;ettoday健康 / CTWANT / 台湾疾病管制署 / YAM / ETtoday健康云 / 台湾疾管署 / TVBS / 疾管署 / 自由时报&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;80/100&lt;/li&gt;&lt;/ul&gt;&lt;ol class="report-links"&gt;&lt;li&gt;&lt;time&gt;2026-12-17&lt;/time&gt; &lt;a class="text-link" href="https://health.ettoday.net/news/3290387" target="_blank" rel="noopener noreferrer"&gt;ettoday健康 ↗&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;time&gt;2026-12-17&lt;/time&gt; &lt;a class="text-link" href="https://health.ettoday.net/news/3290466" target="_blank" rel="noopener noreferrer"&gt;ETtoday健康云 ↗&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;time&gt;2026-12-17&lt;/time&gt; &lt;a class="text-link" href="https://n.yam.com/Article/20261217542194" target="_blank" rel="noopener noreferrer"&gt;YAM ↗&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;time&gt;2026-12-17&lt;/time&gt; &lt;a class="text-link" href="https://news.tvbs.com.tw/health/4066631" target="_blank" rel="noopener noreferrer"&gt;TVBS ↗&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;time&gt;2026-12-17&lt;/time&gt; &lt;a class="text-link" href="https://today.line.me/tw/v3/article/1DzX5Yp" target="_blank" rel="noopener noreferrer"&gt;疾管署 ↗&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;time&gt;2026-12-17&lt;/time&gt; &lt;a class="text-link" href="https://today.line.me/tw/v3/article/2DJeYGO" target="_blank" rel="noopener noreferrer"&gt;台湾疾管署 ↗&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;time&gt;2026-12-17&lt;/time&gt; &lt;a class="text-link" href="https://today.line.me/tw/v3/article/eLzG7BK" target="_blank" rel="noopener noreferrer"&gt;自由时报 ↗&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;time&gt;2026-12-17&lt;/time&gt; &lt;a class="text-link" href="https://today.line.me/tw/v3/article/qo3yOm9" target="_blank" rel="noopener noreferrer"&gt;CTWANT ↗&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;time&gt;2026-12-17&lt;/time&gt; &lt;a class="text-link" href="https://www.cdc.gov.tw/Bulletin/Detail/HOlgj8OO50A99G3pEYXDJQ?typeId=9" target="_blank" rel="noopener noreferrer"&gt;台湾疾病管制署 ↗&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
+      <category>Unclassified</category>
+      <source url="https://health.ettoday.net/news/3290387">ettoday健康 / CTWANT / 台湾疾病管制署 / YAM / ETtoday健康云 / 台湾疾管署 / TVBS / 疾管署 / 自由时报</source>
+    </item>
+    <item>
+      <title>Dengue · PH · 2026-12-17</title>
+      <link>https://hylouis233.github.io/epic-site-pages/events/evt_aba2d093f90cc5d2f8ab/</link>
+      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_aba2d093f90cc5d2f8ab/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:32 +0000</pubDate>
+      <description>&lt;p&gt;2026-12-17 · radar.ph · 10,157 cases&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Dengue&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;菲律宾 / 东萨马省&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-12-17&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-17&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;东萨马省1128例;北棉兰老今年累计10157例、49人死亡&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;菲律宾新闻社(PNA) / Radar&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;92/100&lt;/li&gt;&lt;/ul&gt;&lt;ol class="report-links"&gt;&lt;li&gt;&lt;time&gt;2026-12-15&lt;/time&gt; &lt;a class="text-link" href="https://www.pna.gov.ph/article/7-eastern-samar-towns-tagged-as-dengue-hotspots-due-to-rising-cases" target="_blank" rel="noopener noreferrer"&gt;菲律宾新闻社(PNA) ↗&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;time&gt;2026-12-17&lt;/time&gt; &lt;a class="text-link" href="https://radar.ph/dengue-outbreaks-persist-in-parts-of-ph-despite-regional-decline" target="_blank" rel="noopener noreferrer"&gt;Radar ↗&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
+      <category>Dengue</category>
+      <source url="https://radar.ph/dengue-outbreaks-persist-in-parts-of-ph-despite-regional-decline">菲律宾新闻社(PNA) / Radar</source>
+    </item>
+    <item>
+      <title>Unclassified · CU · 2026-12-16</title>
+      <link>https://hylouis233.github.io/epic-site-pages/events/evt_cc72b8bda0da9805c9bf/</link>
+      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_cc72b8bda0da9805c9bf/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:32 +0000</pubDate>
+      <description>&lt;p&gt;2026-12-16 · cubanosporelmundo.com · 51,217 cases · 46 deaths&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Unclassified&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;古巴&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-12-10&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-16&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;未披露具体病例数;2025年疫情中古巴报告疑似病例51,217例、死亡46例&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;Cubanos por el Mundo&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;68/100&lt;/li&gt;&lt;/ul&gt;</description>
+      <category>Unclassified</category>
+      <source url="https://cubanosporelmundo.com/en/chikungunya-in-cuba-us-health-alert">Cubanos por el Mundo</source>
+    </item>
     <item>
       <title>Dengue · MY · 2026-12-16</title>
       <link>https://hylouis233.github.io/epic-site-pages/events/evt_2007118f6dd8173638c4/</link>
       <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_2007118f6dd8173638c4/</guid>
-      <pubDate>Thu, 17 Dec 2026 08:37:30 +0000</pubDate>
-      <description>&lt;p&gt;2026-12-16 · www.thevibes.com · 8 cases · 8 deaths&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Dengue&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;马来西亚 / 吉隆坡&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-12-15&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-16&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;吉隆坡登革热病例13527例(同比增110.5%),死亡8例&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;The Vibes&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;92/100&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 08:30:32 +0000</pubDate>
+      <description>&lt;p&gt;2026-12-16 · www.thevibes.com · 8 cases · 8 deaths&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Dengue&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;马来西亚 / 吉隆坡&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-12-16&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-16&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;吉隆坡登革热病例13527例(同比增110.5%),死亡8例&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;The Vibes&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;92/100&lt;/li&gt;&lt;/ul&gt;</description>
       <category>Dengue</category>
       <source url="https://www.thevibes.com/articles/news/130818/dbkl-releases-2.6-million-wolbachia-mosquitoes-as-dengue-cases-surge">The Vibes</source>
     </item>
     <item>
-      <title>Dengue · LK · 2026-12-16</title>
-      <link>https://hylouis233.github.io/epic-site-pages/events/evt_c23e1ce85a7fc02e00ee/</link>
-      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_c23e1ce85a7fc02e00ee/</guid>
-      <pubDate>Thu, 17 Dec 2026 08:37:30 +0000</pubDate>
-      <description>&lt;p&gt;2026-12-16 · adaderana.lk · 120,425 cases · 87 deaths&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Dengue&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;斯里兰卡&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-01-01&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-16&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;2026年累计120425例,死亡87例;12月前15天新增5557例&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;Ada Derana&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;92/100&lt;/li&gt;&lt;/ul&gt;</description>
-      <category>Dengue</category>
-      <source url="https://adaderana.lk/news/253421">Ada Derana</source>
+      <title>Enterovirus infection · CN · 2026-12-16</title>
+      <link>https://hylouis233.github.io/epic-site-pages/events/evt_1e2f5d6f1ffc6a61a9d9/</link>
+      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_1e2f5d6f1ffc6a61a9d9/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:32 +0000</pubDate>
+      <description>&lt;p&gt;2026-12-16 · www.gov.mo&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Enterovirus infection&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;中国 / 澳门 / 莲峰普济学校&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-12-13&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-16&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;3名女学生感染,病情较轻,无重症&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;澳门特别行政区政府卫生局&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;100/100&lt;/li&gt;&lt;/ul&gt;</description>
+      <category>Enterovirus infection</category>
+      <source url="https://www.gov.mo/zh-hant/news/1289591">澳门特别行政区政府卫生局</source>
     </item>
     <item>
-      <title>Dengue · BD · 2026-12-16</title>
-      <link>https://hylouis233.github.io/epic-site-pages/events/evt_e8ba9dc8c172f55b5162/</link>
-      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_e8ba9dc8c172f55b5162/</guid>
-      <pubDate>Thu, 17 Dec 2026 08:37:30 +0000</pubDate>
-      <description>&lt;p&gt;2026-12-16 · bdnews24.com · 1 cases · 1 deaths · 585 hospitalizations&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Dengue&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;孟加拉国&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-12-15&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-16&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;过去24小时新增1例死亡、585例住院;今年累计死亡554例,累计住院192125例&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;bdnews24&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;92/100&lt;/li&gt;&lt;/ul&gt;</description>
-      <category>Dengue</category>
-      <source url="https://bdnews24.com/health/3jahvhshh2">bdnews24</source>
+      <title>Influenza · CN · 2026-12-16</title>
+      <link>https://hylouis233.github.io/epic-site-pages/events/evt_aec3dee69be0b1dc465b/</link>
+      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_aec3dee69be0b1dc465b/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:32 +0000</pubDate>
+      <description>&lt;p&gt;2026-12-16 · www.gov.mo&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Influenza&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;中国 / 澳门 / 劳校中学附属小学；中国 / 澳门 / 教业中学；中国 / 澳门 / 庇道学校；中国 / 澳门 / 莲峰普济学校；中国 / 澳门 / 圣公会中学（澳门）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-12-12&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-16&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;5宗群集性感染共36名患者,14人病毒检测阳性,1人住院&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;澳门特别行政区政府卫生局&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;100/100&lt;/li&gt;&lt;/ul&gt;</description>
+      <category>Influenza</category>
+      <source url="https://www.gov.mo/zh-hant/news/1289587">澳门特别行政区政府卫生局</source>
     </item>
     <item>
       <title>Unclassified · CN · 2026-12-16</title>
-      <link>https://hylouis233.github.io/epic-site-pages/events/evt_547030109ddce7b83872/</link>
-      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_547030109ddce7b83872/</guid>
-      <pubDate>Thu, 17 Dec 2026 08:37:30 +0000</pubDate>
-      <description>&lt;p&gt;2026-12-16 · pinnews.com.tw · 1 cases&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Unclassified&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;中国 / 台湾&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-12-15&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-16&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;新增1例境外移入病例;今年累计15例,均为境外移入&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;台湾疾病管制署 / Pinnews&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;80/100&lt;/li&gt;&lt;/ul&gt;&lt;ol class="report-links"&gt;&lt;li&gt;&lt;time&gt;2026-12-15&lt;/time&gt; &lt;a class="text-link" href="https://www.cdc.gov.tw/Bulletin/Detail/qrSSmuiqCb73d_qxysSfBw?typeId=9" target="_blank" rel="noopener noreferrer"&gt;台湾疾病管制署 ↗&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;time&gt;2026-12-16&lt;/time&gt; &lt;a class="text-link" href="https://pinnews.com.tw/archives/165792" target="_blank" rel="noopener noreferrer"&gt;Pinnews ↗&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
+      <link>https://hylouis233.github.io/epic-site-pages/events/evt_7876d8e977464228e361/</link>
+      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_7876d8e977464228e361/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:32 +0000</pubDate>
+      <description>&lt;p&gt;2026-12-16 · www.gov.mo&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Unclassified&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;中国 / 澳门 / 利玛窦中学附属小学暨幼稚园&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-12-14&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-16&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;13名学生患病,无重症&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;澳门特区政府卫生局&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;88/100&lt;/li&gt;&lt;/ul&gt;</description>
       <category>Unclassified</category>
-      <source url="https://pinnews.com.tw/archives/165792">台湾疾病管制署 / Pinnews</source>
+      <source url="https://www.gov.mo/zh-hant/news/1289595">澳门特区政府卫生局</source>
     </item>
     <item>
-      <title>Influenza · CN · 2026-12-15</title>
-      <link>https://hylouis233.github.io/epic-site-pages/events/evt_be1f8cea63ea1d6f0007/</link>
-      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_be1f8cea63ea1d6f0007/</guid>
-      <pubDate>Thu, 17 Dec 2026 08:37:30 +0000</pubDate>
-      <description>&lt;p&gt;2026-12-15 · www.gov.mo&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Influenza&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;中国 / 澳门&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-12-12&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-15&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;5宗群集性感染,共36名患者,其中甲型流感阳性6人、呼吸道合胞病毒阳性1人&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;澳门特别行政区政府卫生局&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;100/100&lt;/li&gt;&lt;/ul&gt;</description>
-      <category>Influenza</category>
-      <source url="https://www.gov.mo/zh-hant/news/1289149">澳门特别行政区政府卫生局</source>
+      <title>Unclassified · CN · 2026-12-16</title>
+      <link>https://hylouis233.github.io/epic-site-pages/events/evt_6c3cf12a696e7f0f19e8/</link>
+      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_6c3cf12a696e7f0f19e8/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:32 +0000</pubDate>
+      <description>&lt;p&gt;2026-12-16 · jkj.jl.gov.cn&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Unclassified&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;中国 / 吉林省&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-11-01&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-16&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;2026年11月全省报告法定传染病25345例,其中乙类2852例、丙类22493例&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;吉林省疾病预防控制局&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;88/100&lt;/li&gt;&lt;/ul&gt;</description>
+      <category>Unclassified</category>
+      <source url="https://jkj.jl.gov.cn/ztzl/yqtb/202612/t20261216_3695480.html">吉林省疾病预防控制局</source>
     </item>
     <item>
-      <title>Mpox · CA · 2026-12-14</title>
-      <link>https://hylouis233.github.io/epic-site-pages/events/evt_dc9437c73c7c77194396/</link>
-      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_dc9437c73c7c77194396/</guid>
-      <pubDate>Thu, 17 Dec 2026 08:37:30 +0000</pubDate>
-      <description>&lt;p&gt;2026-12-14 · www.medscape.com · 113 cases · 6 hospitalizations&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Mpox&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;加拿大 / 安大略省 / 多伦多市&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-12-14&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-14&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;确诊病例113例,其中6例住院,无死亡&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;Medscape&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;92/100&lt;/li&gt;&lt;/ul&gt;</description>
-      <category>Mpox</category>
-      <source url="https://www.medscape.com/viewarticle/torontos-mpox-outbreak-what-do-clinicians-need-know-2026a1001cdp">Medscape</source>
+      <title>Nipah virus infection · IN · 2026-12-11</title>
+      <link>https://hylouis233.github.io/epic-site-pages/events/evt_3372047e22be61ce28a9/</link>
+      <guid isPermaLink="true">https://hylouis233.github.io/epic-site-pages/events/evt_3372047e22be61ce28a9/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:32 +0000</pubDate>
+      <description>&lt;p&gt;2026-12-11 · today.line.me · 6 cases · 5 deaths&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Disease: &lt;/strong&gt;Nipah virus infection&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location (source language): &lt;/strong&gt;印度 / 泰伦加纳邦&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Event date: &lt;/strong&gt;2026-12-09&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publication date: &lt;/strong&gt;2026-12-11&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scale (source language): &lt;/strong&gt;累计6例确定病例,其中5例死亡(病死率83.3%),692人接受居家或医院隔离&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Source organization: &lt;/strong&gt;台湾疾病管制署 / NOWNEWS今日新闻 / 中央社&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Data quality: &lt;/strong&gt;92/100&lt;/li&gt;&lt;/ul&gt;&lt;ol class="report-links"&gt;&lt;li&gt;&lt;time&gt;2026-12-10&lt;/time&gt; &lt;a class="text-link" href="https://today.line.me/tw/v3/article/7NrPRwm" target="_blank" rel="noopener noreferrer"&gt;NOWNEWS今日新闻 ↗&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;time&gt;2026-12-10&lt;/time&gt; &lt;a class="text-link" href="https://today.line.me/tw/v3/article/j790GMD" target="_blank" rel="noopener noreferrer"&gt;台湾疾病管制署 ↗&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;time&gt;2026-12-11&lt;/time&gt; &lt;a class="text-link" href="https://today.line.me/tw/v3/article/yzOqkkB" target="_blank" rel="noopener noreferrer"&gt;中央社 ↗&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
+      <category>Nipah virus infection</category>
+      <source url="https://today.line.me/tw/v3/article/yzOqkkB">台湾疾病管制署 / NOWNEWS今日新闻 / 中央社</source>
     </item>
   </channel>
 </rss>

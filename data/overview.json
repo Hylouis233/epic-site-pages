@@ -1,19 +1,22 @@
 {
-  "total_records": 42,
-  "disease_count": 15,
+  "total_records": 38,
+  "disease_count": 18,
   "continent_count": 5,
-  "latest_date": "2026-12-16",
+  "latest_date": "2026-12-17",
   "filter_options": {
     "diseases": [
+      "兹卡病毒感染症",
       "军团菌病",
       "呼吸道传染病",
       "埃博拉",
+      "基孔肯雅热",
       "多病种通报",
       "多种呼吸道病原体",
       "多种法定传染病",
       "尼帕病毒感染",
       "屈公病",
       "法定传染病",
+      "法定传染病监测",
       "流行性感冒",
       "猴痘",
       "病毒性胃肠炎",
@@ -30,9 +33,9 @@
     ]
   },
   "schema_version": "1.0.0",
-  "build_generated_at": "2026-12-17T08:37:30Z",
-  "data_as_of": "2026-12-16",
-  "last_successful_ingest_at": "2026-12-17T08:37:30Z",
+  "build_generated_at": "2026-12-18T08:30:32Z",
+  "data_as_of": "2026-12-17",
+  "last_successful_ingest_at": "2026-12-18T08:30:32Z",
   "source_status": "healthy",
   "source_status_label": "正常",
   "source_status_label_en": "Healthy",
@@ -41,5 +44,5 @@
   "staleness_hours": 0,
   "stale_after_hours": 72,
   "warnings": [],
-  "last_modified": "2026-12-16"
+  "last_modified": "2026-12-17"
 }
