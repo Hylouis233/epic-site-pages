@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "build_generated_at": "2026-12-18T08:30:32Z",
-  "data_as_of": "2026-12-17",
-  "last_successful_ingest_at": "2026-12-18T08:30:32Z",
+  "build_generated_at": "2026-12-19T08:09:27Z",
+  "data_as_of": "2026-12-18",
+  "last_successful_ingest_at": "2026-12-19T08:09:27Z",
   "source_status": "healthy",
   "source_status_label": "正常",
   "source_status_label_en": "Healthy",
@@ -15,8 +15,8 @@
   "event_count": 38,
   "signal_count": 38,
   "source_count": 38,
-  "source_link_count": 53,
-  "disease_count": 18,
+  "source_link_count": 54,
+  "disease_count": 19,
   "continent_count": 5,
   "formats": {
     "json": "records.json",
@@ -28,13 +28,13 @@
     "parquet": "events.parquet"
   },
   "checksums_sha256": {
-    "records.json": "1361fa4bcdf0e5621f305f8a90a3cb01863d63df3178a06ef49488cb561714d7",
-    "events.ndjson": "7fb7d379d57d7f2a4d32cea465d771f00be4fe6eccbcbabefc56d2c96a709499",
-    "events.csv": "180a36fc3660d96681b2fcad326d7792dd3809a4a673c585576a9c2c55ca9387",
-    "events.geojson": "51cea2b4fe44eb0ec6a45b0fa472526d5e1b2999d782416e5b4033c47aa5ef17",
+    "records.json": "9269dfdfe2243916eb5066cb2ba9da73839ba1c4be7e1837f795ae961b352451",
+    "events.ndjson": "08510202849f773e24aed5138a0d26a64c594eff70adccb1484dd82bab6ed36a",
+    "events.csv": "565de6b96a294b50b22c34679f4f4890d12dc9943eaba0ed3c122eaf611b8c31",
+    "events.geojson": "0b8a4a9d9844ae824fcb5fcf327464a97ad9412743d823d2da28983d0a282518",
     "schema.json": "c1e361ba8c0fa5ccaccb7f7eb2177bf3f582e54acb37718aee69df37e91a2a3a",
-    "quality-report.json": "01c150701daa06e342eca588c2e398de8aadbb7b20731c72065bb7f947a41f29",
-    "events.parquet": "67ed7d8848ba687b5599c616186a1a900585b54332801b5a7b3b9cf334f5a50d"
+    "quality-report.json": "390279c844270d2ddd2d7fc4cca41cbf07a86add7c98f0a94a0fdd971ac1318b",
+    "events.parquet": "1ec2b240268c957e5bb1abd47d24bfbee6df200aff2eeea6935ed5227d0c4308"
   },
   "license": {
     "repository": "proprietary-source-available",

@@ -10,7 +10,7 @@
     {
       "id": "record_count_change",
       "status": "pass",
-      "value": 0.905,
+      "value": 1.0,
       "threshold": ">= 0.5"
     },
     {
@@ -34,7 +34,7 @@
     {
       "id": "coordinates",
       "status": "pass",
-      "value": 0.947,
+      "value": 0.921,
       "threshold": ">= 0.9 preferred"
     },
     {

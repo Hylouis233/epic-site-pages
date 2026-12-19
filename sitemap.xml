@@ -2,22 +2,47 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://hylouis233.github.io/epic-site-pages/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://hylouis233.github.io/epic-site-pages/methodology.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://hylouis233.github.io/epic-site-pages/limitations.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://hylouis233.github.io/epic-site-pages/events/evt_83c0894de708b8f26c27/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <loc>https://hylouis233.github.io/epic-site-pages/events/evt_89f8627a3bbb90118a35/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hylouis233.github.io/epic-site-pages/events/evt_b25442a3f1701e5f1cf4/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hylouis233.github.io/epic-site-pages/events/evt_9d15fbc262a84344fec0/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hylouis233.github.io/epic-site-pages/events/evt_517849d87afb52b7baca/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hylouis233.github.io/epic-site-pages/events/evt_22228d0838a8ab8a1265/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hylouis233.github.io/epic-site-pages/events/evt_b3284ef09e70828b5e1a/</loc>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -71,6 +96,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://hylouis233.github.io/epic-site-pages/events/evt_9747ad3c95ca2791880b/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://hylouis233.github.io/epic-site-pages/events/evt_be1f8cea63ea1d6f0007/</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
@@ -97,11 +127,6 @@
   </url>
   <url>
     <loc>https://hylouis233.github.io/epic-site-pages/events/evt_24cf4743d6a3de5c860f/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://hylouis233.github.io/epic-site-pages/events/evt_aa84fe2ded320b1164e7/</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
@@ -161,16 +186,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://hylouis233.github.io/epic-site-pages/events/evt_d1d2ee0039908a6e2cc2/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://hylouis233.github.io/epic-site-pages/events/evt_3372047e22be61ce28a9/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://hylouis233.github.io/epic-site-pages/events/evt_559bedb15bab82e10048/</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
@@ -181,11 +196,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://hylouis233.github.io/epic-site-pages/events/evt_d0b97e9a94de92f74c38/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://hylouis233.github.io/epic-site-pages/events/evt_12096f69a36ea43f93ce/</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
@@ -193,16 +203,6 @@
   <url>
     <loc>https://hylouis233.github.io/epic-site-pages/events/evt_cb0576d09174a0f51b55/</loc>
     <lastmod>2026-12-15</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://hylouis233.github.io/epic-site-pages/events/evt_133262d9cdca0834fd82/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://hylouis233.github.io/epic-site-pages/events/evt_ac08855a088493f705ab/</loc>
-    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
