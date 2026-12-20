@@ -3,6 +3,102 @@
   "features": [
     {
       "type": "Feature",
+      "id": "evt_b1f0ac5ae5a18b25ae75",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.0,
+          35.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_b1f0ac5ae5a18b25ae75",
+        "published_at": "2026-12-19",
+        "disease_id": "unclassified-cbc43eb3",
+        "disease_name_zh": "中东呼吸综合征（MERS）",
+        "location": "中国 / 新疆维吾尔自治区 / 乌鲁木齐市",
+        "continent": "亚洲",
+        "source_org": "台湾疾病管制署",
+        "source_type": "official_health_authority",
+        "source": "https://www.cdc.gov.tw/Bulletin/Detail/0aoXWw0V8DihGy5YzTwF0w?typeId=9",
+        "description_cn": "新疆乌鲁木齐新增3例MERS确诊病例,其中1例死亡",
+        "data_quality_score": 88
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_4d410314031ee79bd9ad",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.0,
+          15.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_4d410314031ee79bd9ad",
+        "published_at": "2026-12-19",
+        "disease_id": "dengue",
+        "disease_name_zh": "登革热",
+        "location": "泰国",
+        "continent": "亚洲",
+        "source_org": "Khaosod English",
+        "source_type": "other_open_source",
+        "source": "https://www.khaosodenglish.com/news/2026/12/19/thailand-dengue-cases-exceed-41500-10-provinces-report-highest-rates",
+        "description_cn": "泰国2026年截至12月9日报告41,515例登革热病例和56例死亡",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_5d5f556b72a2fbc5dd0e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.0,
+          38.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_5d5f556b72a2fbc5dd0e",
+        "published_at": "2026-12-19",
+        "disease_id": "multiple-diseases",
+        "disease_name_zh": "多病种通报",
+        "location": "美国",
+        "continent": "北美洲",
+        "source_org": "Yahoo News",
+        "source_type": "news_media",
+        "source": "https://www.yahoo.com/news/us/articles/ohio-texas-among-states-facing-110208765.html",
+        "description_cn": "美国流感、新冠和呼吸道合胞病毒活动增加,流感住院人数上升",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_19aa4b6ddbba00e98e76",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0,
+          51.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_19aa4b6ddbba00e98e76",
+        "published_at": "2026-12-18",
+        "disease_id": "mpox",
+        "disease_name_zh": "猴痘",
+        "location": "德国 / 汉堡州；德国 / 石勒苏益格-荷尔斯泰因州",
+        "continent": "欧洲",
+        "source_org": "世界卫生组织",
+        "source_type": "international_organization",
+        "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+        "description_cn": "德国出现Ia分支猴痘聚集性传播,共5例关联病例",
+        "data_quality_score": 100
+      }
+    },
+    {
+      "type": "Feature",
       "id": "evt_89f8627a3bbb90118a35",
       "geometry": {
         "type": "Point",
@@ -27,6 +123,30 @@
     },
     {
       "type": "Feature",
+      "id": "evt_12096f69a36ea43f93ce",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.0,
+          60.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_12096f69a36ea43f93ce",
+        "published_at": "2026-12-18",
+        "disease_id": "multiple-diseases",
+        "disease_name_zh": "多病种通报",
+        "location": "加拿大",
+        "continent": "北美洲",
+        "source_org": "加拿大公共卫生署",
+        "source_type": "official_government_site",
+        "source": "https://health-infobase.canada.ca/respiratory-virus-surveillance",
+        "description_cn": "加拿大多种呼吸道病毒活跃,流感、COVID-19阳性率上升",
+        "data_quality_score": 100
+      }
+    },
+    {
+      "type": "Feature",
       "id": "evt_b25442a3f1701e5f1cf4",
       "geometry": {
         "type": "Point",
@@ -47,6 +167,30 @@
         "source": "https://www.dtnext.in/news/tamilnadu/over-40000-dengue-cases-tn-govt-moves-to-fast-track-vaccine-efficacy-study",
         "description_cn": "泰米尔纳德邦近三个月报告约2万例登革热,死亡15例,拟开展疫苗效果研究。",
         "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_b3284ef09e70828b5e1a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.0,
+          12.6
+        ]
+      },
+      "properties": {
+        "event_id": "evt_b3284ef09e70828b5e1a",
+        "published_at": "2026-12-18",
+        "disease_id": "mpox",
+        "disease_name_zh": "猴痘",
+        "location": "柬埔寨",
+        "continent": "亚洲",
+        "source_org": "ProMED",
+        "source_type": "promed",
+        "source": "https://www.promedmail.org/?alert_id=8736617",
+        "description_cn": "柬埔寨确诊一例输入性猴痘病例,系两年来第二例,卫生部提醒公众防范。",
+        "data_quality_score": 100
       }
     },
     {
@@ -99,26 +243,74 @@
     },
     {
       "type": "Feature",
-      "id": "evt_b3284ef09e70828b5e1a",
+      "id": "evt_01392807e5d5bd1fbec2",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          105.0,
-          12.6
+          107.8,
+          16.2
         ]
       },
       "properties": {
-        "event_id": "evt_b3284ef09e70828b5e1a",
+        "event_id": "evt_01392807e5d5bd1fbec2",
+        "published_at": "2026-12-18",
+        "disease_id": "dengue",
+        "disease_name_zh": "登革热",
+        "location": "越南 / 平定省 / 怀仁北坊",
+        "continent": "亚洲",
+        "source_org": "vietnam.vn",
+        "source_type": "other_open_source",
+        "source": "https://www.vietnam.vn/zh-cn/sot-xuat-huyet-gia-tang-ghi-nhan-4-o-dich-o-hoai-nhon-bac",
+        "description_cn": "越南怀仁北坊登革热病例快速增加,已发现4处疫情暴发",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_e395d70753581053dbec",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.5,
+          22.2
+        ]
+      },
+      "properties": {
+        "event_id": "evt_e395d70753581053dbec",
+        "published_at": "2026-12-18",
+        "disease_id": "influenza",
+        "disease_name_zh": "流行性感冒",
+        "location": "中国 / 澳门 / 马揸度博士大马路妇联学校；中国 / 澳门 / 高士德大马路培正中学",
+        "continent": "亚洲",
+        "source_org": "gov.mo",
+        "source_type": "official_government_site",
+        "source": "https://www.gov.mo/zh-hant/news/1290366",
+        "description_cn": "澳门两所学校出现流感样疾病群集感染,共16人患病,其中6人甲型流感病毒阳性。",
+        "data_quality_score": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_e50600f646bf584735c4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -55.0,
+          -10.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_e50600f646bf584735c4",
         "published_at": "2026-12-17",
         "disease_id": "mpox",
         "disease_name_zh": "猴痘",
-        "location": "柬埔寨",
-        "continent": "亚洲",
-        "source_org": "ProMED",
-        "source_type": "promed",
-        "source": "https://www.promedmail.org/?alert_id=8736617",
-        "description_cn": "柬埔寨确诊一例输入性猴痘病例,系两年来第二例,卫生部提醒公众防范。",
-        "data_quality_score": 100
+        "location": "巴西 / 圣保罗州；巴西 / 里约热内卢州",
+        "continent": "南美洲",
+        "source_org": "路透社",
+        "source_type": "other_open_source",
+        "source": "https://www.straitstimes.com/world/europe/brazilian-directors-death-at-30-puts-mpox-outbreak-in-spotlight?ref=latest",
+        "description_cn": "巴西M痘病例激增,已确认多例死亡,圣保罗和里约热内卢州最为严重",
+        "data_quality_score": 92
       }
     },
     {
@@ -142,6 +334,30 @@
         "source_type": "other_open_source",
         "source": "https://radar.ph/dengue-outbreaks-persist-in-parts-of-ph-despite-regional-decline",
         "description_cn": "菲律宾东萨马省登革热升至1128例,7个城镇被列为热点区",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_2137d4a950d5fce3ac04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.0,
+          38.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_2137d4a950d5fce3ac04",
+        "published_at": "2026-12-17",
+        "disease_id": "covid-19",
+        "disease_name_zh": "新型冠状病毒感染",
+        "location": "美国 / 纽约州",
+        "continent": "北美洲",
+        "source_org": "INKL",
+        "source_type": "other_open_source",
+        "source": "https://www.inkl.com/news/new-york-covid-19-cases-run-85-above-last-year-as-flu-tops-20-000-a-week-heading-into-christmas",
+        "description_cn": "纽约州新冠病例同比激增,流感病例及住院同步上升",
         "data_quality_score": 92
       }
     },
@@ -354,7 +570,7 @@
         "disease_name_zh": "登革热",
         "location": "秘鲁",
         "continent": "南美洲",
-        "source_org": "Medical Xpress / France24 / Nature World News",
+        "source_org": "France24 / Nature World News",
         "source_type": "news_media",
         "source": "https://www.natureworldnews.com/articles/74490/20261215/peru-declares-nationwide-health-emergency-el-nino-fuels-dengue-surge.htm",
         "description_cn": "秘鲁因厄尔尼诺致登革热激增,报告15.4万例193死,宣布全国90天卫生紧急状态。",
@@ -627,78 +843,6 @@
     },
     {
       "type": "Feature",
-      "id": "evt_96cc2a95191ba83c6206",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.8,
-          1.4
-        ]
-      },
-      "properties": {
-        "event_id": "evt_96cc2a95191ba83c6206",
-        "published_at": "2026-12-12",
-        "disease_id": "mpox",
-        "disease_name_zh": "猴痘",
-        "location": "新加坡",
-        "continent": "亚洲",
-        "source_org": "海峡时报",
-        "source_type": "other_open_source",
-        "source": "https://www.straitstimes.com/singapore/health/14-new-mpox-cases-in-singapore-in-a-week-pushing-infections-in-2026-to-record-high",
-        "description_cn": "新加坡2026年猴痘达76例创新高,一周新增14例,2人住院。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_de57b634ed36ad5b34de",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.0,
-          38.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_de57b634ed36ad5b34de",
-        "published_at": "2026-12-12",
-        "disease_id": "measles",
-        "disease_name_zh": "麻疹",
-        "location": "美国 / 威斯康星州",
-        "continent": "北美洲",
-        "source_org": "暴发新闻今日(引述威斯康星州卫生服务部)",
-        "source_type": "news_media",
-        "source": "https://outbreaknewstoday.substack.com/p/wisconsin-sees-measles-cases-balloon",
-        "description_cn": "威斯康星州麻疹暴发累计2388例,分布在36个县,4人死亡。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_852f584b2bb809048113",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          23.7,
-          -2.9
-        ]
-      },
-      "properties": {
-        "event_id": "evt_852f584b2bb809048113",
-        "published_at": "2026-12-12",
-        "disease_id": "ebola-virus-disease",
-        "disease_name_zh": "埃博拉",
-        "location": "刚果民主共和国",
-        "continent": "非洲",
-        "source_org": "福州新闻网",
-        "source_type": "news_media",
-        "source": "https://m.fznews.com.cn/gngj/20261212/uJkw6V3xKU.shtml",
-        "description_cn": "刚果(金)本轮埃博拉疫情累计确诊13037例、死亡6495例,波及8个省69个卫生区。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
       "id": "evt_3749f032bff5c866f880",
       "geometry": {
         "type": "Point",
@@ -742,102 +886,6 @@
         "source_type": "official_health_authority",
         "source": "https://www.chinacdc.cn/jksj/jksj01/202612/t20261212_1843566.html",
         "description_cn": "2026年12月12日 中国发生多种法定传染病相关疫情,共报告发病2241137例,死亡2269人",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_559bedb15bab82e10048",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          105.0,
-          35.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_559bedb15bab82e10048",
-        "published_at": "2026-12-11",
-        "disease_id": "notifiable-diseases-group",
-        "disease_name_zh": "法定传染病",
-        "location": "中国",
-        "continent": "亚洲",
-        "source_org": "天津市疾病预防控制中心",
-        "source_type": "official_health_authority",
-        "source": "https://www.cdctj.com.cn/system/2026/12/11/030205131.shtml",
-        "description_cn": "中国2026年11月报告法定传染病2241137例、死亡2269人",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_f3286c691ed2fe4f169f",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          77.0,
-          20.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_f3286c691ed2fe4f169f",
-        "published_at": "2026-12-11",
-        "disease_id": "nipah-virus-infection",
-        "disease_name_zh": "尼帕病毒感染",
-        "location": "印度 / 特伦甘纳邦 / 贾格蒂亚尔县；印度 / 特伦甘纳邦 / 卡因纳加尔县",
-        "continent": "亚洲",
-        "source_org": "澳门特别行政区政府卫生局",
-        "source_type": "official_government_site",
-        "source": "https://www.gov.mo/zh-hant/news/1288514",
-        "description_cn": "印度特伦甘纳邦出现尼帕病毒感染群组,6例确诊、5人死亡。",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_12096f69a36ea43f93ce",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -95.0,
-          60.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_12096f69a36ea43f93ce",
-        "published_at": "2026-12-11",
-        "disease_id": "multiple-diseases",
-        "disease_name_zh": "多病种通报",
-        "location": "加拿大",
-        "continent": "北美洲",
-        "source_org": "Canada",
-        "source_type": "official_government_site",
-        "source": "https://health-infobase.canada.ca/respiratory-virus-surveillance",
-        "description_cn": "加拿大多种呼吸道病毒活动上升,住院率升至每10万人5.6例",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_cb0576d09174a0f51b55",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.5,
-          22.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_cb0576d09174a0f51b55",
-        "published_at": "2026-12-11",
-        "disease_id": "influenza",
-        "disease_name_zh": "流行性感冒",
-        "location": "中国 / 澳门",
-        "continent": "亚洲",
-        "source_org": "gov.mo",
-        "source_type": "official_government_site",
-        "source": "https://www.gov.mo/zh-hant/news/1288521",
-        "description_cn": "澳门报告6宗学校流感样疾病群集,34人患病,15人甲流阳性",
         "data_quality_score": 100
       }
     }
