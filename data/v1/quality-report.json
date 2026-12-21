@@ -4,13 +4,13 @@
     {
       "id": "upstream_nonzero",
       "status": "pass",
-      "value": 41,
+      "value": 46,
       "threshold": "> 0"
     },
     {
       "id": "record_count_change",
       "status": "pass",
-      "value": 1.079,
+      "value": 1.122,
       "threshold": ">= 0.5"
     },
     {
@@ -33,8 +33,8 @@
     },
     {
       "id": "coordinates",
-      "status": "pass",
-      "value": 0.902,
+      "status": "warning",
+      "value": 0.891,
       "threshold": ">= 0.9 preferred"
     },
     {
@@ -44,8 +44,8 @@
       "threshold": "0 after normalization"
     }
   ],
-  "upstream_record_count": 41,
-  "accepted_record_count": 41,
+  "upstream_record_count": 46,
+  "accepted_record_count": 46,
   "quarantined_record_count": 0,
   "quarantined": []
 }

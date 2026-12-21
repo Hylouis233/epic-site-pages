@@ -3,6 +3,174 @@
   "features": [
     {
       "type": "Feature",
+      "id": "evt_0b101839abf19c2380c6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0,
+          23.7
+        ]
+      },
+      "properties": {
+        "event_id": "evt_0b101839abf19c2380c6",
+        "published_at": "2026-12-20",
+        "disease_id": "unclassified-de083878",
+        "disease_name_zh": "兹卡病毒感染症",
+        "location": "中国 / 台湾 / 台中市 / 大里区",
+        "continent": "亚洲",
+        "source_org": "ettoday健康 / CTWANT / 台湾疾病管制署 / YAM / ETtoday健康云 / 台湾疾管署 / TVBS / 疾管署 / 自由时报 / 台湾卫生福利部疾病管制署 / 健康医疗网 / LINE",
+        "source_type": "news_media",
+        "source": "https://www.healthnews.com.tw/article/70741",
+        "description_cn": "疾管署于2026年12月17日公布台湾首例本土兹卡病毒感染症确定病例,台中市60多岁男性于12月11日发病,目前已住院治疗并启动社区防疫。",
+        "data_quality_score": 80
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_a777f8d6a2a13e344c25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0,
+          20.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_a777f8d6a2a13e344c25",
+        "published_at": "2026-12-20",
+        "disease_id": "nipah-virus-infection",
+        "disease_name_zh": "尼帕病毒感染",
+        "location": "印度 / 特伦甘纳邦",
+        "continent": "亚洲",
+        "source_org": "世界卫生组织(WHO)",
+        "source_type": "other_open_source",
+        "source": "https://www.ndtv.com/health/all-7-cases-exhibited-neurological-symptoms-who-on-nipah-outbreak-in-telangana-12489518",
+        "description_cn": "印度特伦甘纳邦贾格蒂亚尔县与卡里姆讷格尔县报告尼帕病毒疫情,WHO于2026年12月19日通报7例实验室确诊病例,其中5例死亡。",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_7ea0f2dbd77fdca0082d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.0,
+          35.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_7ea0f2dbd77fdca0082d",
+        "published_at": "2026-12-20",
+        "disease_id": "unclassified-50474ba0",
+        "disease_name_zh": "中东呼吸症候群冠状病毒感染症（MERS）",
+        "location": "中国 / 新疆 / 乌鲁木齐市",
+        "continent": "亚洲",
+        "source_org": "品传媒生活中心、疾病管制署、乌鲁木齐市疾病预防控制中心",
+        "source_type": "news_media",
+        "source": "https://pinnews.com.tw/archives/171613",
+        "description_cn": "新疆乌鲁木齐报告3例MERS病例,其中1例死亡,感染来源及流行病学关联尚未厘清。",
+        "data_quality_score": 80
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_fdec96ee43898ac913c3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.0,
+          35.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_fdec96ee43898ac913c3",
+        "published_at": "2026-12-20",
+        "disease_id": "covid-19",
+        "disease_name_zh": "新型冠状病毒感染",
+        "location": "中国 / 黑龙江省",
+        "continent": "亚洲",
+        "source_org": "黑龙江省疾病预防控制局",
+        "source_type": "other_open_source",
+        "source": "https://www.thepaper.cn/newsDetail_forward_34746705",
+        "description_cn": "黑龙江报告11月法定传染病36132例、死亡44人",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_42656dc377f1dfd70695",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.0,
+          35.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_42656dc377f1dfd70695",
+        "published_at": "2026-12-20",
+        "disease_id": "unclassified-50474ba0",
+        "disease_name_zh": "中东呼吸症候群冠状病毒感染症（MERS）",
+        "location": "中国 / 新疆维吾尔自治区 / 乌鲁木齐市",
+        "continent": "亚洲",
+        "source_org": "Shotnews",
+        "source_type": "news_media",
+        "source": "https://www.shotnews.tw/news/0950f154dffa4",
+        "description_cn": "内容为2015年新疆MERS疫情及相关历史资料回顾",
+        "data_quality_score": 80
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_b977d4911bb8f1920baa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.0,
+          35.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_b977d4911bb8f1920baa",
+        "published_at": "2026-12-20",
+        "disease_id": "unclassified-50474ba0",
+        "disease_name_zh": "中东呼吸症候群冠状病毒感染症（MERS）",
+        "location": "中国 / 新疆维吾尔自治区 / 乌鲁木齐市",
+        "continent": "亚洲",
+        "source_org": "Yahoo",
+        "source_type": "news_media",
+        "source": "https://tw.news.yahoo.com/%E4%B8%AD%E5%9C%8B%E6%96%B0%E7%96%86%E7%88%863%E4%BE%8Bmers%E7%A2%BA%E8%A8%BA-1%E4%BA%BA%E6%AD%BB%E4%BA%A1-%E7%96%BE%E7%AE%A1%E7%BD%B2%E5%8D%87%E6%97%85%E9%81%8A%E7%96%AB%E6%83%85%E8%AD%A6%E7%A4%BA-060041599.html",
+        "description_cn": "新疆乌鲁木齐市疾控中心于2026年12月18日公布3例MERS确诊病例,其中1例死亡、1例治愈、1例病情好转;个案自2026年11月30日起陆续发现,12月17日经实验室确诊。",
+        "data_quality_score": 80
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_90f9f773288193d0d2a8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0,
+          23.7
+        ]
+      },
+      "properties": {
+        "event_id": "evt_90f9f773288193d0d2a8",
+        "published_at": "2026-12-20",
+        "disease_id": "unclassified-cd02f266",
+        "disease_name_zh": "兹卡病毒病",
+        "location": "中国 / 台湾 / 台中市 / 大里区",
+        "continent": "亚洲",
+        "source_org": "LINE",
+        "source_type": "news_aggregator",
+        "source": "https://today.line.me/tw/v3/article/JPLzXN3",
+        "description_cn": "台湾出现首例兹卡病毒本土病例,正持续监测接触者及活动区域。",
+        "data_quality_score": 80
+      }
+    },
+    {
+      "type": "Feature",
       "id": "evt_b1f0ac5ae5a18b25ae75",
       "geometry": {
         "type": "Point",
@@ -27,6 +195,54 @@
     },
     {
       "type": "Feature",
+      "id": "evt_70c917b5808102fb24da",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.0,
+          35.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_70c917b5808102fb24da",
+        "published_at": "2026-12-19",
+        "disease_id": "unclassified-50474ba0",
+        "disease_name_zh": "中东呼吸症候群冠状病毒感染症（MERS）",
+        "location": "中国 / 新疆维吾尔自治区 / 乌鲁木齐市",
+        "continent": "亚洲",
+        "source_org": "台湾疾管署",
+        "source_type": "other_open_source",
+        "source": "https://www.setn.com/news/1958271",
+        "description_cn": "新疆乌鲁木齐新增3例MERS病例,其中1例死亡",
+        "data_quality_score": 80
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_01392807e5d5bd1fbec2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.8,
+          16.2
+        ]
+      },
+      "properties": {
+        "event_id": "evt_01392807e5d5bd1fbec2",
+        "published_at": "2026-12-19",
+        "disease_id": "dengue",
+        "disease_name_zh": "登革热",
+        "location": "越南 / 平定省 / 怀仁北坊",
+        "continent": "亚洲",
+        "source_org": "vietnam.vn",
+        "source_type": "other_open_source",
+        "source": "https://www.vietnam.vn/zh-cn/sot-xuat-huyet-gia-tang-ghi-nhan-4-o-dich-o-hoai-nhon-bac",
+        "description_cn": "越南怀仁北坊登革热病例快速增加,已发现4处疫情暴发",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
       "id": "evt_4d410314031ee79bd9ad",
       "geometry": {
         "type": "Point",
@@ -46,6 +262,30 @@
         "source_type": "other_open_source",
         "source": "https://www.khaosodenglish.com/news/2026/12/19/thailand-dengue-cases-exceed-41500-10-provinces-report-highest-rates",
         "description_cn": "泰国2026年截至12月9日报告41,515例登革热病例和56例死亡",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_1d77cf840156780efbed",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.0,
+          36.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_1d77cf840156780efbed",
+        "published_at": "2026-12-19",
+        "disease_id": "influenza",
+        "disease_name_zh": "流行性感冒",
+        "location": "日本",
+        "continent": "亚洲",
+        "source_org": "健康医疗网",
+        "source_type": "other_open_source",
+        "source": "https://life.tw/article/%E6%97%A5%E6%9C%AC%E6%B5%81%E6%84%9F%E5%8D%87%E6%BA%AB-%E8%B5%B4%E6%97%A5%E8%B7%A8%E5%B9%B4%E6%80%8E%E9%BA%BC%E9%98%B2-%E9%86%AB%E6%8F%AD%E9%BB%83%E9%87%9148%E5%B0%8F%E6%99%82%E8%88%87%E5%87%BA%E7%99%BC%E5%89%8D%E6%BA%96%E5%82%99-3273295",
+        "description_cn": "日本厚生劳动省于2026年12月4日公布第48周(11月23日至29日)流感监测数据,全国报告患者数58,755例,多地达到注意报或警报标准",
         "data_quality_score": 92
       }
     },
@@ -75,6 +315,30 @@
     },
     {
       "type": "Feature",
+      "id": "evt_2137d4a950d5fce3ac04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.0,
+          38.0
+        ]
+      },
+      "properties": {
+        "event_id": "evt_2137d4a950d5fce3ac04",
+        "published_at": "2026-12-19",
+        "disease_id": "covid-19",
+        "disease_name_zh": "新型冠状病毒感染",
+        "location": "美国 / 纽约州",
+        "continent": "北美洲",
+        "source_org": "INKL",
+        "source_type": "other_open_source",
+        "source": "https://www.inkl.com/news/new-york-covid-19-cases-run-85-above-last-year-as-flu-tops-20-000-a-week-heading-into-christmas",
+        "description_cn": "纽约州新冠病例同比激增,流感病例及住院同步上升",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
       "id": "evt_19aa4b6ddbba00e98e76",
       "geometry": {
         "type": "Point",
@@ -95,30 +359,6 @@
         "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
         "description_cn": "德国出现Ia分支猴痘聚集性传播,共5例关联病例",
         "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_89f8627a3bbb90118a35",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_89f8627a3bbb90118a35",
-        "published_at": "2026-12-18",
-        "disease_id": "unclassified-de083878",
-        "disease_name_zh": "兹卡病毒感染症",
-        "location": "中国 / 台湾 / 台中市 / 大里区",
-        "continent": "亚洲",
-        "source_org": "ettoday健康 / CTWANT / 台湾疾病管制署 / YAM / ETtoday健康云 / 台湾疾管署 / TVBS / 疾管署 / 自由时报",
-        "source_type": "official_health_authority",
-        "source": "https://www.cdc.gov.tw/Bulletin/Detail/-AAOV6kxs96Fja1VJtq_Tg?typeId=48",
-        "description_cn": "台湾公布首例本土兹卡病毒感染症病例,台中60多岁男性住院治疗中。",
-        "data_quality_score": 88
       }
     },
     {
@@ -243,30 +483,6 @@
     },
     {
       "type": "Feature",
-      "id": "evt_01392807e5d5bd1fbec2",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          107.8,
-          16.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_01392807e5d5bd1fbec2",
-        "published_at": "2026-12-18",
-        "disease_id": "dengue",
-        "disease_name_zh": "登革热",
-        "location": "越南 / 平定省 / 怀仁北坊",
-        "continent": "亚洲",
-        "source_org": "vietnam.vn",
-        "source_type": "other_open_source",
-        "source": "https://www.vietnam.vn/zh-cn/sot-xuat-huyet-gia-tang-ghi-nhan-4-o-dich-o-hoai-nhon-bac",
-        "description_cn": "越南怀仁北坊登革热病例快速增加,已发现4处疫情暴发",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
       "id": "evt_e395d70753581053dbec",
       "geometry": {
         "type": "Point",
@@ -315,6 +531,30 @@
     },
     {
       "type": "Feature",
+      "id": "evt_8f3d37acc9a5e600e1c0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5,
+          2.5
+        ]
+      },
+      "properties": {
+        "event_id": "evt_8f3d37acc9a5e600e1c0",
+        "published_at": "2026-12-17",
+        "disease_id": "dengue",
+        "disease_name_zh": "登革热",
+        "location": "马来西亚",
+        "continent": "亚洲",
+        "source_org": "中新社",
+        "source_type": "news_media",
+        "source": "https://www.chinanews.com.cn/gj/2026/12-17/10750621.shtml",
+        "description_cn": "马来西亚登革热持续流行,新增病例386例,年内死亡84人",
+        "data_quality_score": 92
+      }
+    },
+    {
+      "type": "Feature",
       "id": "evt_aba2d093f90cc5d2f8ab",
       "geometry": {
         "type": "Point",
@@ -334,30 +574,6 @@
         "source_type": "other_open_source",
         "source": "https://radar.ph/dengue-outbreaks-persist-in-parts-of-ph-despite-regional-decline",
         "description_cn": "菲律宾东萨马省登革热升至1128例,7个城镇被列为热点区",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_2137d4a950d5fce3ac04",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.0,
-          38.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_2137d4a950d5fce3ac04",
-        "published_at": "2026-12-17",
-        "disease_id": "covid-19",
-        "disease_name_zh": "新型冠状病毒感染",
-        "location": "美国 / 纽约州",
-        "continent": "北美洲",
-        "source_org": "INKL",
-        "source_type": "other_open_source",
-        "source": "https://www.inkl.com/news/new-york-covid-19-cases-run-85-above-last-year-as-flu-tops-20-000-a-week-heading-into-christmas",
-        "description_cn": "纽约州新冠病例同比激增,流感病例及住院同步上升",
         "data_quality_score": 92
       }
     },
@@ -766,126 +982,6 @@
         "source_type": "official_government_site",
         "source": "https://www.gov.mo/zh-hant/news/1288896",
         "description_cn": "澳门报告1例80岁男性军团菌病病例,现住院病情稳定,正调查感染源头。",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_c98e063b3c588315ccd4",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0,
-          23.7
-        ]
-      },
-      "properties": {
-        "event_id": "evt_c98e063b3c588315ccd4",
-        "published_at": "2026-12-13",
-        "disease_id": "unclassified-f755b909",
-        "disease_name_zh": "呼吸道传染病",
-        "location": "中国 / 台湾",
-        "continent": "亚洲",
-        "source_org": "健康医疗网",
-        "source_type": "news_media",
-        "source": "https://www.healthnews.com.tw/article/70675",
-        "description_cn": "台湾疾管署辟谣称国内外未侦测到新病毒,属冬季常见呼吸道病毒流行期。",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_e43014a278e41ea5ffb3",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.0,
-          38.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_e43014a278e41ea5ffb3",
-        "published_at": "2026-12-13",
-        "disease_id": "measles",
-        "disease_name_zh": "麻疹",
-        "location": "美国",
-        "continent": "北美洲",
-        "source_org": "民视新闻",
-        "source_type": "news_aggregator",
-        "source": "https://today.line.me/tw/v3/article/1DzkYLv",
-        "description_cn": "美国遭遇30多年来最严重麻疹疫情,死亡通报更新至17例。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_75f372c89acdf08c3565",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          107.8,
-          16.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_75f372c89acdf08c3565",
-        "published_at": "2026-12-13",
-        "disease_id": "multiple-diseases",
-        "disease_name_zh": "多病种通报",
-        "location": "越南",
-        "continent": "亚洲",
-        "source_org": "SGGP English Edition",
-        "source_type": "other_open_source",
-        "source": "https://en.sggp.org.vn/ministry-ramps-up-disease-surveillance-amid-year-end-outbreak-risks-post131619.html",
-        "description_cn": "越南第49周报告登革热2339例、手足口病1173例,卫生部加强监测。",
-        "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_3749f032bff5c866f880",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.5,
-          22.2
-        ]
-      },
-      "properties": {
-        "event_id": "evt_3749f032bff5c866f880",
-        "published_at": "2026-12-12",
-        "disease_id": "influenza",
-        "disease_name_zh": "流行性感冒",
-        "location": "中国 / 澳门 / 庇道学校英文部",
-        "continent": "亚洲",
-        "source_org": "澳门特别行政区政府卫生局",
-        "source_type": "official_government_site",
-        "source": "https://www.gov.mo/zh-hant/news/1288547",
-        "description_cn": "澳门一学校3名学生感染流感,出现发热咳嗽,病情较轻。",
-        "data_quality_score": 100
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_5e08683d593be28bd65a",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          105.0,
-          35.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_5e08683d593be28bd65a",
-        "published_at": "2026-12-12",
-        "disease_id": "multiple-notifiable-diseases",
-        "disease_name_zh": "多种法定传染病",
-        "location": "中国",
-        "continent": "亚洲",
-        "source_org": "Chinacdc",
-        "source_type": "official_health_authority",
-        "source": "https://www.chinacdc.cn/jksj/jksj01/202612/t20261212_1843566.html",
-        "description_cn": "2026年12月12日 中国发生多种法定传染病相关疫情,共报告发病2241137例,死亡2269人",
         "data_quality_score": 100
       }
     }
