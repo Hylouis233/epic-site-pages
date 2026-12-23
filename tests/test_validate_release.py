@@ -84,7 +84,7 @@ class PublicSurfaceValidationTests(unittest.TestCase):
         )
 
         self.assertIn(
-            "EPIC_PUBLIC_SOURCE_BASE_URL: https://epicdemic.hylouis.top/",
+            "EPIC_PUBLIC_SOURCE_BASE_URL: https://epidemic.hylouis.top/",
             workflow,
         )
         self.assertNotIn("secrets.EPIC_PUBLIC_SOURCE_BASE_URL", workflow)

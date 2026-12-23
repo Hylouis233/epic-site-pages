@@ -3,7 +3,7 @@ name: epic-harness
 display_name: Epic 双站情报
 display_name_en: Epic Harness
 description: Query live EpicDemic and EpicIntel public monitoring data under EpicIntel Harness fail-closed rules. Use when the user asks about outbreak signals, epidemic events, disease overviews, risk maps, public-health reports, EpicDemic, EpicIntel, or the epic-intel harness.
-description_zh: 只读查询 epicdemic.hylouis.top 与 epicintel.hylouis.top 的公开监测数据，并按 EpicIntel Harness 的停机和人工复核规则回答。
+description_zh: 只读查询 epidemic.hylouis.top（旧别名 epicdemic.hylouis.top 301 跳转）与 epicintel.hylouis.top 的公开监测数据，并按 EpicIntel Harness 的停机和人工复核规则回答。
 description_en: Read-only queries against the EpicDemic and EpicIntel public sites, with EpicIntel Harness fail-closed rules.
 category: data-analysis
 version: 1.0.0
@@ -15,7 +15,7 @@ allowed-tools: Bash,Read
 
 用这个技能回答两个公开网站上的传染病监测问题：
 
-- EpicDemic：https://epicdemic.hylouis.top/
+- EpicDemic：https://epidemic.hylouis.top/（旧域名 `epicdemic.hylouis.top` 保留 301 跳转）
 - EpicIntel：https://epicintel.hylouis.top/
 
 两个网站当前没有单独的 `/mcp` 地址。站内智能体使用的 MCP 工具在部署内部，不对外挂载。这个技能通过 `scripts/query.py` 连接它们已经公开的只读 HTTP 接口，并遵守内部 MCP 的权限边界。工具名和禁止事项见 `references/mcp-map.md`。

@@ -15,7 +15,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-DEMIC = "https://epicdemic.hylouis.top"
+DEMIC = "https://epidemic.hylouis.top"
 INTEL = "https://epicintel.hylouis.top"
 UA = "epic-harness-skill/1.0"
 LIST_KEYS = ("items", "diseases", "countries", "pathogens", "reports", "events", "sources")

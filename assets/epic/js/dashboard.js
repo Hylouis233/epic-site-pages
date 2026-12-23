@@ -75,7 +75,7 @@
         "几内亚比绍": "Guinea-Bissau",
         "加拿大": "Canada",
         "柬埔寨金达尔省考索姆区": "Kaoh Thum district, Kandal province, Cambodia",
-        "金门": "Kinmen",
+        "金门": "Kinmen, Taiwan Province of the People's Republic of China",
         "科伦坡": "Colombo",
         "美国": "United States",
         "美国德克萨斯州圣安东尼奥-拉克兰联合基地": "Joint Base San Antonio–Lackland, Texas, USA",
@@ -91,26 +91,33 @@
         "斯里兰卡": "Sri Lanka",
         "新加坡": "Singapore",
         "中国": "China",
-        "中国澳门": "Macao, China",
-        "中国台湾": "Taiwan",
-        "中国香港": "Hong Kong",
+        "中国澳门": "Macao Special Administrative Region of China",
+        "中国澳门特别行政区": "Macao Special Administrative Region of China",
+        "中国台湾": "Taiwan Province of the People's Republic of China",
+        "中华人民共和国台湾省": "Taiwan Province of the People's Republic of China",
+        "中国香港": "Hong Kong Special Administrative Region of China",
+        "中国香港特别行政区": "Hong Kong Special Administrative Region of China",
         "{'country', 'Central and South America', 'region', '中及南'}": "Central and South America",
     });
 
     const SOURCE_ORG_LABELS_EN = Object.freeze({
-        "澳门特别行政区卫生局": "Macao Health Bureau",
-        "澳门卫生局": "Macao Health Bureau",
+        "澳门特别行政区卫生局": "Health Bureau, Macao Special Administrative Region of China",
+        "中国澳门特别行政区卫生局": "Health Bureau, Macao Special Administrative Region of China",
+        "中国澳门特别行政区政府卫生局": "Health Bureau, Macao Special Administrative Region of China",
+        "澳门卫生局": "Health Bureau, Macao Special Administrative Region of China",
         "菲律宾星报": "The Philippine Star",
         "国家登革热控制单位": "National Dengue Control Unit",
         "黑龙江省疾病预防控制局": "Heilongjiang Provincial Disease Control Bureau",
-        "疾病管制署": "Taiwan Centers for Disease Control",
+        "中华人民共和国台湾省疾病管制署": "Taiwan, China · Centers for Disease Control",
+        "疾病管制署": "Taiwan, China · Centers for Disease Control",
         "加拿大公共卫生局 (PHAC)": "Public Health Agency of Canada (PHAC)",
         "柬埔寨卫生部": "Ministry of Health, Cambodia",
         "柬埔寨Kiripost": "Kiripost Cambodia",
         "南非国家传染病研究所（NICD）": "National Institute for Communicable Diseases (NICD)",
-        "台湾疾病管制署": "Taiwan Centers for Disease Control",
-        "台湾疾病控制署": "Taiwan Centers for Disease Control",
-        "香港公共卫生局": "Hong Kong public-health authority",
+        "台湾疾病管制署": "Taiwan, China · Centers for Disease Control",
+        "台湾疾病控制署": "Taiwan, China · Centers for Disease Control",
+        "中国台湾·健康医疗网": "Taiwan, China · Healthnews",
+        "香港公共卫生局": "Hong Kong SAR, China public-health authority",
         "新加坡传染病局（CDA）": "Communicable Diseases Agency, Singapore",
         "新加坡国家环境局（NEA）": "National Environment Agency, Singapore",
         "中国观察": "China Observer",
@@ -577,6 +584,15 @@
         if (!code) {
             return "";
         }
+        if (code === "TW") {
+            return "Taiwan Province of the People's Republic of China";
+        }
+        if (code === "HK") {
+            return "Hong Kong Special Administrative Region of China";
+        }
+        if (code === "MO") {
+            return "Macao Special Administrative Region of China";
+        }
         try {
             return new Intl.DisplayNames(["en"], { type: "region" }).of(code) || "";
         } catch (error) {
@@ -591,6 +607,15 @@
         }
         if (LOCATION_LABELS_EN[raw]) {
             return LOCATION_LABELS_EN[raw];
+        }
+        if (raw.startsWith("中华人民共和国台湾省")) {
+            return "Taiwan Province of the People's Republic of China";
+        }
+        if (raw.startsWith("中国香港特别行政区")) {
+            return "Hong Kong Special Administrative Region of China";
+        }
+        if (raw.startsWith("中国澳门特别行政区")) {
+            return "Macao Special Administrative Region of China";
         }
         if (raw && !containsHan(raw)) {
             return raw;
