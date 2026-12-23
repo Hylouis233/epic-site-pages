@@ -3,7 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "id": "evt_0b101839abf19c2380c6",
+      "id": "evt_866b4b6355d27604d634",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -12,16 +12,16 @@
         ]
       },
       "properties": {
-        "event_id": "evt_0b101839abf19c2380c6",
+        "event_id": "evt_866b4b6355d27604d634",
         "published_at": "2026-12-20",
-        "disease_id": "unclassified-de083878",
-        "disease_name_zh": "兹卡病毒感染症",
-        "location": "中国 / 台湾 / 台中市 / 大里区",
+        "disease_id": "unclassified-b1f7aca4",
+        "disease_name_zh": "寨卡病毒病",
+        "location": "中华人民共和国台湾省 / 台中市 / 大里区",
         "continent": "亚洲",
-        "source_org": "ettoday健康 / CTWANT / 台湾疾病管制署 / YAM / ETtoday健康云 / 台湾疾管署 / TVBS / 疾管署 / 自由时报 / 台湾卫生福利部疾病管制署 / 健康医疗网 / LINE",
+        "source_org": "ettoday健康 / CTWANT / 中华人民共和国台湾省疾病管制署 / YAM / ETtoday健康云 / Taiwan, China · TVBS / 中国台湾·健康医疗网 / LINE",
         "source_type": "news_media",
         "source": "https://www.healthnews.com.tw/article/70741",
-        "description_cn": "疾管署于2026年12月17日公布台湾首例本土兹卡病毒感染症确定病例,台中市60多岁男性于12月11日发病,目前已住院治疗并启动社区防疫。",
+        "description_cn": "疾管署于2026年12月17日公布中华人民共和国台湾省首例本土寨卡病毒病确定病例，台中市60多岁男性于12月11日发病，目前已住院治疗并启动社区防疫。",
         "data_quality_score": 80
       }
     },
@@ -45,32 +45,8 @@
         "source_org": "世界卫生组织(WHO)",
         "source_type": "other_open_source",
         "source": "https://www.ndtv.com/health/all-7-cases-exhibited-neurological-symptoms-who-on-nipah-outbreak-in-telangana-12489518",
-        "description_cn": "印度特伦甘纳邦贾格蒂亚尔县与卡里姆讷格尔县报告尼帕病毒疫情,WHO于2026年12月19日通报7例实验室确诊病例,其中5例死亡。",
+        "description_cn": "印度特伦甘纳邦贾格蒂亚尔县与卡里姆讷格尔县报告尼帕病毒疫情，WHO于2026年12月19日通报7例实验室确诊病例，其中5例死亡。",
         "data_quality_score": 92
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_7ea0f2dbd77fdca0082d",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          105.0,
-          35.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_7ea0f2dbd77fdca0082d",
-        "published_at": "2026-12-20",
-        "disease_id": "unclassified-50474ba0",
-        "disease_name_zh": "中东呼吸症候群冠状病毒感染症（MERS）",
-        "location": "中国 / 新疆 / 乌鲁木齐市",
-        "continent": "亚洲",
-        "source_org": "品传媒生活中心、疾病管制署、乌鲁木齐市疾病预防控制中心",
-        "source_type": "news_media",
-        "source": "https://pinnews.com.tw/archives/171613",
-        "description_cn": "新疆乌鲁木齐报告3例MERS病例,其中1例死亡,感染来源及流行病学关联尚未厘清。",
-        "data_quality_score": 80
       }
     },
     {
@@ -99,55 +75,31 @@
     },
     {
       "type": "Feature",
-      "id": "evt_42656dc377f1dfd70695",
+      "id": "evt_c7b104702e0e99f99eca",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          105.0,
-          35.0
+          87.6,
+          43.8
         ]
       },
       "properties": {
-        "event_id": "evt_42656dc377f1dfd70695",
+        "event_id": "evt_c7b104702e0e99f99eca",
         "published_at": "2026-12-20",
-        "disease_id": "unclassified-50474ba0",
-        "disease_name_zh": "中东呼吸症候群冠状病毒感染症（MERS）",
+        "disease_id": "unclassified-cd5f853d",
+        "disease_name_zh": "中东呼吸综合征",
         "location": "中国 / 新疆维吾尔自治区 / 乌鲁木齐市",
         "continent": "亚洲",
-        "source_org": "Shotnews",
-        "source_type": "news_media",
-        "source": "https://www.shotnews.tw/news/0950f154dffa4",
-        "description_cn": "内容为2015年新疆MERS疫情及相关历史资料回顾",
-        "data_quality_score": 80
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_b977d4911bb8f1920baa",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          105.0,
-          35.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_b977d4911bb8f1920baa",
-        "published_at": "2026-12-20",
-        "disease_id": "unclassified-50474ba0",
-        "disease_name_zh": "中东呼吸症候群冠状病毒感染症（MERS）",
-        "location": "中国 / 新疆维吾尔自治区 / 乌鲁木齐市",
-        "continent": "亚洲",
-        "source_org": "Yahoo",
+        "source_org": "Yahoo / 中国台湾·品传媒生活中心、中华人民共和国台湾省疾病管制署、乌鲁木齐市疾病预防控制中心 / Taiwan, China · Shotnews",
         "source_type": "news_media",
         "source": "https://tw.news.yahoo.com/%E4%B8%AD%E5%9C%8B%E6%96%B0%E7%96%86%E7%88%863%E4%BE%8Bmers%E7%A2%BA%E8%A8%BA-1%E4%BA%BA%E6%AD%BB%E4%BA%A1-%E7%96%BE%E7%AE%A1%E7%BD%B2%E5%8D%87%E6%97%85%E9%81%8A%E7%96%AB%E6%83%85%E8%AD%A6%E7%A4%BA-060041599.html",
-        "description_cn": "新疆乌鲁木齐市疾控中心于2026年12月18日公布3例MERS确诊病例,其中1例死亡、1例治愈、1例病情好转;个案自2026年11月30日起陆续发现,12月17日经实验室确诊。",
+        "description_cn": "新疆维吾尔自治区乌鲁木齐市疾控中心于2026年12月18日公布3例MERS确诊病例，其中1例死亡、1例治愈、1例病情好转；个案自2026年11月30日起陆续发现，12月17日经实验室确诊。",
         "data_quality_score": 80
       }
     },
     {
       "type": "Feature",
-      "id": "evt_90f9f773288193d0d2a8",
+      "id": "evt_2a303b1834e61f60c0ea",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -156,65 +108,41 @@
         ]
       },
       "properties": {
-        "event_id": "evt_90f9f773288193d0d2a8",
+        "event_id": "evt_2a303b1834e61f60c0ea",
         "published_at": "2026-12-20",
-        "disease_id": "unclassified-cd02f266",
-        "disease_name_zh": "兹卡病毒病",
-        "location": "中国 / 台湾 / 台中市 / 大里区",
+        "disease_id": "unclassified-b1f7aca4",
+        "disease_name_zh": "寨卡病毒病",
+        "location": "中华人民共和国台湾省 / 台中市 / 大里区",
         "continent": "亚洲",
         "source_org": "LINE",
         "source_type": "news_aggregator",
         "source": "https://today.line.me/tw/v3/article/JPLzXN3",
-        "description_cn": "台湾出现首例兹卡病毒本土病例,正持续监测接触者及活动区域。",
+        "description_cn": "中华人民共和国台湾省出现首例寨卡病毒本土病例,正持续监测接触者及活动区域。",
         "data_quality_score": 80
       }
     },
     {
       "type": "Feature",
-      "id": "evt_b1f0ac5ae5a18b25ae75",
+      "id": "evt_a98df28ea313513bcaa5",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          105.0,
-          35.0
+          87.6,
+          43.8
         ]
       },
       "properties": {
-        "event_id": "evt_b1f0ac5ae5a18b25ae75",
+        "event_id": "evt_a98df28ea313513bcaa5",
         "published_at": "2026-12-19",
-        "disease_id": "unclassified-cbc43eb3",
-        "disease_name_zh": "中东呼吸综合征（MERS）",
+        "disease_id": "unclassified-cd5f853d",
+        "disease_name_zh": "中东呼吸综合征",
         "location": "中国 / 新疆维吾尔自治区 / 乌鲁木齐市",
         "continent": "亚洲",
-        "source_org": "台湾疾病管制署",
+        "source_org": "中华人民共和国台湾省疾病管制署",
         "source_type": "official_health_authority",
         "source": "https://www.cdc.gov.tw/Bulletin/Detail/0aoXWw0V8DihGy5YzTwF0w?typeId=9",
-        "description_cn": "新疆乌鲁木齐新增3例MERS确诊病例,其中1例死亡",
+        "description_cn": "新疆维吾尔自治区乌鲁木齐新增3例MERS确诊病例,其中1例死亡",
         "data_quality_score": 88
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_70c917b5808102fb24da",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          105.0,
-          35.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_70c917b5808102fb24da",
-        "published_at": "2026-12-19",
-        "disease_id": "unclassified-50474ba0",
-        "disease_name_zh": "中东呼吸症候群冠状病毒感染症（MERS）",
-        "location": "中国 / 新疆维吾尔自治区 / 乌鲁木齐市",
-        "continent": "亚洲",
-        "source_org": "台湾疾管署",
-        "source_type": "other_open_source",
-        "source": "https://www.setn.com/news/1958271",
-        "description_cn": "新疆乌鲁木齐新增3例MERS病例,其中1例死亡",
-        "data_quality_score": 80
       }
     },
     {
@@ -282,10 +210,10 @@
         "disease_name_zh": "流行性感冒",
         "location": "日本",
         "continent": "亚洲",
-        "source_org": "健康医疗网",
+        "source_org": "中国台湾·健康医疗网",
         "source_type": "other_open_source",
         "source": "https://life.tw/article/%E6%97%A5%E6%9C%AC%E6%B5%81%E6%84%9F%E5%8D%87%E6%BA%AB-%E8%B5%B4%E6%97%A5%E8%B7%A8%E5%B9%B4%E6%80%8E%E9%BA%BC%E9%98%B2-%E9%86%AB%E6%8F%AD%E9%BB%83%E9%87%9148%E5%B0%8F%E6%99%82%E8%88%87%E5%87%BA%E7%99%BC%E5%89%8D%E6%BA%96%E5%82%99-3273295",
-        "description_cn": "日本厚生劳动省于2026年12月4日公布第48周(11月23日至29日)流感监测数据,全国报告患者数58,755例,多地达到注意报或警报标准",
+        "description_cn": "日本厚生劳动省于2026年12月4日公布第48周（11月23日至29日）流感监测数据，全国报告患者数58,755例，多地达到注意报或警报标准",
         "data_quality_score": 92
       }
     },
@@ -483,7 +411,7 @@
     },
     {
       "type": "Feature",
-      "id": "evt_e395d70753581053dbec",
+      "id": "evt_f1b95afa96b2980ee0c2",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -492,16 +420,16 @@
         ]
       },
       "properties": {
-        "event_id": "evt_e395d70753581053dbec",
+        "event_id": "evt_f1b95afa96b2980ee0c2",
         "published_at": "2026-12-18",
         "disease_id": "influenza",
         "disease_name_zh": "流行性感冒",
-        "location": "中国 / 澳门 / 马揸度博士大马路妇联学校；中国 / 澳门 / 高士德大马路培正中学",
+        "location": "中国澳门特别行政区 / 马揸度博士大马路妇联学校；中国澳门特别行政区 / 高士德大马路培正中学",
         "continent": "亚洲",
         "source_org": "gov.mo",
         "source_type": "official_government_site",
         "source": "https://www.gov.mo/zh-hant/news/1290366",
-        "description_cn": "澳门两所学校出现流感样疾病群集感染,共16人患病,其中6人甲型流感病毒阳性。",
+        "description_cn": "中国澳门特别行政区两所学校出现流感样疾病群集感染,共16人患病,其中6人甲型流感病毒阳性。",
         "data_quality_score": 100
       }
     },
@@ -525,7 +453,7 @@
         "source_org": "路透社",
         "source_type": "other_open_source",
         "source": "https://www.straitstimes.com/world/europe/brazilian-directors-death-at-30-puts-mpox-outbreak-in-spotlight?ref=latest",
-        "description_cn": "巴西M痘病例激增,已确认多例死亡,圣保罗和里约热内卢州最为严重",
+        "description_cn": "巴西猴痘病例激增,已确认多例死亡,圣保罗和里约热内卢州最为严重",
         "data_quality_score": 92
       }
     },
@@ -651,7 +579,7 @@
     },
     {
       "type": "Feature",
-      "id": "evt_1e2f5d6f1ffc6a61a9d9",
+      "id": "evt_e89da4006ef7f9120c0d",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -660,22 +588,22 @@
         ]
       },
       "properties": {
-        "event_id": "evt_1e2f5d6f1ffc6a61a9d9",
+        "event_id": "evt_e89da4006ef7f9120c0d",
         "published_at": "2026-12-16",
-        "disease_id": "enterovirus-infection",
-        "disease_name_zh": "肠病毒感染",
-        "location": "中国 / 澳门 / 莲峰普济学校",
+        "disease_id": "unclassified-5fe0ca87",
+        "disease_name_zh": "肠道病毒",
+        "location": "中国澳门特别行政区 / 莲峰普济学校",
         "continent": "亚洲",
-        "source_org": "澳门特别行政区政府卫生局",
+        "source_org": "中国澳门特别行政区卫生局",
         "source_type": "official_government_site",
         "source": "https://www.gov.mo/zh-hant/news/1289591",
-        "description_cn": "澳门莲峰普济学校3名女学生感染肠病毒,出现手足口病症状,病情较轻。",
-        "data_quality_score": 100
+        "description_cn": "中国澳门特别行政区莲峰普济学校3名女学生感染肠道病毒,出现手足口病症状,病情较轻。",
+        "data_quality_score": 88
       }
     },
     {
       "type": "Feature",
-      "id": "evt_aec3dee69be0b1dc465b",
+      "id": "evt_47876eea37e7f8d7af6b",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -684,22 +612,22 @@
         ]
       },
       "properties": {
-        "event_id": "evt_aec3dee69be0b1dc465b",
+        "event_id": "evt_47876eea37e7f8d7af6b",
         "published_at": "2026-12-16",
         "disease_id": "influenza",
         "disease_name_zh": "流行性感冒",
-        "location": "中国 / 澳门 / 劳校中学附属小学；中国 / 澳门 / 教业中学；中国 / 澳门 / 庇道学校；中国 / 澳门 / 莲峰普济学校；中国 / 澳门 / 圣公会中学（澳门）",
+        "location": "中国澳门特别行政区 / 劳校中学附属小学；中国澳门特别行政区 / 教业中学；中国澳门特别行政区 / 庇道学校；中国澳门特别行政区 / 莲峰普济学校；中国澳门特别行政区 / 圣公会中学（中国澳门特别行政区）",
         "continent": "亚洲",
-        "source_org": "澳门特别行政区政府卫生局",
+        "source_org": "中国澳门特别行政区卫生局",
         "source_type": "official_government_site",
         "source": "https://www.gov.mo/zh-hant/news/1289587",
-        "description_cn": "澳门5所学校出现流感样疾病群集感染,36名师生发病,1人住院。",
+        "description_cn": "中国澳门特别行政区5所学校出现流感样疾病群集感染,36名师生发病,1人住院。",
         "data_quality_score": 100
       }
     },
     {
       "type": "Feature",
-      "id": "evt_7876d8e977464228e361",
+      "id": "evt_2af0209e3084d99cdad5",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -708,16 +636,16 @@
         ]
       },
       "properties": {
-        "event_id": "evt_7876d8e977464228e361",
+        "event_id": "evt_2af0209e3084d99cdad5",
         "published_at": "2026-12-16",
         "disease_id": "unclassified-7b833989",
         "disease_name_zh": "病毒性胃肠炎",
-        "location": "中国 / 澳门 / 利玛窦中学附属小学暨幼稚园",
+        "location": "中国澳门特别行政区 / 利玛窦中学附属小学暨幼稚园",
         "continent": "亚洲",
-        "source_org": "澳门特区政府卫生局",
+        "source_org": "中国澳门特别行政区政府卫生局",
         "source_type": "official_government_site",
         "source": "https://www.gov.mo/zh-hant/news/1289595",
-        "description_cn": "澳门一中学附属小学及幼稚园13名学生集体胃肠炎,疑似病毒感染。",
+        "description_cn": "中国澳门特别行政区一中学附属小学及幼稚园13名学生集体胃肠炎,疑似病毒感染。",
         "data_quality_score": 88
       }
     },
@@ -747,7 +675,7 @@
     },
     {
       "type": "Feature",
-      "id": "evt_547030109ddce7b83872",
+      "id": "evt_c4409d03c0a7bd116799",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -756,16 +684,16 @@
         ]
       },
       "properties": {
-        "event_id": "evt_547030109ddce7b83872",
+        "event_id": "evt_c4409d03c0a7bd116799",
         "published_at": "2026-12-16",
-        "disease_id": "unclassified-77a27040",
-        "disease_name_zh": "屈公病",
-        "location": "中国 / 台湾",
+        "disease_id": "unclassified-2b4038da",
+        "disease_name_zh": "基孔肯雅热",
+        "location": "中华人民共和国台湾省",
         "continent": "亚洲",
-        "source_org": "台湾疾病管制署 / Pinnews",
+        "source_org": "中华人民共和国台湾省疾病管制署 / Taiwan, China · Pinnews",
         "source_type": "news_media",
         "source": "https://pinnews.com.tw/archives/165792",
-        "description_cn": "台湾新增1例自菲律宾境外移入屈公病,今年累计15例均境外移入。",
+        "description_cn": "中华人民共和国台湾省新增1例自菲律宾境外移入基孔肯雅热,今年累计15例均境外移入。",
         "data_quality_score": 80
       }
     },
@@ -795,7 +723,7 @@
     },
     {
       "type": "Feature",
-      "id": "evt_be1f8cea63ea1d6f0007",
+      "id": "evt_166b00668f49cca4a41f",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -804,16 +732,16 @@
         ]
       },
       "properties": {
-        "event_id": "evt_be1f8cea63ea1d6f0007",
+        "event_id": "evt_166b00668f49cca4a41f",
         "published_at": "2026-12-15",
         "disease_id": "influenza",
         "disease_name_zh": "流行性感冒",
-        "location": "中国 / 澳门",
+        "location": "中国澳门特别行政区",
         "continent": "亚洲",
-        "source_org": "澳门特别行政区政府卫生局",
+        "source_org": "中国澳门特别行政区卫生局",
         "source_type": "official_government_site",
         "source": "https://www.gov.mo/zh-hant/news/1289149",
-        "description_cn": "澳门5所学校及托儿所共36人出现流感样症状,部分检出甲型流感阳性。",
+        "description_cn": "中国澳门特别行政区5所学校及托儿所共36人出现流感样症状,部分检出甲型流感阳性。",
         "data_quality_score": 100
       }
     },
@@ -843,7 +771,7 @@
     },
     {
       "type": "Feature",
-      "id": "evt_1f196fe2719c404f45d9",
+      "id": "evt_58cfc9c048273a7282fb",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -852,22 +780,22 @@
         ]
       },
       "properties": {
-        "event_id": "evt_1f196fe2719c404f45d9",
+        "event_id": "evt_58cfc9c048273a7282fb",
         "published_at": "2026-12-14",
         "disease_id": "influenza",
         "disease_name_zh": "流行性感冒",
-        "location": "中国 / 澳门",
+        "location": "中国澳门特别行政区",
         "continent": "亚洲",
-        "source_org": "澳门特区政府卫生局",
+        "source_org": "中国澳门特别行政区政府卫生局",
         "source_type": "official_government_site",
         "source": "https://www.gov.mo/zh-hant/news/1288890",
-        "description_cn": "澳门通报1例流感重症及7宗学校群集感染,32人甲流阳性。",
+        "description_cn": "中国澳门特别行政区通报1例流感重症及7宗学校群集感染,32人甲流阳性。",
         "data_quality_score": 100
       }
     },
     {
       "type": "Feature",
-      "id": "evt_ee64ae29308f1f40f218",
+      "id": "evt_3df4815e6043617f44f3",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -876,41 +804,17 @@
         ]
       },
       "properties": {
-        "event_id": "evt_ee64ae29308f1f40f218",
+        "event_id": "evt_3df4815e6043617f44f3",
         "published_at": "2026-12-14",
         "disease_id": "unclassified-7b833989",
         "disease_name_zh": "病毒性胃肠炎",
-        "location": "中国 / 澳门 / 劳校中学附属幼稚园",
+        "location": "中国澳门特别行政区 / 劳校中学附属幼稚园",
         "continent": "亚洲",
-        "source_org": "澳门特别行政区政府卫生局",
+        "source_org": "中国澳门特别行政区卫生局",
         "source_type": "official_government_site",
         "source": "https://www.gov.mo/zh-hant/news/1288894",
-        "description_cn": "澳门劳校附属幼稚园55名学生集体胃肠炎,疑病毒性,3人住院。",
+        "description_cn": "中国澳门特别行政区劳校附属幼稚园55名学生集体胃肠炎,疑病毒性,3人住院。",
         "data_quality_score": 88
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "evt_24cf4743d6a3de5c860f",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.0,
-          38.0
-        ]
-      },
-      "properties": {
-        "event_id": "evt_24cf4743d6a3de5c860f",
-        "published_at": "2026-12-14",
-        "disease_id": "measles",
-        "disease_name_zh": "麻疹",
-        "location": "美国",
-        "continent": "北美洲",
-        "source_org": "民视新闻",
-        "source_type": "news_aggregator",
-        "source": "https://today.line.me/tw/v3/article/LXoE3Qn",
-        "description_cn": "美国CDC将全国麻疹死亡人数上修至17人,与各州数据一致。",
-        "data_quality_score": 92
       }
     },
     {
@@ -939,7 +843,7 @@
     },
     {
       "type": "Feature",
-      "id": "evt_cebe82f02c0dff3c2d79",
+      "id": "evt_30966e455dee97d6ecce",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -948,22 +852,22 @@
         ]
       },
       "properties": {
-        "event_id": "evt_cebe82f02c0dff3c2d79",
+        "event_id": "evt_30966e455dee97d6ecce",
         "published_at": "2026-12-14",
-        "disease_id": "enterovirus-infection",
-        "disease_name_zh": "肠病毒感染",
-        "location": "中国 / 澳门 / 劳校中学附属幼稚园",
+        "disease_id": "unclassified-5fe0ca87",
+        "disease_name_zh": "肠道病毒",
+        "location": "中国澳门特别行政区 / 劳校中学附属幼稚园",
         "continent": "亚洲",
         "source_org": "gov.mo",
         "source_type": "official_government_site",
         "source": "https://www.gov.mo/zh-hant/news/1288886",
-        "description_cn": "澳门劳校幼稚园K1B班6名学生感染肠病毒,病情较轻,已加强消毒隔离。",
-        "data_quality_score": 100
+        "description_cn": "中国澳门特别行政区劳校幼稚园K1B班6名学生感染肠道病毒,病情较轻,已加强消毒隔离。",
+        "data_quality_score": 88
       }
     },
     {
       "type": "Feature",
-      "id": "evt_2620ef2174cb5a34249d",
+      "id": "evt_04126ed0ae22c976ac14",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -972,16 +876,16 @@
         ]
       },
       "properties": {
-        "event_id": "evt_2620ef2174cb5a34249d",
+        "event_id": "evt_04126ed0ae22c976ac14",
         "published_at": "2026-12-14",
         "disease_id": "legionellosis",
         "disease_name_zh": "军团菌病",
-        "location": "中国 / 澳门",
+        "location": "中国澳门特别行政区",
         "continent": "亚洲",
         "source_org": "gov.mo",
         "source_type": "official_government_site",
         "source": "https://www.gov.mo/zh-hant/news/1288896",
-        "description_cn": "澳门报告1例80岁男性军团菌病病例,现住院病情稳定,正调查感染源头。",
+        "description_cn": "中国澳门特别行政区报告1例80岁男性军团菌病病例,现住院病情稳定,正调查感染源头。",
         "data_quality_score": 100
       }
     }
