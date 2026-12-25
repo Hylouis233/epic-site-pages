@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-23T18:59:36.513099+08:00",
+    "fetched_at": "2026-12-24T21:04:25.721102+08:00",
     "base_url": "https://epietl.com",
     "dashboard_days": 60,
     "channel_count": 145,
@@ -8,7 +8,7 @@
     "complete_reports": 8540,
     "pending_reports": 0,
     "failed_reports": 0,
-    "reports_analyzed": 71,
+    "reports_analyzed": 69,
     "risk_generated_at": "2026-12-22T02:16:45",
     "health": {
       "status": "ok",
